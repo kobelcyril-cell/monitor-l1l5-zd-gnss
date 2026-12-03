@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,12 +16,8 @@
     .subtitle { margin: 0; color: #e0c9ff; }
     .feed { margin: 0; text-align: right; color: #e0c9ff; }
     main { padding-block: 2rem 3rem; }
-    .toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: 1rem; }
-    h2 { font-size: 1.45rem; margin: 0; }
-    .actions { display: flex; gap: .5rem; flex-wrap: wrap; }
-    button { font: inherit; cursor: pointer; padding: .45rem .8rem; border: 1px solid var(--line); border-radius: .5rem; background: #fff; color: var(--accent); }
-    button[aria-pressed="true"] { background: #eadcff; border-color: #ae8cdb; }
-    button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    h2 { font-size: 1.45rem; margin: 0 0 1rem; }
+    summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
     .note { color: var(--muted); margin-block: 0 1rem; }
     .board { background: #fff; border: 1px solid var(--line); border-radius: .85rem; overflow: hidden; }
     .row { display: grid; grid-template-columns: minmax(9rem, 1.35fr) 1fr 1fr 1fr; gap: .75rem; align-items: center; padding: .8rem 1rem; }
@@ -52,22 +48,16 @@
       <div>
         <p class="campaign">ZDGNSS_L1L5</p>
         <h1>L1/L5</h1>
-        <p class="subtitle">Processing-Dashboard</p>
+        <p class="subtitle">Processing dashboard</p>
       </div>
-      <p class="feed" id="feed" aria-live="polite">Status wird geladen</p>
+      <p class="feed" id="feed" aria-live="polite">Loading status…</p>
     </div>
   </header>
   <main class="wrap">
-    <div class="toolbar">
-      <h2 id="stages">Processing-Stufen</h2>
-      <div class="actions">
-        <button id="sample" type="button" aria-pressed="false">Beispielansicht</button>
-        <button id="refresh" type="button">Status neu laden</button>
-      </div>
-    </div>
+    <h2 id="stages">Processing stages</h2>
     <p id="summary" class="note" role="status"></p>
     <section class="board" aria-labelledby="stages">
-      <div class="row labels" aria-hidden="true"><span>Stufe</span><span>Session</span><span>Status</span><span class="progress-label">Fortschritt</span></div>
+      <div class="row labels" aria-hidden="true"><span>Stage</span><span>Session</span><span>Status</span><span class="progress-label">Progress</span></div>
       <div id="rows"></div>
     </section>
   </main>
@@ -75,18 +65,9 @@
     const rows = document.querySelector('#rows');
     const feed = document.querySelector('#feed');
     const summary = document.querySelector('#summary');
-    const sample = document.querySelector('#sample');
     const labels = new Map([
-      ['running', 'Läuft'], ['waiting', 'Wartet'], ['finished', 'Abgeschlossen'], ['error', 'Fehler']
+      ['running', 'Running'], ['waiting', 'Waiting'], ['finished', 'Completed'], ['error', 'Error']
     ]);
-    const example = {
-      PREPARATION: [{session_id: '3360', status: 'finished', progress: 100}],
-      PREPROCESSING: [{session_id: '3360', status: 'running', progress: 55, tasks: [{id: '112', name: 'RESRMS', status: 'running'}]}],
-      CODESCREENING: [{session_id: '3360', status: 'waiting'}],
-      PPP: [{session_id: '3350', status: 'waiting'}],
-      '3DF': [{session_id: '3340', status: 'waiting'}]
-    };
-    let preview = new URLSearchParams(location.search).has('demo');
     let request;
 
     function element(tag, className, value) {
@@ -105,7 +86,7 @@
         for (const session of sessions) {
           total++;
           if (session.status === 'running') running++;
-          const state = labels.get(session.status) ?? 'Unbekannt';
+          const state = labels.get(session.status) ?? 'Unknown';
           const row = element('article', 'row', '');
           const progress = document.createElement('progress');
           progress.max = 100;
@@ -114,7 +95,7 @@
           } else {
             progress.hidden = true;
           }
-          progress.setAttribute('aria-label', 'Fortschritt ' + stage);
+          progress.setAttribute('aria-label', 'Progress for ' + stage);
           row.append(
             element('strong', '', stage),
             element('span', 'session', session.session_id ?? '—'),
@@ -124,7 +105,7 @@
           if (Array.isArray(session.tasks) && session.tasks.length) {
             const details = document.createElement('details');
             const list = document.createElement('ul');
-            details.append(element('summary', '', 'BPE-Schritte'), list);
+            details.append(element('summary', '', 'BPE steps'), list);
             for (const task of session.tasks) {
               const fields = [task.id, task.name, labels.get(task.status) ?? task.status, task.extra];
               list.append(element('li', '', fields.filter(Boolean).join(' · ')));
@@ -134,40 +115,30 @@
           rows.append(row);
         }
       }
-      if (!total) rows.append(element('p', 'empty', 'Die Statusquelle meldet derzeit keine Sessions.'));
-      summary.textContent = running + ' laufend · ' + total + ' gemeldete Sessions';
+      if (!total) rows.append(element('p', 'empty', 'No sessions reported.'));
+      summary.textContent = running + ' running · ' + total + ' ' + (total === 1 ? 'session' : 'sessions');
     }
 
     async function update() {
       request?.abort();
-      sample.setAttribute('aria-pressed', String(preview));
-      if (preview) {
-        feed.textContent = 'Beispieldaten';
-        render(example);
-        summary.textContent += ' · Vorschau';
-        return;
-      }
       const controller = new AbortController();
       request = controller;
-      feed.textContent = 'Status wird geladen';
       try {
         const response = await fetch('status-l1l5.json', {cache: 'no-store', signal: controller.signal});
-        if (!response.ok) throw new Error('Statusquelle nicht verfügbar');
+        if (!response.ok) throw new Error('Status feed unavailable');
         const data = await response.json();
-        if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('Ungültige Statusdaten');
+        if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('Invalid status data');
         render(data);
-        feed.textContent = data.updated ? 'Stand ' + data.updated : 'Statusquelle verbunden';
+        feed.textContent = data.updated ? 'Updated ' + data.updated : 'Status feed connected';
       } catch (error) {
         if (controller.signal.aborted) return;
-        feed.textContent = 'Statusquelle nicht verfügbar';
-        summary.textContent = 'Die L1/L5-Statusdatei konnte nicht geladen werden.';
-        rows.replaceChildren(element('p', 'empty', 'Über die Beispielansicht lässt sich das Layout ansehen.'));
+        feed.textContent = 'Status feed unavailable';
+        summary.textContent = '';
+        rows.replaceChildren(element('p', 'empty', 'Could not load the L1/L5 processing status.'));
       }
     }
 
-    sample.addEventListener('click', () => { preview = !preview; update(); });
-    document.querySelector('#refresh').addEventListener('click', () => { preview = false; update(); });
-    setInterval(() => { if (!preview) update(); }, 60000);
+    setInterval(update, 60000);
     update();
   </script>
 </body>
