@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:25:03+01:00",
+  "updated": "2026-12-03T15:30:16+01:00",
   "PREPARATION": [
     {
       "session_id": "263360",
@@ -27,6 +27,14 @@
   "PHASESCREENING": [
     {
       "session_id": "263360",
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
+    }
+  ],
+  "FA": [
+    {
+      "session_id": "263360",
       "status": "running",
       "tasks": [
         {
@@ -35,113 +43,118 @@
           "status": "finished"
         },
         {
+          "id": "099",
+          "name": "ZD_ORBGEN",
+          "status": "finished"
+        },
+        {
           "id": "100",
-          "name": "ZD_MKCLUS",
+          "name": "ZD_GEN_NEQ_P",
           "status": "finished"
         },
         {
           "id": "101",
-          "name": "ZD_CLKEST_CLU",
-          "status": "finished"
-        },
-        {
-          "id": "102",
-          "name": "ZD_MAUPRP_P",
-          "status": "finished"
-        },
-        {
-          "id": "103",
-          "name": "ZD_MAUPRP_E",
-          "status": "finished"
-        },
-        {
-          "id": "104",
-          "name": "ZD_MPR_XTR",
-          "status": "finished"
-        },
-        {
-          "id": "110",
-          "name": "ZD_GPSEST_DELOLD_P",
-          "status": "finished"
-        },
-        {
-          "id": "111",
-          "name": "ZD_GPSESTCP_E",
-          "status": "finished"
-        },
-        {
-          "id": "112",
-          "name": "ZD_ADDNEQ2",
-          "status": "finished"
-        },
-        {
-          "id": "113",
-          "name": "ZD_ORBGENA",
-          "status": "finished"
-        },
-        {
-          "id": "120",
-          "name": "ZD_GPSEST_DELOLD_P",
-          "status": "finished"
-        },
-        {
-          "id": "121",
-          "name": "ZD_GPSESTCP_E",
-          "status": "finished"
-        },
-        {
-          "id": "122",
-          "name": "ZD_GPSXTR",
-          "status": "finished"
-        },
-        {
-          "id": "130",
-          "name": "ZD_RES_CHK",
+          "name": "ZD_GEN_NEQ_E",
           "status": "running"
         },
         {
+          "id": "105",
+          "name": "ZD_ADD_LEO",
+          "status": "waiting"
+        },
+        {
+          "id": "110",
+          "name": "ZD_ADDNEQ2_DELNEQ",
+          "status": "waiting"
+        },
+        {
+          "id": "120",
+          "name": "ZD_PRE_ELIM_CLK_P",
+          "status": "waiting"
+        },
+        {
+          "id": "121",
+          "name": "ZD_WAIT",
+          "status": "waiting"
+        },
+        {
+          "id": "122",
+          "name": "ZD_PRE_ELIM_CLK_E",
+          "status": "waiting"
+        },
+        {
+          "id": "123",
+          "name": "ZD_ITE_PRE_CLK",
+          "status": "waiting"
+        },
+        {
+          "id": "130",
+          "name": "ZD_PRE_ELIM_CLK",
+          "status": "waiting"
+        },
+        {
           "id": "140",
-          "name": "ZD_RESRMS_MAX",
+          "name": "ZD_ADDNEQ2_DATFIL",
           "status": "waiting"
         },
         {
           "id": "141",
-          "name": "ZD_MRKOB__P",
+          "name": "ZD_FIX_CHK",
           "status": "waiting"
         },
         {
-          "id": "142",
-          "name": "ZD_MRKOB__E",
+          "id": "149",
+          "name": "ZD_LAPACK",
           "status": "waiting"
         },
         {
           "id": "150",
-          "name": "ZD_ITE_PHASE_THR",
+          "name": "ZD_ADDNEQ2",
           "status": "waiting"
         },
         {
-          "id": "160",
-          "name": "ZD_SOS_UPDATE",
-          "status": "waiting"
-        },
-        {
-          "id": "170",
+          "id": "151",
           "name": "ZD_CCRNXC",
           "status": "waiting"
         },
         {
+          "id": "155",
+          "name": "ZD_ADDNEQ2",
+          "status": "waiting"
+        },
+        {
+          "id": "170",
+          "name": "ZD_ADDNEQ2_CLK_P",
+          "status": "waiting"
+        },
+        {
+          "id": "171",
+          "name": "ZD_ADDNEQ2_CLK_E",
+          "status": "waiting"
+        },
+        {
+          "id": "180",
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
+        },
+        {
+          "id": "190",
+          "name": "ZD_ORBGENF",
+          "status": "waiting"
+        },
+        {
+          "id": "200",
+          "name": "ZD_SOLTYPE",
+          "status": "waiting"
+        },
+        {
+          "id": "300",
+          "name": "ZD_GPSXTR",
+          "status": "waiting"
+        },
+        {
           "id": "900",
-          "name": "ZD_CHKPRC_PS",
-          "status": "waiting"
-        },
-        {
-          "id": "901",
-          "name": "ZD_CHECK_MAUPRP_DEL",
-          "status": "waiting"
-        },
-        {
-          "id": "902",
-          "name": "ZD_CHECK_MIN_STA",
+          "name": "ZD_CHKPRC_SOL",
           "status": "waiting"
         },
         {
@@ -150,7 +163,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 54
+      "progress": 12
     }
   ],
   "processing": {
@@ -171,6 +184,12 @@
         "stage": "CODESCREENING",
         "date": "2026-12-02",
         "seconds": 651,
+        "errors": 0
+      },
+      {
+        "stage": "PHASESCREENING",
+        "date": "2026-12-02",
+        "seconds": 1004,
         "errors": 0
       }
     ],
@@ -198,7 +217,8 @@
         "stages": [
           "PREPARATION",
           "PREPROCESSING",
-          "CODESCREENING"
+          "CODESCREENING",
+          "PHASESCREENING"
         ]
       }
     ],
@@ -207,6 +227,12 @@
         "stage": "CODESCREENING",
         "date": "2026-12-02",
         "seconds": 651,
+        "errors": 0
+      },
+      {
+        "stage": "PHASESCREENING",
+        "date": "2026-12-02",
+        "seconds": 1004,
         "errors": 0
       },
       {
@@ -228,6 +254,22 @@
       {
         "date": "2026-12-02",
         "events": [
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "CHECK_MAUPRP_DEL",
+            "finished"
+          ],
+          [
+            "CHECK_MAUPRP_DEL",
+            "started"
+          ],
           [
             "ZD_CHECK_MIN_STA",
             "finished"
