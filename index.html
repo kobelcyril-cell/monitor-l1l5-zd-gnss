@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L1/L5 · ZDGNSS Processing</title>
+  <style>
+    :root { color-scheme: light; --ink: #231d36; --muted: #645b76; --line: #ddd5e8; --accent: #653a9c; --paper: #f7f3fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.5 system-ui, sans-serif; }
+    header { background: #2e194a; color: #fff; border-bottom: .45rem solid #bfa0fb; }
+    .wrap { width: min(68rem, 100% - 3rem); margin-inline: auto; }
+    .hero { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 1rem; padding-block: 2.25rem 2.75rem; }
+    .campaign { margin: 0; color: #e0c9ff; font: 600 .9rem ui-monospace, monospace; }
+    h1 { font-size: clamp(3.5rem, 10vw, 7rem); letter-spacing: -.08em; line-height: 1; margin: .4rem 0; }
+    .subtitle { margin: 0; color: #e0c9ff; }
+    .feed { margin: 0; text-align: right; color: #e0c9ff; }
+    main { padding-block: 2rem 3rem; }
+    .toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: 1rem; }
+    h2 { font-size: 1.45rem; margin: 0; }
+    .actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+    button { font: inherit; cursor: pointer; padding: .45rem .8rem; border: 1px solid var(--line); border-radius: .5rem; background: #fff; color: var(--accent); }
+    button[aria-pressed="true"] { background: #eadcff; border-color: #ae8cdb; }
+    button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .note { color: var(--muted); margin-block: 0 1rem; }
+    .board { background: #fff; border: 1px solid var(--line); border-radius: .85rem; overflow: hidden; }
+    .row { display: grid; grid-template-columns: minmax(9rem, 1.35fr) 1fr 1fr 1fr; gap: .75rem; align-items: center; padding: .8rem 1rem; }
+    .row + .row, .row + details, details + .row { border-top: 1px solid var(--line); }
+    .labels { background: #eee5f6; color: #4e3b65; font-size: .88rem; font-weight: 650; }
+    .session { font-variant-numeric: tabular-nums; color: var(--muted); }
+    .state { justify-self: start; background: #eeeaf2; color: #4a4156; padding: .12rem .5rem; border-radius: .3rem; font-size: .88rem; }
+    .running { background: #eadcff; color: #522284; }
+    .finished { background: #e0f1e8; color: #155239; }
+    .error { background: #fee7ea; color: #8a1931; }
+    progress { width: 100%; accent-color: var(--accent); }
+    details { grid-column: 1 / -1; color: var(--muted); font-size: .9rem; }
+    details ul { padding-left: 1.3rem; margin-bottom: 0; }
+    .empty { padding: 1.5rem 1rem; margin: 0; color: var(--muted); }
+    @media (max-width: 38rem) {
+      .wrap { width: calc(100% - 1.5rem); }
+      .hero { grid-template-columns: 1fr; padding-block: 1.5rem; }
+      .feed { text-align: left; }
+      .row { grid-template-columns: minmax(0, 1.4fr) 1fr 1fr; padding-inline: .65rem; gap: .45rem; overflow-wrap: anywhere; }
+      .progress-label { display: none; }
+      .row progress { grid-column: 1 / -1; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <div>
+        <p class="campaign">ZDGNSS_L1L5</p>
+        <h1>L1/L5</h1>
+        <p class="subtitle">Processing-Dashboard</p>
+      </div>
+      <p class="feed" id="feed" aria-live="polite">Status wird geladen</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="toolbar">
+      <h2 id="stages">Processing-Stufen</h2>
+      <div class="actions">
+        <button id="sample" type="button" aria-pressed="false">Beispielansicht</button>
+        <button id="refresh" type="button">Status neu laden</button>
+      </div>
+    </div>
+    <p id="summary" class="note" role="status"></p>
+    <section class="board" aria-labelledby="stages">
+      <div class="row labels" aria-hidden="true"><span>Stufe</span><span>Session</span><span>Status</span><span class="progress-label">Fortschritt</span></div>
+      <div id="rows"></div>
+    </section>
+  </main>
+  <script>
+    const rows = document.querySelector('#rows');
+    const feed = document.querySelector('#feed');
+    const summary = document.querySelector('#summary');
+    const sample = document.querySelector('#sample');
+    const labels = new Map([
+      ['running', 'Läuft'], ['waiting', 'Wartet'], ['finished', 'Abgeschlossen'], ['error', 'Fehler']
+    ]);
+    const example = {
+      PREPARATION: [{session_id: '3360', status: 'finished', progress: 100}],
+      PREPROCESSING: [{session_id: '3360', status: 'running', progress: 55, tasks: [{id: '112', name: 'RESRMS', status: 'running'}]}],
+      CODESCREENING: [{session_id: '3360', status: 'waiting'}],
+      PPP: [{session_id: '3350', status: 'waiting'}],
+      '3DF': [{session_id: '3340', status: 'waiting'}]
+    };
+    let preview = new URLSearchParams(location.search).has('demo');
+    let request;
+
+    function element(tag, className, value) {
+      const node = document.createElement(tag);
+      node.className = className;
+      node.textContent = value;
+      return node;
+    }
+
+    function render(data) {
+      rows.replaceChildren();
+      let total = 0;
+      let running = 0;
+      for (const [stage, sessions] of Object.entries(data)) {
+        if (!Array.isArray(sessions)) continue;
+        for (const session of sessions) {
+          total++;
+          if (session.status === 'running') running++;
+          const state = labels.get(session.status) ?? 'Unbekannt';
+          const row = element('article', 'row', '');
+          const progress = document.createElement('progress');
+          progress.max = 100;
+          if (session.progress != null && Number.isFinite(Number(session.progress))) {
+            progress.value = Math.max(0, Math.min(100, Number(session.progress)));
+          } else {
+            progress.hidden = true;
+          }
+          progress.setAttribute('aria-label', 'Fortschritt ' + stage);
+          row.append(
+            element('strong', '', stage),
+            element('span', 'session', session.session_id ?? '—'),
+            element('span', 'state ' + (labels.has(session.status) ? session.status : ''), state),
+            progress
+          );
+          if (Array.isArray(session.tasks) && session.tasks.length) {
+            const details = document.createElement('details');
+            const list = document.createElement('ul');
+            details.append(element('summary', '', 'BPE-Schritte'), list);
+            for (const task of session.tasks) {
+              const fields = [task.id, task.name, labels.get(task.status) ?? task.status, task.extra];
+              list.append(element('li', '', fields.filter(Boolean).join(' · ')));
+            }
+            row.append(details);
+          }
+          rows.append(row);
+        }
+      }
+      if (!total) rows.append(element('p', 'empty', 'Die Statusquelle meldet derzeit keine Sessions.'));
+      summary.textContent = running + ' laufend · ' + total + ' gemeldete Sessions';
+    }
+
+    async function update() {
+      request?.abort();
+      sample.setAttribute('aria-pressed', String(preview));
+      if (preview) {
+        feed.textContent = 'Beispieldaten';
+        render(example);
+        summary.textContent += ' · Vorschau';
+        return;
+      }
+      const controller = new AbortController();
+      request = controller;
+      feed.textContent = 'Status wird geladen';
+      try {
+        const response = await fetch('status-l1l5.json', {cache: 'no-store', signal: controller.signal});
+        if (!response.ok) throw new Error('Statusquelle nicht verfügbar');
+        const data = await response.json();
+        if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('Ungültige Statusdaten');
+        render(data);
+        feed.textContent = data.updated ? 'Stand ' + data.updated : 'Statusquelle verbunden';
+      } catch (error) {
+        if (controller.signal.aborted) return;
+        feed.textContent = 'Statusquelle nicht verfügbar';
+        summary.textContent = 'Die L1/L5-Statusdatei konnte nicht geladen werden.';
+        rows.replaceChildren(element('p', 'empty', 'Über die Beispielansicht lässt sich das Layout ansehen.'));
+      }
+    }
+
+    sample.addEventListener('click', () => { preview = !preview; update(); });
+    document.querySelector('#refresh').addEventListener('click', () => { preview = false; update(); });
+    setInterval(() => { if (!preview) update(); }, 60000);
+    update();
+  </script>
+</body>
+</html>
