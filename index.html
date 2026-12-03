@@ -15,6 +15,11 @@
     h1 { font-size: clamp(3.5rem, 10vw, 7rem); letter-spacing: -.08em; line-height: 1; margin: .4rem 0; }
     .subtitle { margin: 0; color: #e0c9ff; }
     .feed { margin: 0; text-align: right; color: #e0c9ff; }
+    .views { display: flex; flex-wrap: wrap; gap: .35rem .6rem; padding-bottom: .75rem; }
+    .views a { color: #f2e8ff; padding: .5rem .75rem; border-radius: .45rem; text-decoration: none; }
+    .views a:hover { background: #4a2a6b; }
+    .views a[aria-current="page"] { background: #e7d6fc; color: #2e194a; font-weight: 650; }
+    .views a:focus-visible { outline: 2px solid #e7d6fc; outline-offset: 3px; }
     main { padding-block: 2rem 3rem; }
     h2 { font-size: 1.45rem; margin: 0 0 1rem; }
     summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
@@ -52,13 +57,33 @@
       </div>
       <p class="feed" id="feed" aria-live="polite">Loading status…</p>
     </div>
+    <nav class="wrap views" aria-label="Dashboard">
+      <a href="#status" aria-current="page">Status</a>
+      <a href="#processing">Processing plots</a>
+      <a href="#validation">Validation</a>
+      <a href="#comparison">Comparison</a>
+    </nav>
   </header>
   <main class="wrap">
-    <h2 id="stages">Processing stages</h2>
-    <p id="summary" class="note" role="status"></p>
-    <section class="board" aria-labelledby="stages">
-      <div class="row labels" aria-hidden="true"><span>Stage</span><span>Session</span><span>Status</span><span class="progress-label">Progress</span></div>
-      <div id="rows"></div>
+    <section id="view-status" aria-labelledby="stages">
+      <h2 id="stages">Processing stages</h2>
+      <p id="summary" class="note" role="status"></p>
+      <div class="board">
+        <div class="row labels" aria-hidden="true"><span>Stage</span><span>Session</span><span>Status</span><span class="progress-label">Progress</span></div>
+        <div id="rows"></div>
+      </div>
+    </section>
+    <section id="view-processing" aria-labelledby="processing-title" hidden>
+      <h2 id="processing-title">Processing plots</h2>
+      <p class="board empty">L1/L5 processing plots have not been published yet.</p>
+    </section>
+    <section id="view-validation" aria-labelledby="validation-title" hidden>
+      <h2 id="validation-title">Validation</h2>
+      <p class="board empty">L1/L5 validation has not been set up yet.</p>
+    </section>
+    <section id="view-comparison" aria-labelledby="comparison-title" hidden>
+      <h2 id="comparison-title">Comparison</h2>
+      <p class="board empty">L1/L5 comparison has not been set up yet.</p>
     </section>
   </main>
   <script>
@@ -69,6 +94,21 @@
       ['running', 'Running'], ['waiting', 'Waiting'], ['finished', 'Completed'], ['error', 'Error']
     ]);
     let request;
+    const views = new Map(
+      Array.from(document.querySelectorAll('.views a'), link => {
+        const hash = link.getAttribute('href');
+        return [hash, {link, panel: document.querySelector('#view-' + hash.slice(1))}];
+      })
+    );
+
+    function showView() {
+      const active = views.get(location.hash) ?? views.get('#status');
+      for (const view of views.values()) {
+        view.panel.hidden = view !== active;
+        if (view === active) view.link.setAttribute('aria-current', 'page');
+        else view.link.removeAttribute('aria-current');
+      }
+    }
 
     function element(tag, className, value) {
       const node = document.createElement(tag);
@@ -138,6 +178,8 @@
       }
     }
 
+    window.addEventListener('hashchange', showView);
+    showView();
     setInterval(update, 60000);
     update();
   </script>
