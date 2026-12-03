@@ -96,10 +96,6 @@
         <div id="rows"></div>
       </div>
       <div class="board plot">
-        <h3>Recent processing messages</h3>
-        <div id="messages"></div>
-      </div>
-      <div class="board plot">
         <h3>Current queue</h3>
         <p class="note">Shared Sedna queue from the routine monitor.</p>
         <pre class="queue" id="queue">Loading queue…</pre>
@@ -147,7 +143,6 @@
     const completionPlot = document.querySelector('#completion-plot');
     const historyStage = document.querySelector('#runtime-stage');
     const historyPlot = document.querySelector('#history-plot');
-    const messages = document.querySelector('#messages');
     const queue = document.querySelector('#queue');
     const solutions = {
       R1I: 'Rapid 1-day', R3I: 'Rapid 3-day', F1X: 'Final 1-day', F3I: 'Final 3-day'
@@ -272,19 +267,6 @@
       if (!selected.length) historyPlot.append(element('p', 'note', 'No runtime history available for this stage.'));
     }
 
-    function renderMessages(reports) {
-      messages.replaceChildren();
-      for (const report of reports ?? []) {
-        const details = document.createElement('details');
-        details.open = !messages.childElementCount;
-        const list = document.createElement('ul');
-        for (const [step, state] of report.events) list.append(element('li', '', step + ' · ' + state));
-        details.append(element('summary', '', report.date), list);
-        messages.append(details);
-      }
-      if (!messages.childElementCount) messages.append(element('p', 'note', 'No processing messages reported.'));
-    }
-
     async function updateQueue() {
       try {
         const response = await fetch('/Monitor-ZeroDifference-Processing/sq_output.txt', {cache: 'no-store'});
@@ -364,7 +346,6 @@
         if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('Invalid status data');
         render(data);
         renderPlots(data.processing);
-        renderMessages(data.messages?.reports);
         plots = data.plots ?? {};
         gallery('processing', '', plots.processing);
         for (const group of qcSelectors.keys()) renderQc(group);
