@@ -45,6 +45,12 @@
     .bar-fill { display: block; height: 100%; background: var(--accent); }
     .bar-fill.error { background: #b94060; }
     .matrix { overflow-x: auto; }
+    .queue { overflow-x: auto; font-size: .82rem; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
+    .gallery figure { margin: 0; padding: .65rem; }
+    .gallery img { display: block; width: 100%; height: auto; }
+    .gallery figcaption { margin-top: .4rem; overflow-wrap: anywhere; }
+    .solutions { font: inherit; margin: 0 0 1rem .4rem; }
     table { width: 100%; border-collapse: collapse; font-size: .85rem; }
     th, td { padding: .4rem .55rem; text-align: center; white-space: nowrap; border-bottom: 1px solid var(--line); }
     th:first-child { text-align: left; }
@@ -89,6 +95,15 @@
         <div class="row labels" aria-hidden="true"><span>Stage</span><span>Session</span><span>Status</span><span class="progress-label">Progress</span></div>
         <div id="rows"></div>
       </div>
+      <div class="board plot">
+        <h3>Recent processing messages</h3>
+        <div id="messages"></div>
+      </div>
+      <div class="board plot">
+        <h3>Current queue</h3>
+        <p class="note">Shared Sedna queue from the routine monitor.</p>
+        <pre class="queue" id="queue">Loading queue…</pre>
+      </div>
     </section>
     <section id="view-processing" aria-labelledby="processing-title" hidden>
       <h2 id="processing-title">Processing plots</h2>
@@ -102,14 +117,26 @@
         <p class="note">A check mark indicates a completion flag. A dash indicates that no flag was found.</p>
         <div class="matrix" id="completion-plot"></div>
       </div>
+      <div class="board plot">
+        <h3>Runtime history</h3>
+        <label for="runtime-stage">Stage</label>
+        <select class="solutions" id="runtime-stage"></select>
+        <div id="history-plot"></div>
+      </div>
+      <h3>Processing diagnostics</h3>
+      <div class="gallery" id="processing-gallery"></div>
     </section>
     <section id="view-validation" aria-labelledby="validation-title" hidden>
       <h2 id="validation-title">Validation</h2>
-      <p class="board empty">L1/L5 validation has not been set up yet.</p>
+      <label for="validation-solution">Solution</label>
+      <select class="solutions" id="validation-solution"></select>
+      <div class="gallery" id="validation-gallery"></div>
     </section>
     <section id="view-comparison" aria-labelledby="comparison-title" hidden>
       <h2 id="comparison-title">Comparison</h2>
-      <p class="board empty">L1/L5 comparison has not been set up yet.</p>
+      <label for="comparison-solution">Solution</label>
+      <select class="solutions" id="comparison-solution"></select>
+      <div class="gallery" id="comparison-gallery"></div>
     </section>
   </main>
   <script>
@@ -118,6 +145,18 @@
     const summary = document.querySelector('#summary');
     const runtimePlot = document.querySelector('#runtime-plot');
     const completionPlot = document.querySelector('#completion-plot');
+    const historyStage = document.querySelector('#runtime-stage');
+    const historyPlot = document.querySelector('#history-plot');
+    const messages = document.querySelector('#messages');
+    const queue = document.querySelector('#queue');
+    const solutions = {
+      R1I: 'Rapid 1-day', R3I: 'Rapid 3-day', F1X: 'Final 1-day', F3I: 'Final 3-day'
+    };
+    const qcSelectors = new Map(['validation', 'comparison'].map(group => [
+      group, document.querySelector('#' + group + '-solution')
+    ]));
+    let history = [];
+    let plots = {};
     const labels = new Map([
       ['running', 'Running'], ['waiting', 'Waiting'], ['finished', 'Completed'], ['error', 'Error']
     ]);
@@ -187,10 +226,86 @@
       summary.textContent = running + ' running · ' + total + ' ' + (total === 1 ? 'session' : 'sessions');
     }
 
+    function gallery(group, solution, files) {
+      const parent = document.querySelector('#' + group + '-gallery');
+      parent.replaceChildren();
+      for (const file of files ?? []) {
+        if (!/^[A-Za-z0-9_-]+\.png$/.test(file)) continue;
+        const path = ['plots', group, ...(solution ? [solution] : []), file].join('/');
+        const title = file.replace(/\.png$/, '').replace(/_/g, ' ');
+        const figure = element('figure', 'board', '');
+        const link = document.createElement('a');
+        const image = document.createElement('img');
+        link.href = path;
+        image.src = path;
+        image.loading = 'lazy';
+        image.alt = title;
+        link.append(image);
+        figure.append(link, element('figcaption', '', title));
+        parent.append(figure);
+      }
+      if (!parent.childElementCount) parent.append(element('p', 'note', 'No L1/L5 plots have been published for this view.'));
+    }
+
+    function renderQc(group) {
+      const solution = qcSelectors.get(group).value;
+      gallery(group, solution, plots[group]?.[solution]);
+    }
+
+    function renderHistory() {
+      const selected = history.filter(row => row.stage === historyStage.value);
+      historyPlot.replaceChildren();
+      const longest = Math.max(1, ...selected.map(row => row.seconds));
+      for (const row of selected) {
+        const line = element('div', 'runtime-row', '');
+        const track = element('div', 'bar-track', '');
+        track.setAttribute('aria-hidden', 'true');
+        const bar = element('span', row.errors ? 'bar-fill error' : 'bar-fill', '');
+        bar.style.width = (100 * row.seconds / longest) + '%';
+        track.append(bar);
+        line.append(element('strong', '', row.date), track, element('span', '',
+          Math.floor(row.seconds / 60) + 'm ' + (row.seconds % 60) + 's' +
+          (row.errors ? ' · ' + row.errors + (row.errors === 1 ? ' error' : ' errors') : '')
+        ));
+        historyPlot.append(line);
+      }
+      if (!selected.length) historyPlot.append(element('p', 'note', 'No runtime history available for this stage.'));
+    }
+
+    function renderMessages(reports) {
+      messages.replaceChildren();
+      for (const report of reports ?? []) {
+        const details = document.createElement('details');
+        details.open = !messages.childElementCount;
+        const list = document.createElement('ul');
+        for (const [step, state] of report.events) list.append(element('li', '', step + ' · ' + state));
+        details.append(element('summary', '', report.date), list);
+        messages.append(details);
+      }
+      if (!messages.childElementCount) messages.append(element('p', 'note', 'No processing messages reported.'));
+    }
+
+    async function updateQueue() {
+      try {
+        const response = await fetch('/Monitor-ZeroDifference-Processing/sq_output.txt', {cache: 'no-store'});
+        if (!response.ok) throw new Error('Queue unavailable');
+        queue.textContent = (await response.text()).trim() || 'No jobs in the queue.';
+      } catch {
+        queue.textContent = 'The shared queue is unavailable.';
+      }
+    }
+
     function renderPlots(processing) {
       const runtimes = processing?.runtimes ?? [];
       const days = processing?.completion ?? [];
       const stages = processing?.stages ?? [];
+      history = processing?.history ?? [];
+      const previousStage = historyStage.value;
+      historyStage.replaceChildren();
+      for (const stage of new Set(history.map(row => row.stage))) historyStage.add(new Option(stage, stage));
+      if (history.some(row => row.stage === previousStage)) historyStage.value = previousStage;
+      historyStage.disabled = !history.length;
+      renderHistory();
       runtimePlot.replaceChildren();
       completionPlot.replaceChildren();
 
@@ -249,6 +364,10 @@
         if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('Invalid status data');
         render(data);
         renderPlots(data.processing);
+        renderMessages(data.messages?.reports);
+        plots = data.plots ?? {};
+        gallery('processing', '', plots.processing);
+        for (const group of qcSelectors.keys()) renderQc(group);
         feed.textContent = data.updated ? 'Updated ' + data.updated : 'Status feed connected';
       } catch (error) {
         if (controller.signal.aborted) return;
@@ -260,9 +379,17 @@
     }
 
     window.addEventListener('hashchange', showView);
+    for (const [group, select] of qcSelectors) {
+      for (const [id, title] of Object.entries(solutions)) select.add(new Option(title, id));
+      select.addEventListener('change', () => renderQc(group));
+      renderQc(group);
+    }
+    historyStage.addEventListener('change', renderHistory);
     showView();
     setInterval(update, 60000);
+    setInterval(updateQueue, 60000);
     update();
+    updateQueue();
   </script>
 </body>
 </html>

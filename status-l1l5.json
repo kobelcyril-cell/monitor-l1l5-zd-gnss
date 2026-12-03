@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:01:44+01:00",
+  "updated": "2026-12-03T15:12:51+01:00",
   "PREPARATION": [
     {
       "session_id": "263360",
@@ -19,6 +19,14 @@
   "CODESCREENING": [
     {
       "session_id": "263360",
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
+    }
+  ],
+  "PHASESCREENING": [
+    {
+      "session_id": "263360",
       "status": "running",
       "tasks": [
         {
@@ -27,33 +35,28 @@
           "status": "finished"
         },
         {
-          "id": "050",
-          "name": "ZD_MOD_OSBFIL",
-          "status": "finished"
-        },
-        {
           "id": "100",
-          "name": "ZD_GPSEST_DELOLD_P",
+          "name": "ZD_MKCLUS",
           "status": "finished"
         },
         {
           "id": "101",
-          "name": "ZD_GPSEST_ADDNEQ2_E",
+          "name": "ZD_CLKEST_CLU",
           "status": "running"
         },
         {
           "id": "102",
-          "name": "ZD_ADDNEQ2",
+          "name": "ZD_MAUPRP_P",
           "status": "waiting"
         },
         {
           "id": "103",
-          "name": "ZD_ORBGENA",
+          "name": "ZD_MAUPRP_E",
           "status": "waiting"
         },
         {
           "id": "104",
-          "name": "ZD_FIND_OUTLIER_STA",
+          "name": "ZD_MPR_XTR",
           "status": "waiting"
         },
         {
@@ -63,32 +66,17 @@
         },
         {
           "id": "111",
-          "name": "ZD_GP_AD_GP_E",
+          "name": "ZD_GPSESTCP_E",
           "status": "waiting"
         },
         {
           "id": "112",
-          "name": "ZD_GPSXTR",
+          "name": "ZD_ADDNEQ2",
           "status": "waiting"
         },
         {
           "id": "113",
-          "name": "ZD_RES_CHK",
-          "status": "waiting"
-        },
-        {
-          "id": "114",
-          "name": "ZD_RESRMS",
-          "status": "waiting"
-        },
-        {
-          "id": "115",
-          "name": "ZD_MRKOB__P",
-          "status": "waiting"
-        },
-        {
-          "id": "116",
-          "name": "ZD_MRKOB__E",
+          "name": "ZD_ORBGENA",
           "status": "waiting"
         },
         {
@@ -98,46 +86,61 @@
         },
         {
           "id": "121",
-          "name": "ZD_GPSEST_ADDNEQ2_OSBR_E",
+          "name": "ZD_GPSESTCP_E",
           "status": "waiting"
         },
         {
           "id": "122",
-          "name": "ZD_ADDNEQ2",
-          "status": "waiting"
-        },
-        {
-          "id": "123",
-          "name": "ZD_ADDNEQ2_P",
-          "status": "waiting"
-        },
-        {
-          "id": "124",
-          "name": "ZD_ADDNEQ2_E",
-          "status": "waiting"
-        },
-        {
-          "id": "125",
-          "name": "ZD_OSBMERGE",
+          "name": "ZD_GPSXTR",
           "status": "waiting"
         },
         {
           "id": "130",
-          "name": "ZD_GPSEST_DELOLD_P",
+          "name": "ZD_RES_CHK",
           "status": "waiting"
         },
         {
-          "id": "131",
-          "name": "ZD_GPSESTC_E",
+          "id": "140",
+          "name": "ZD_RESRMS_MAX",
           "status": "waiting"
         },
         {
-          "id": "132",
+          "id": "141",
+          "name": "ZD_MRKOB__P",
+          "status": "waiting"
+        },
+        {
+          "id": "142",
+          "name": "ZD_MRKOB__E",
+          "status": "waiting"
+        },
+        {
+          "id": "150",
+          "name": "ZD_ITE_PHASE_THR",
+          "status": "waiting"
+        },
+        {
+          "id": "160",
+          "name": "ZD_SOS_UPDATE",
+          "status": "waiting"
+        },
+        {
+          "id": "170",
           "name": "ZD_CCRNXC",
           "status": "waiting"
         },
         {
-          "id": "200",
+          "id": "900",
+          "name": "ZD_CHKPRC_PS",
+          "status": "waiting"
+        },
+        {
+          "id": "901",
+          "name": "ZD_CHECK_MAUPRP_DEL",
+          "status": "waiting"
+        },
+        {
+          "id": "902",
           "name": "ZD_CHECK_MIN_STA",
           "status": "waiting"
         },
@@ -147,7 +150,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 12
+      "progress": 8
     }
   ],
   "processing": {
@@ -162,6 +165,12 @@
         "stage": "PREPROCESSING",
         "date": "2026-12-02",
         "seconds": 249,
+        "errors": 0
+      },
+      {
+        "stage": "CODESCREENING",
+        "date": "2026-12-02",
+        "seconds": 651,
         "errors": 0
       }
     ],
@@ -188,9 +197,135 @@
         "date": "2026-12-02",
         "stages": [
           "PREPARATION",
-          "PREPROCESSING"
+          "PREPROCESSING",
+          "CODESCREENING"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "stage": "CODESCREENING",
+        "date": "2026-12-02",
+        "seconds": 651,
+        "errors": 0
+      },
+      {
+        "stage": "PREPARATION",
+        "date": "2026-12-02",
+        "seconds": 615,
+        "errors": 0
+      },
+      {
+        "stage": "PREPROCESSING",
+        "date": "2026-12-02",
+        "seconds": 249,
+        "errors": 0
+      }
+    ]
+  },
+  "messages": {
+    "reports": [
+      {
+        "date": "2026-12-02",
+        "events": [
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "FIND_OUTLIER_STA",
+            "finished"
+          ],
+          [
+            "FIND_OUTLIER_STA",
+            "started"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "CHECK_SAT_GAPS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_GAPS",
+            "started"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "started"
+          ],
+          [
+            "CHECK_OBSENTRIES",
+            "finished"
+          ],
+          [
+            "CHECK_OBSENTRIES",
+            "started"
+          ],
+          [
+            "STATION_SELECTION",
+            "finished"
+          ],
+          [
+            "STATION_SELECTION",
+            "started"
+          ]
         ]
       }
     ]
+  },
+  "plots": {
+    "processing": [
+      "amb_stats.png",
+      "amb_total.png",
+      "deleted_files.png",
+      "gpsxtr_fil.png",
+      "gpsxtr_obs.png",
+      "gpsxtr_par.png",
+      "gpsxtr_rms.png",
+      "large_obs_files.png",
+      "num_obs_files.png",
+      "obsxtr_bad.png",
+      "obsxtr_sat.png",
+      "obsxtr_total.png",
+      "obsxtr_usable.png",
+      "satellite_flags_overview.png",
+      "sol_station_status.png",
+      "station_checks.png"
+    ],
+    "validation": {
+      "R1I": [],
+      "R3I": [],
+      "F1X": [],
+      "F3I": []
+    },
+    "comparison": {
+      "R1I": [],
+      "R3I": [],
+      "F1X": [],
+      "F3I": []
+    }
   }
 }
