@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:25:04+01:00",
+  "updated": "2026-12-03T17:30:04+01:00",
   "PREPARATION": [
     {
       "session_id": "263360",
@@ -83,71 +83,214 @@
   "CLKDEN": [
     {
       "session_id": "263360",
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
+    }
+  ],
+  "PPP": [
+    {
+      "session_id": "263350",
       "status": "running",
       "tasks": [
         {
           "id": "001",
           "name": "ZD_STATUS",
-          "status": "finished"
-        },
-        {
-          "id": "100",
-          "name": "ZD_COPY_FIL_CLKD",
-          "status": "finished"
-        },
-        {
-          "id": "200",
-          "name": "ZD_GPSEST_P",
-          "status": "finished"
-        },
-        {
-          "id": "201",
-          "name": "ZD_GPSEST_E",
-          "status": "finished"
-        },
-        {
-          "id": "250",
-          "name": "ZD_TRPMERGE",
-          "status": "finished"
-        },
-        {
-          "id": "300",
-          "name": "ZD_PRE_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "301",
-          "name": "ZD_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "302",
-          "name": "ZD_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "303",
-          "name": "ZD_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "400",
-          "name": "ZD_CLKEST",
           "status": "running"
         },
         {
-          "id": "401",
+          "id": "002",
+          "name": "ZD_COPY_PPP",
+          "status": "waiting"
+        },
+        {
+          "id": "003",
+          "name": "ZD_COPY_OBS",
+          "status": "waiting"
+        },
+        {
+          "id": "004",
+          "name": "ZD_INIT_HOI",
+          "status": "waiting"
+        },
+        {
+          "id": "100",
+          "name": "ZD_DEL_RXO",
+          "status": "waiting"
+        },
+        {
+          "id": "121",
           "name": "ZD_CCRNXC",
           "status": "waiting"
         },
         {
-          "id": "402",
-          "name": "ZD_CCRNXC",
+          "id": "122",
+          "name": "ZD_RNXCLK",
           "status": "waiting"
         },
         {
-          "id": "500",
-          "name": "ZD_DEL_RES_CLKD",
+          "id": "201",
+          "name": "ZD_RNXGRA",
+          "status": "waiting"
+        },
+        {
+          "id": "221",
+          "name": "ZD_RNXSMTAP",
+          "status": "waiting"
+        },
+        {
+          "id": "222",
+          "name": "ZD_RNXSMT_P",
+          "status": "waiting"
+        },
+        {
+          "id": "231",
+          "name": "ZD_RXOBV3AP_PPP",
+          "status": "waiting"
+        },
+        {
+          "id": "232",
+          "name": "ZD_RXOBV3_P_PPP",
+          "status": "waiting"
+        },
+        {
+          "id": "233",
+          "name": "ZD_CRDMRDAT",
+          "status": "waiting"
+        },
+        {
+          "id": "241",
+          "name": "ZD_CODSPP_P",
+          "status": "waiting"
+        },
+        {
+          "id": "242",
+          "name": "ZD_CODSPP_E",
+          "status": "waiting"
+        },
+        {
+          "id": "243",
+          "name": "ZD_CODXTRP",
+          "status": "waiting"
+        },
+        {
+          "id": "244",
+          "name": "ZD_CRDMERGE",
+          "status": "waiting"
+        },
+        {
+          "id": "281",
+          "name": "ZD_MAUPRPAP",
+          "status": "waiting"
+        },
+        {
+          "id": "282",
+          "name": "ZD_MAUPRP_P_PPP",
+          "status": "waiting"
+        },
+        {
+          "id": "283",
+          "name": "ZD_MPRXTR",
+          "status": "waiting"
+        },
+        {
+          "id": "301",
+          "name": "ZD_PPPEDTAP",
+          "status": "waiting"
+        },
+        {
+          "id": "302",
+          "name": "ZD_PPPEDT_P",
+          "status": "waiting"
+        },
+        {
+          "id": "303",
+          "name": "ZD_GPSXTRP",
+          "status": "waiting"
+        },
+        {
+          "id": "304",
+          "name": "ZD_PPP_RES_SUM",
+          "status": "waiting"
+        },
+        {
+          "id": "311",
+          "name": "ZD_PPP_IAR",
+          "status": "waiting"
+        },
+        {
+          "id": "312",
+          "name": "ZD_PPPIARAP",
+          "status": "waiting"
+        },
+        {
+          "id": "313",
+          "name": "ZD_PPPIAR_P",
+          "status": "waiting"
+        },
+        {
+          "id": "314",
+          "name": "ZD_IARXTR",
+          "status": "waiting"
+        },
+        {
+          "id": "321",
+          "name": "ZD_TIMESTAP",
+          "status": "waiting"
+        },
+        {
+          "id": "322",
+          "name": "ZD_TIMEST_P",
+          "status": "waiting"
+        },
+        {
+          "id": "323",
+          "name": "ZD_GPSXTRP",
+          "status": "waiting"
+        },
+        {
+          "id": "324",
+          "name": "ZD_RESRMS",
+          "status": "waiting"
+        },
+        {
+          "id": "331",
+          "name": "ZD_CRDMERGE",
+          "status": "waiting"
+        },
+        {
+          "id": "600",
+          "name": "ZD_PHACMB_P",
+          "status": "waiting"
+        },
+        {
+          "id": "601",
+          "name": "ZD_MERGECRDP",
+          "status": "waiting"
+        },
+        {
+          "id": "602",
+          "name": "ZD_DEL_RXO",
+          "status": "waiting"
+        },
+        {
+          "id": "901",
+          "name": "ZD_PPP_SUM",
+          "status": "waiting"
+        },
+        {
+          "id": "902",
+          "name": "ZD_CHECK_PPP_RMS",
+          "status": "waiting"
+        },
+        {
+          "id": "903",
+          "name": "ZD_CHECK_PPP_COVERAGE",
+          "status": "waiting"
+        },
+        {
+          "id": "904",
+          "name": "ZD_DEL_RES_PPP",
           "status": "waiting"
         },
         {
@@ -156,7 +299,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 64
+      "progress": 0
     }
   ],
   "processing": {
@@ -220,6 +363,12 @@
         "date": "2026-12-02",
         "seconds": 115,
         "errors": 0
+      },
+      {
+        "stage": "CLKDEN",
+        "date": "2026-12-02",
+        "seconds": 510,
+        "errors": 0
       }
     ],
     "stages": [
@@ -242,6 +391,10 @@
     ],
     "completion": [
       {
+        "date": "2026-12-01",
+        "stages": []
+      },
+      {
         "date": "2026-12-02",
         "stages": [
           "PREPARATION",
@@ -252,7 +405,8 @@
           "AR",
           "IA",
           "FINISH",
-          "3D"
+          "3D",
+          "CLKDEN"
         ]
       }
     ],
@@ -273,6 +427,12 @@
         "stage": "ARCSPLIT",
         "date": "2026-12-02",
         "seconds": 23,
+        "errors": 0
+      },
+      {
+        "stage": "CLKDEN",
+        "date": "2026-12-02",
+        "seconds": 510,
         "errors": 0
       },
       {
