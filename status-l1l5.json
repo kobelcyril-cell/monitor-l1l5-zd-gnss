@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:20:04+01:00",
+  "updated": "2026-12-04T16:25:04+01:00",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -85,62 +85,62 @@
         {
           "id": "123",
           "name": "ZD_ITE_PRE_CLK",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "130",
           "name": "ZD_PRE_ELIM_CLK",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "140",
           "name": "ZD_ADDNEQ2_DATFIL",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "141",
           "name": "ZD_FIX_CHK",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "149",
           "name": "ZD_LAPACK",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "150",
           "name": "ZD_ADDNEQ2",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "151",
           "name": "ZD_CCRNXC",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "155",
           "name": "ZD_ADDNEQ2",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "170",
           "name": "ZD_ADDNEQ2_CLK_P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "171",
           "name": "ZD_ADDNEQ2_CLK_E",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "180",
           "name": "ZD_CCRNXC",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "190",
           "name": "ZD_ORBGENF",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "200",
@@ -163,7 +163,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 36
+      "progress": 80
     }
   ],
   "AR": [
