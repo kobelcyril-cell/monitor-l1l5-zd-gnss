@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:25:04+01:00",
+  "updated": "2026-12-04T16:30:18+01:00",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -35,6 +35,14 @@
   "FA": [
     {
       "session_id": "263370",
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
+    }
+  ],
+  "AR": [
+    {
+      "session_id": "263370",
       "status": "running",
       "tasks": [
         {
@@ -43,118 +51,103 @@
           "status": "finished"
         },
         {
-          "id": "099",
-          "name": "ZD_ORBGEN",
+          "id": "050",
+          "name": "ZD_COPY_APR_AR",
           "status": "finished"
         },
         {
           "id": "100",
-          "name": "ZD_GEN_NEQ_P",
-          "status": "finished"
-        },
-        {
-          "id": "101",
-          "name": "ZD_GEN_NEQ_E",
-          "status": "finished"
-        },
-        {
-          "id": "105",
-          "name": "ZD_ADD_LEO",
+          "name": "ZD_SATMRK",
           "status": "finished"
         },
         {
           "id": "110",
-          "name": "ZD_ADDNEQ2_DELNEQ",
+          "name": "ZD_GPSEST_P",
           "status": "finished"
         },
         {
-          "id": "120",
-          "name": "ZD_PRE_ELIM_CLK_P",
-          "status": "finished"
-        },
-        {
-          "id": "121",
-          "name": "ZD_WAIT",
-          "status": "finished"
-        },
-        {
-          "id": "122",
-          "name": "ZD_PRE_ELIM_CLK_E",
-          "status": "finished"
-        },
-        {
-          "id": "123",
-          "name": "ZD_ITE_PRE_CLK",
-          "status": "finished"
-        },
-        {
-          "id": "130",
-          "name": "ZD_PRE_ELIM_CLK",
-          "status": "finished"
-        },
-        {
-          "id": "140",
-          "name": "ZD_ADDNEQ2_DATFIL",
-          "status": "finished"
-        },
-        {
-          "id": "141",
-          "name": "ZD_FIX_CHK",
-          "status": "finished"
-        },
-        {
-          "id": "149",
-          "name": "ZD_LAPACK",
-          "status": "finished"
-        },
-        {
-          "id": "150",
-          "name": "ZD_ADDNEQ2",
-          "status": "finished"
-        },
-        {
-          "id": "151",
-          "name": "ZD_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "155",
-          "name": "ZD_ADDNEQ2",
-          "status": "finished"
-        },
-        {
-          "id": "170",
-          "name": "ZD_ADDNEQ2_CLK_P",
-          "status": "finished"
-        },
-        {
-          "id": "171",
-          "name": "ZD_ADDNEQ2_CLK_E",
-          "status": "finished"
-        },
-        {
-          "id": "180",
-          "name": "ZD_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "190",
-          "name": "ZD_ORBGENF",
+          "id": "111",
+          "name": "ZD_GPSEST_E",
           "status": "running"
         },
         {
-          "id": "200",
-          "name": "ZD_SOLTYPE",
+          "id": "112",
+          "name": "ZD_PHABIA",
           "status": "waiting"
         },
         {
-          "id": "300",
-          "name": "ZD_GPSXTR",
+          "id": "120",
+          "name": "ZD_GPSEST_P",
+          "status": "waiting"
+        },
+        {
+          "id": "121",
+          "name": "ZD_GPSEST_E",
+          "status": "waiting"
+        },
+        {
+          "id": "130",
+          "name": "ZD_GPSEST_P",
+          "status": "waiting"
+        },
+        {
+          "id": "131",
+          "name": "ZD_GPSEST_E",
+          "status": "waiting"
+        },
+        {
+          "id": "132",
+          "name": "ZD_STDPRE",
+          "status": "waiting"
+        },
+        {
+          "id": "133",
+          "name": "ZD_PHACOR",
+          "status": "waiting"
+        },
+        {
+          "id": "134",
+          "name": "ZD_CHECK_AR_SAT",
+          "status": "waiting"
+        },
+        {
+          "id": "135",
+          "name": "ZD_PHACOR_POST",
+          "status": "waiting"
+        },
+        {
+          "id": "140",
+          "name": "ZD_ORBGEN",
+          "status": "waiting"
+        },
+        {
+          "id": "141",
+          "name": "ZD_PHACMB",
+          "status": "waiting"
+        },
+        {
+          "id": "150",
+          "name": "ZD_GPSEST_P",
+          "status": "waiting"
+        },
+        {
+          "id": "151",
+          "name": "ZD_GPSEST_E",
+          "status": "waiting"
+        },
+        {
+          "id": "161",
+          "name": "ZD_IAR_STA",
+          "status": "waiting"
+        },
+        {
+          "id": "200",
+          "name": "COPY_APR_AR_new",
           "status": "waiting"
         },
         {
           "id": "900",
-          "name": "ZD_CHKPRC_SOL",
+          "name": "ZD_CHKPRC_AR",
           "status": "waiting"
         },
         {
@@ -163,15 +156,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 80
-    }
-  ],
-  "AR": [
-    {
-      "session_id": "263360",
-      "status": "finished",
-      "tasks": [],
-      "progress": 100
+      "progress": 18
     }
   ],
   "IA": [
@@ -455,9 +440,9 @@
         "errors": 0
       },
       {
-        "stage": "AR",
-        "date": "2026-12-02",
-        "seconds": 1511,
+        "stage": "FA",
+        "date": "2026-12-03",
+        "seconds": 2563,
         "errors": 0
       },
       {
@@ -535,7 +520,8 @@
           "PREPARATION",
           "PREPROCESSING",
           "CODESCREENING",
-          "PHASESCREENING"
+          "PHASESCREENING",
+          "FA"
         ]
       }
     ],
@@ -610,6 +596,12 @@
         "stage": "CODESCREENING",
         "date": "2026-12-03",
         "seconds": 1323,
+        "errors": 0
+      },
+      {
+        "stage": "FA",
+        "date": "2026-12-03",
+        "seconds": 2563,
         "errors": 0
       },
       {
