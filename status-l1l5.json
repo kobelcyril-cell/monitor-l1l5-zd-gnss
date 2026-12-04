@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:30:22+01:00",
+  "updated": "2026-12-04T14:35:17+01:00",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -73,42 +73,42 @@
         {
           "id": "131",
           "name": "ZD_ORBGEN_APR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "132",
           "name": "ZD_CHECK_SAT_RMS",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "140",
           "name": "ZD_RNXSMTAP",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "141",
           "name": "ZD_RNXSMT_P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "142",
           "name": "ZD_RXOBV3GP",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "143",
           "name": "ZD_RXOBV3_P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "150",
           "name": "ZD_CHECK_SAT_GAPS",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "151",
           "name": "ZD_MANMRK",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "160",
@@ -118,7 +118,7 @@
         {
           "id": "200",
           "name": "ZD_CHECK_MIN_STA",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "999",
@@ -126,7 +126,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 54
+      "progress": 83
     }
   ],
   "PREPROCESSING": [
@@ -603,6 +603,22 @@
       {
         "date": "2026-12-03",
         "events": [
+          [
+            "CHECK_SAT_GAPS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_GAPS",
+            "started"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "started"
+          ],
           [
             "CHECK_OBSENTRIES",
             "finished"
