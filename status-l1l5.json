@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:25:03+01:00",
+  "updated": "2026-12-04T15:40:03+01:00",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -97,17 +97,17 @@
         {
           "id": "130",
           "name": "ZD_RES_CHK",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "140",
           "name": "ZD_RESRMS_MAX",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "141",
           "name": "ZD_MRKOB__P",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "142",
@@ -150,7 +150,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 54
+      "progress": 62
     }
   ],
   "FA": [
