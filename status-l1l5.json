@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:05:04+01:00",
+  "updated": "2026-12-04T18:10:23+01:00",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -67,48 +67,73 @@
   "ARCSPLIT": [
     {
       "session_id": "263370",
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
+    }
+  ],
+  "3D": [
+    {
+      "session_id": "263370",
       "status": "running",
       "tasks": [
         {
           "id": "001",
           "name": "ZD_STATUS",
-          "status": "finished"
-        },
-        {
-          "id": "090",
-          "name": "ZD_ARCSPLIT_CHECK",
-          "status": "finished"
-        },
-        {
-          "id": "100",
-          "name": "ZD_ARCSPLIT_ORBGEN",
           "status": "running"
         },
         {
-          "id": "110",
-          "name": "ZD_ARCSPLIT_EVAL",
+          "id": "200",
+          "name": "ZD_COOVEL",
           "status": "waiting"
         },
         {
-          "id": "120",
-          "name": "ZD_ARCSPLIT_SATCRUX",
+          "id": "201",
+          "name": "ZD_POLUPD",
+          "status": "waiting"
+        },
+        {
+          "id": "300",
+          "name": "ZD_ADDNEQ2_LA_P",
+          "status": "waiting"
+        },
+        {
+          "id": "301",
+          "name": "ZD_ADDNEQ2_LA_E",
+          "status": "waiting"
+        },
+        {
+          "id": "400",
+          "name": "ZD_ORBGEN",
+          "status": "waiting"
+        },
+        {
+          "id": "401",
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
+        },
+        {
+          "id": "500",
+          "name": "ZD_STDPRE",
+          "status": "waiting"
+        },
+        {
+          "id": "600",
+          "name": "ZD_SAVE_RES_3D",
+          "status": "waiting"
+        },
+        {
+          "id": "700",
+          "name": "ZD_DEL_RES_3D",
           "status": "waiting"
         },
         {
           "id": "999",
-          "name": "DUMMY",
+          "name": "ZD_STATUS",
           "status": "waiting"
         }
       ],
-      "progress": 33
-    }
-  ],
-  "3D": [
-    {
-      "session_id": "263360",
-      "status": "finished",
-      "tasks": [],
-      "progress": 100
+      "progress": 0
     }
   ],
   "CLKDEN": [
@@ -384,9 +409,9 @@
         "errors": 0
       },
       {
-        "stage": "3D",
-        "date": "2026-12-02",
-        "seconds": 115,
+        "stage": "ARCSPLIT",
+        "date": "2026-12-03",
+        "seconds": 180,
         "errors": 0
       },
       {
@@ -519,6 +544,12 @@
         "stage": "AR",
         "date": "2026-12-03",
         "seconds": 2490,
+        "errors": 0
+      },
+      {
+        "stage": "ARCSPLIT",
+        "date": "2026-12-03",
+        "seconds": 180,
         "errors": 0
       },
       {
