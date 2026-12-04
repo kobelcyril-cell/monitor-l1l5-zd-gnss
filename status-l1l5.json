@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:00:04+01:00",
+  "updated": "2026-12-04T16:20:04+01:00",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -80,12 +80,12 @@
         {
           "id": "122",
           "name": "ZD_PRE_ELIM_CLK_E",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "123",
           "name": "ZD_ITE_PRE_CLK",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "130",
@@ -163,7 +163,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 32
+      "progress": 36
     }
   ],
   "AR": [
