@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:25:03+01:00",
+  "updated": "2026-12-04T14:30:22+01:00",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -13,12 +13,12 @@
         {
           "id": "100",
           "name": "ZD_COPY_OBS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "101",
           "name": "ZD_COPY_REF",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "102",
@@ -38,42 +38,42 @@
         {
           "id": "105",
           "name": "ZD_CHECK_GRD_FILES",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "106",
           "name": "ZD_MOD_FIX",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "110",
           "name": "ZD_STATION_SELECTION",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "120",
           "name": "ZD_CHECK_OBSENTRIES",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "121",
           "name": "ZD_CHECK_VAPL_ENTRIES",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "122",
           "name": "ZD_NUM_OBSFIL",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "130",
           "name": "ZD_COOVEL",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "131",
           "name": "ZD_ORBGEN_APR",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "132",
@@ -126,7 +126,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 16
+      "progress": 54
     }
   ],
   "PREPROCESSING": [
@@ -600,6 +600,27 @@
   },
   "messages": {
     "reports": [
+      {
+        "date": "2026-12-03",
+        "events": [
+          [
+            "CHECK_OBSENTRIES",
+            "finished"
+          ],
+          [
+            "CHECK_OBSENTRIES",
+            "started"
+          ],
+          [
+            "STATION_SELECTION",
+            "finished"
+          ],
+          [
+            "STATION_SELECTION",
+            "started"
+          ]
+        ]
+      },
       {
         "date": "2026-12-02",
         "events": [
