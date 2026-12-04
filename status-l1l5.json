@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:40:03+01:00",
+  "updated": "2026-12-04T16:45:04+01:00",
   "PREPARATION": [
     {
       "session_id": "263370",
@@ -103,12 +103,12 @@
         {
           "id": "133",
           "name": "ZD_PHACOR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "134",
           "name": "ZD_CHECK_AR_SAT",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "135",
@@ -156,7 +156,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 50
+      "progress": 54
     }
   ],
   "IA": [
