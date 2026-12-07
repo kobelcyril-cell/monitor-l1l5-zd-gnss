@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:25:17+01:00",
+  "updated": "2026-12-07T16:30:03+01:00",
   "PREPARATION": [
     {
       "session_id": "263400",
@@ -88,47 +88,52 @@
         {
           "id": "001",
           "name": "ZD_STATUS",
-          "status": "running"
+          "status": "finished"
+        },
+        {
+          "id": "100",
+          "name": "ZD_COPY_FIL_CLKD",
+          "status": "finished"
         },
         {
           "id": "200",
           "name": "ZD_GPSEST_P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "201",
           "name": "ZD_GPSEST_E",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "250",
           "name": "ZD_TRPMERGE",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "300",
           "name": "ZD_PRE_CCRNXC",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "301",
           "name": "ZD_CCRNXC",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "302",
           "name": "ZD_CCRNXC",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "303",
           "name": "ZD_CCRNXC",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "400",
           "name": "ZD_CLKEST",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "401",
@@ -151,7 +156,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 0
+      "progress": 64
     }
   ],
   "PPP": [
