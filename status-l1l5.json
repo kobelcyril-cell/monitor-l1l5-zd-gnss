@@ -1,11 +1,132 @@
 {
-  "updated": "2026-12-04T18:10:23+01:00",
+  "updated": "2026-12-07T14:25:23+01:00",
   "PREPARATION": [
     {
-      "session_id": "263370",
-      "status": "finished",
-      "tasks": [],
-      "progress": 100
+      "session_id": "263400",
+      "status": "running",
+      "tasks": [
+        {
+          "id": "001",
+          "name": "ZD_CHECK_CAMP",
+          "status": "finished"
+        },
+        {
+          "id": "100",
+          "name": "ZD_COPY_OBS",
+          "status": "running"
+        },
+        {
+          "id": "101",
+          "name": "ZD_COPY_REF",
+          "status": "finished"
+        },
+        {
+          "id": "102",
+          "name": "ZD_INIT_BRD",
+          "status": "finished"
+        },
+        {
+          "id": "103",
+          "name": "ZD_INIT_HOI",
+          "status": "finished"
+        },
+        {
+          "id": "104",
+          "name": "ZD_INIT_VMF",
+          "status": "finished"
+        },
+        {
+          "id": "105",
+          "name": "ZD_CHECK_GRD_FILES",
+          "status": "finished"
+        },
+        {
+          "id": "106",
+          "name": "ZD_MOD_FIX",
+          "status": "finished"
+        },
+        {
+          "id": "110",
+          "name": "ZD_STATION_SELECTION",
+          "status": "waiting"
+        },
+        {
+          "id": "120",
+          "name": "ZD_CHECK_OBSENTRIES",
+          "status": "waiting"
+        },
+        {
+          "id": "121",
+          "name": "ZD_CHECK_VAPL_ENTRIES",
+          "status": "waiting"
+        },
+        {
+          "id": "122",
+          "name": "ZD_NUM_OBSFIL",
+          "status": "waiting"
+        },
+        {
+          "id": "130",
+          "name": "ZD_COOVEL",
+          "status": "waiting"
+        },
+        {
+          "id": "131",
+          "name": "ZD_ORBGEN_APR",
+          "status": "waiting"
+        },
+        {
+          "id": "132",
+          "name": "ZD_CHECK_SAT_RMS",
+          "status": "waiting"
+        },
+        {
+          "id": "140",
+          "name": "ZD_RNXSMTAP",
+          "status": "waiting"
+        },
+        {
+          "id": "141",
+          "name": "ZD_RNXSMT_P",
+          "status": "waiting"
+        },
+        {
+          "id": "142",
+          "name": "ZD_RXOBV3GP",
+          "status": "waiting"
+        },
+        {
+          "id": "143",
+          "name": "ZD_RXOBV3_P",
+          "status": "waiting"
+        },
+        {
+          "id": "150",
+          "name": "ZD_CHECK_SAT_GAPS",
+          "status": "waiting"
+        },
+        {
+          "id": "151",
+          "name": "ZD_MANMRK",
+          "status": "waiting"
+        },
+        {
+          "id": "160",
+          "name": "ZD_MKCLUS",
+          "status": "waiting"
+        },
+        {
+          "id": "200",
+          "name": "ZD_CHECK_MIN_STA",
+          "status": "waiting"
+        },
+        {
+          "id": "999",
+          "name": "ZD_STATUS",
+          "status": "waiting"
+        }
+      ],
+      "progress": 29
     }
   ],
   "PREPROCESSING": [
@@ -361,12 +482,6 @@
   "processing": {
     "runtimes": [
       {
-        "stage": "PREPARATION",
-        "date": "2026-12-03",
-        "seconds": 970,
-        "errors": 0
-      },
-      {
         "stage": "PREPROCESSING",
         "date": "2026-12-03",
         "seconds": 532,
@@ -471,6 +586,10 @@
           "IA",
           "FINISH"
         ]
+      },
+      {
+        "date": "2026-12-06",
+        "stages": []
       }
     ],
     "history": [
