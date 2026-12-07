@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:35:18+01:00",
+  "updated": "2026-12-07T14:40:29+01:00",
   "PREPARATION": [
     {
       "session_id": "263400",
@@ -39,57 +39,57 @@
         {
           "id": "101",
           "name": "ZD_GPSEST_ADDNEQ2_E",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "102",
           "name": "ZD_ADDNEQ2",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "103",
           "name": "ZD_ORBGENA",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "104",
           "name": "ZD_FIND_OUTLIER_STA",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "110",
           "name": "ZD_GPSEST_DELOLD_P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "111",
           "name": "ZD_GP_AD_GP_E",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "112",
           "name": "ZD_GPSXTR",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "113",
           "name": "ZD_RES_CHK",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "114",
           "name": "ZD_RESRMS",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "115",
           "name": "ZD_MRKOB__P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "116",
           "name": "ZD_MRKOB__E",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "120",
@@ -147,7 +147,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 12
+      "progress": 52
     }
   ],
   "PHASESCREENING": [
@@ -740,6 +740,14 @@
       {
         "date": "2026-12-06",
         "events": [
+          [
+            "FIND_OUTLIER_STA",
+            "finished"
+          ],
+          [
+            "FIND_OUTLIER_STA",
+            "started"
+          ],
           [
             "ZD_CHECK_MIN_STA",
             "finished"
