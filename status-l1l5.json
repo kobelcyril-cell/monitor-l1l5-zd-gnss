@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:25:04+01:00",
+  "updated": "2026-12-09T20:45:04+01:00",
   "PREPARATION": [
     {
       "session_id": "263420",
@@ -8,7 +8,7 @@
         {
           "id": "001",
           "name": "ZD_CHECK_CAMP",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "100",
@@ -28,12 +28,12 @@
         {
           "id": "103",
           "name": "ZD_INIT_HOI",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "104",
           "name": "ZD_INIT_VMF",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "105",
@@ -126,7 +126,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 0
+      "progress": 12
     }
   ],
   "PREPROCESSING": [
