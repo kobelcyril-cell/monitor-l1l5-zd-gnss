@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:05:14+01:00",
+  "updated": "2026-12-09T21:10:14+01:00",
   "PREPARATION": [
     {
       "session_id": "263420",
@@ -44,62 +44,62 @@
         {
           "id": "102",
           "name": "ZD_ADDNEQ2",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "103",
           "name": "ZD_ORBGENA",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "104",
           "name": "ZD_FIND_OUTLIER_STA",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "110",
           "name": "ZD_GPSEST_DELOLD_P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "111",
           "name": "ZD_GP_AD_GP_E",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "112",
           "name": "ZD_GPSXTR",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "113",
           "name": "ZD_RES_CHK",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "114",
           "name": "ZD_RESRMS",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "115",
           "name": "ZD_MRKOB__P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "116",
           "name": "ZD_MRKOB__E",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "120",
           "name": "ZD_GPSEST_DELOLD_P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "121",
           "name": "ZD_GPSEST_ADDNEQ2_OSBR_E",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "122",
@@ -147,7 +147,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 16
+      "progress": 60
     }
   ],
   "PHASESCREENING": [
@@ -772,6 +772,14 @@
       {
         "date": "2026-12-08",
         "events": [
+          [
+            "FIND_OUTLIER_STA",
+            "finished"
+          ],
+          [
+            "FIND_OUTLIER_STA",
+            "started"
+          ],
           [
             "ZD_CHECK_MIN_STA",
             "finished"
