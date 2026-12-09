@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:45:04+01:00",
+  "updated": "2026-12-09T20:50:17+01:00",
   "PREPARATION": [
     {
       "session_id": "263420",
@@ -13,17 +13,17 @@
         {
           "id": "100",
           "name": "ZD_COPY_OBS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "101",
           "name": "ZD_COPY_REF",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "102",
           "name": "ZD_INIT_BRD",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "103",
@@ -38,17 +38,17 @@
         {
           "id": "105",
           "name": "ZD_CHECK_GRD_FILES",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "106",
           "name": "ZD_MOD_FIX",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "110",
           "name": "ZD_STATION_SELECTION",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "120",
@@ -126,7 +126,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 12
+      "progress": 33
     }
   ],
   "PREPROCESSING": [
@@ -750,6 +750,15 @@
   "messages": {
     "reports": [
       {
+        "date": "2026-12-08",
+        "events": [
+          [
+            "STATION_SELECTION",
+            "started"
+          ]
+        ]
+      },
+      {
         "date": "2026-12-06",
         "events": [
           [
@@ -845,107 +854,6 @@
       {
         "date": "2026-12-03",
         "events": [
-          [
-            "CHECK_AR_SAT",
-            "finished"
-          ],
-          [
-            "CHECK_AR_SAT",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "CHECK_MAUPRP_DEL",
-            "finished"
-          ],
-          [
-            "CHECK_MAUPRP_DEL",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "FIND_OUTLIER_STA",
-            "finished"
-          ],
-          [
-            "FIND_OUTLIER_STA",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "CHECK_SAT_GAPS",
-            "finished"
-          ],
-          [
-            "CHECK_SAT_GAPS",
-            "started"
-          ],
-          [
-            "CHECK_SAT_RMS",
-            "finished"
-          ],
-          [
-            "CHECK_SAT_RMS",
-            "started"
-          ],
-          [
-            "CHECK_OBSENTRIES",
-            "finished"
-          ],
-          [
-            "CHECK_OBSENTRIES",
-            "started"
-          ],
-          [
-            "STATION_SELECTION",
-            "finished"
-          ],
-          [
-            "STATION_SELECTION",
-            "started"
-          ]
-        ]
-      },
-      {
-        "date": "2026-12-02",
-        "events": [
-          [
-            "CHECK_AR_SAT",
-            "finished"
-          ],
-          [
-            "CHECK_AR_SAT",
-            "started"
-          ],
           [
             "CHECK_AR_SAT",
             "finished"
