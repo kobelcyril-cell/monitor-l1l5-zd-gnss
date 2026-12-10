@@ -1,118 +1,86 @@
 {
-  "updated": "2026-12-10T14:30:22+01:00",
+  "updated": "2026-12-10T14:35:20+01:00",
   "PREPARATION": [
+    {
+      "session_id": "263430",
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
+    }
+  ],
+  "PREPROCESSING": [
     {
       "session_id": "263430",
       "status": "running",
       "tasks": [
         {
           "id": "001",
-          "name": "ZD_CHECK_CAMP",
+          "name": "ZD_STATUS",
           "status": "finished"
         },
         {
           "id": "100",
-          "name": "ZD_COPY_OBS",
+          "name": "ZD_CODSPP_P",
           "status": "finished"
         },
         {
           "id": "101",
-          "name": "ZD_COPY_REF",
+          "name": "ZD_CODSPP_E",
           "status": "finished"
         },
         {
           "id": "102",
-          "name": "ZD_INIT_BRD",
+          "name": "ZD_CODXTR",
           "status": "finished"
         },
         {
           "id": "103",
-          "name": "ZD_INIT_HOI",
+          "name": "ZD_DEL_CDXT_OBS",
           "status": "finished"
         },
         {
           "id": "104",
-          "name": "ZD_INIT_VMF",
-          "status": "finished"
-        },
-        {
-          "id": "105",
-          "name": "ZD_CHECK_GRD_FILES",
-          "status": "finished"
-        },
-        {
-          "id": "106",
-          "name": "ZD_MOD_FIX",
-          "status": "finished"
-        },
-        {
-          "id": "110",
-          "name": "ZD_STATION_SELECTION",
-          "status": "finished"
-        },
-        {
-          "id": "120",
-          "name": "ZD_CHECK_OBSENTRIES",
-          "status": "finished"
-        },
-        {
-          "id": "121",
-          "name": "ZD_CHECK_VAPL_ENTRIES",
-          "status": "finished"
-        },
-        {
-          "id": "122",
-          "name": "ZD_NUM_OBSFIL",
-          "status": "finished"
-        },
-        {
-          "id": "130",
-          "name": "ZD_COOVEL",
-          "status": "finished"
-        },
-        {
-          "id": "131",
-          "name": "ZD_ORBGEN_APR",
+          "name": "ZD_CCRNXC",
           "status": "running"
         },
         {
-          "id": "132",
-          "name": "ZD_CHECK_SAT_RMS",
+          "id": "110",
+          "name": "ZD_GPSEST_DELOLD_P",
           "status": "waiting"
         },
         {
-          "id": "140",
-          "name": "ZD_RNXSMTAP",
+          "id": "111",
+          "name": "ZD_GPSESTW_E",
           "status": "waiting"
         },
         {
-          "id": "141",
-          "name": "ZD_RNXSMT_P",
+          "id": "112",
+          "name": "ZD_RES_CHK",
           "status": "waiting"
         },
         {
-          "id": "142",
-          "name": "ZD_RXOBV3GP",
+          "id": "113",
+          "name": "ZD_CHECK_CODE_STA",
           "status": "waiting"
         },
         {
-          "id": "143",
-          "name": "ZD_RXOBV3_P",
+          "id": "120",
+          "name": "ZD_GPSEST_P",
           "status": "waiting"
         },
         {
-          "id": "150",
-          "name": "ZD_CHECK_SAT_GAPS",
+          "id": "121",
+          "name": "ZD_GPSEST_E",
           "status": "waiting"
         },
         {
-          "id": "151",
-          "name": "ZD_MANMRK",
+          "id": "122",
+          "name": "ZD_SATMONAP",
           "status": "waiting"
         },
         {
-          "id": "160",
-          "name": "ZD_MKCLUS",
+          "id": "123",
+          "name": "ZD_SATMON_P",
           "status": "waiting"
         },
         {
@@ -126,15 +94,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 54
-    }
-  ],
-  "PREPROCESSING": [
-    {
-      "session_id": "263420",
-      "status": "finished",
-      "tasks": [],
-      "progress": 100
+      "progress": 31
     }
   ],
   "CODESCREENING": [
@@ -425,9 +385,9 @@
   "processing": {
     "runtimes": [
       {
-        "stage": "PREPROCESSING",
-        "date": "2026-12-08",
-        "seconds": 301,
+        "stage": "PREPARATION",
+        "date": "2026-12-09",
+        "seconds": 619,
         "errors": 0
       },
       {
@@ -568,7 +528,9 @@
       },
       {
         "date": "2026-12-09",
-        "stages": []
+        "stages": [
+          "PREPARATION"
+        ]
       }
     ],
     "history": [
@@ -817,6 +779,12 @@
         "date": "2026-12-08",
         "seconds": 301,
         "errors": 0
+      },
+      {
+        "stage": "PREPARATION",
+        "date": "2026-12-09",
+        "seconds": 619,
+        "errors": 0
       }
     ]
   },
@@ -825,6 +793,30 @@
       {
         "date": "2026-12-09",
         "events": [
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "CHECK_SAT_GAPS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_GAPS",
+            "started"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "started"
+          ],
           [
             "CHECK_OBSENTRIES",
             "finished"
