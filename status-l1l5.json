@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:35:20+01:00",
+  "updated": "2026-12-10T14:40:14+01:00",
   "PREPARATION": [
     {
       "session_id": "263430",
@@ -11,6 +11,14 @@
   "PREPROCESSING": [
     {
       "session_id": "263430",
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
+    }
+  ],
+  "CODESCREENING": [
+    {
+      "session_id": "263430",
       "status": "running",
       "tasks": [
         {
@@ -19,29 +27,34 @@
           "status": "finished"
         },
         {
+          "id": "050",
+          "name": "ZD_MOD_OSBFIL",
+          "status": "finished"
+        },
+        {
           "id": "100",
-          "name": "ZD_CODSPP_P",
+          "name": "ZD_GPSEST_DELOLD_P",
           "status": "finished"
         },
         {
           "id": "101",
-          "name": "ZD_CODSPP_E",
-          "status": "finished"
+          "name": "ZD_GPSEST_ADDNEQ2_E",
+          "status": "running"
         },
         {
           "id": "102",
-          "name": "ZD_CODXTR",
-          "status": "finished"
+          "name": "ZD_ADDNEQ2",
+          "status": "waiting"
         },
         {
           "id": "103",
-          "name": "ZD_DEL_CDXT_OBS",
-          "status": "finished"
+          "name": "ZD_ORBGENA",
+          "status": "waiting"
         },
         {
           "id": "104",
-          "name": "ZD_CCRNXC",
-          "status": "running"
+          "name": "ZD_FIND_OUTLIER_STA",
+          "status": "waiting"
         },
         {
           "id": "110",
@@ -50,37 +63,77 @@
         },
         {
           "id": "111",
-          "name": "ZD_GPSESTW_E",
+          "name": "ZD_GP_AD_GP_E",
           "status": "waiting"
         },
         {
           "id": "112",
-          "name": "ZD_RES_CHK",
+          "name": "ZD_GPSXTR",
           "status": "waiting"
         },
         {
           "id": "113",
-          "name": "ZD_CHECK_CODE_STA",
+          "name": "ZD_RES_CHK",
+          "status": "waiting"
+        },
+        {
+          "id": "114",
+          "name": "ZD_RESRMS",
+          "status": "waiting"
+        },
+        {
+          "id": "115",
+          "name": "ZD_MRKOB__P",
+          "status": "waiting"
+        },
+        {
+          "id": "116",
+          "name": "ZD_MRKOB__E",
           "status": "waiting"
         },
         {
           "id": "120",
-          "name": "ZD_GPSEST_P",
+          "name": "ZD_GPSEST_DELOLD_P",
           "status": "waiting"
         },
         {
           "id": "121",
-          "name": "ZD_GPSEST_E",
+          "name": "ZD_GPSEST_ADDNEQ2_OSBR_E",
           "status": "waiting"
         },
         {
           "id": "122",
-          "name": "ZD_SATMONAP",
+          "name": "ZD_ADDNEQ2",
           "status": "waiting"
         },
         {
           "id": "123",
-          "name": "ZD_SATMON_P",
+          "name": "ZD_ADDNEQ2_P",
+          "status": "waiting"
+        },
+        {
+          "id": "124",
+          "name": "ZD_ADDNEQ2_E",
+          "status": "waiting"
+        },
+        {
+          "id": "125",
+          "name": "ZD_OSBMERGE",
+          "status": "waiting"
+        },
+        {
+          "id": "130",
+          "name": "ZD_GPSEST_DELOLD_P",
+          "status": "waiting"
+        },
+        {
+          "id": "131",
+          "name": "ZD_GPSESTC_E",
+          "status": "waiting"
+        },
+        {
+          "id": "132",
+          "name": "ZD_CCRNXC",
           "status": "waiting"
         },
         {
@@ -94,15 +147,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 31
-    }
-  ],
-  "CODESCREENING": [
-    {
-      "session_id": "263420",
-      "status": "finished",
-      "tasks": [],
-      "progress": 100
+      "progress": 12
     }
   ],
   "PHASESCREENING": [
@@ -391,9 +436,9 @@
         "errors": 0
       },
       {
-        "stage": "CODESCREENING",
-        "date": "2026-12-08",
-        "seconds": 793,
+        "stage": "PREPROCESSING",
+        "date": "2026-12-09",
+        "seconds": 194,
         "errors": 0
       },
       {
@@ -529,7 +574,8 @@
       {
         "date": "2026-12-09",
         "stages": [
-          "PREPARATION"
+          "PREPARATION",
+          "PREPROCESSING"
         ]
       }
     ],
@@ -785,6 +831,12 @@
         "date": "2026-12-09",
         "seconds": 619,
         "errors": 0
+      },
+      {
+        "stage": "PREPROCESSING",
+        "date": "2026-12-09",
+        "seconds": 194,
+        "errors": 0
       }
     ]
   },
@@ -793,6 +845,14 @@
       {
         "date": "2026-12-09",
         "events": [
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
           [
             "ZD_CHECK_MIN_STA",
             "finished"
