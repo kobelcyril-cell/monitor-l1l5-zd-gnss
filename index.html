@@ -45,6 +45,13 @@
     .bar-fill { display: block; height: 100%; background: var(--accent); }
     .bar-fill.error { background: #b94060; }
     .matrix { overflow-x: auto; }
+    .coverage { padding: 1rem; margin-bottom: 1rem; }
+    .coverage .matrix { max-height: 19rem; }
+    .coverage th { position: sticky; top: 0; background: white; }
+    .coverage td { white-space: nowrap; padding: .4rem; }
+    .coverage .available { color: #155239; background: #e0f1e8; }
+    .coverage .missing { color: #8a1931; background: #fee7ea; font-weight: 600; }
+    .coverage .waiting_reference, .coverage .waiting_processing { color: #804209; background: #fff1d6; }
     .queue { overflow-x: auto; font-size: .82rem; }
     #logs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 1rem; }
     #logs article { min-width: 0; }
@@ -143,12 +150,14 @@
     </section>
     <section id="view-validation" aria-labelledby="validation-title" hidden>
       <h2 id="validation-title">Validation</h2>
+      <div id="validation-coverage" class="board coverage">Checking daily coverage…</div>
       <label for="validation-solution">Solution</label>
       <select class="solutions" id="validation-solution"></select>
       <div class="gallery" id="validation-gallery"></div>
     </section>
     <section id="view-comparison" aria-labelledby="comparison-title" hidden>
       <h2 id="comparison-title">Comparison</h2>
+      <div id="comparison-coverage" class="board coverage">Checking daily coverage…</div>
       <label for="comparison-solution">Solution</label>
       <select class="solutions" id="comparison-solution"></select>
       <div class="gallery" id="comparison-gallery"></div>
@@ -323,6 +332,46 @@
       if (!parent.childElementCount) parent.append(element('p', 'note', 'No L1/L5 plots have been published for this view.'));
     }
 
+    function renderCoverage(group, coverage) {
+      const panel = document.getElementById(group + '-coverage');
+      const entries = coverage?.[group]?.rows;
+      panel.replaceChildren(element('h3', '', 'Daily coverage'));
+      if (!entries?.length) {
+        panel.append(element('p', 'note', 'Daily coverage unavailable.'));
+        return;
+      }
+      const labels = {available: 'Available', scheduled: 'Scheduled', not_due: 'Not due',
+        waiting_processing: 'Awaiting processing', waiting_reference: 'Awaiting MGEX', missing: 'Missing'};
+      const dates = new Map();
+      for (const entry of entries) {
+        if (!dates.has(entry.date)) dates.set(entry.date, {});
+        dates.get(entry.date)[entry.solution] = entry;
+      }
+      const missing = entries.filter(e => e.state === 'missing').length;
+      const available = entries.filter(e => e.state === 'available').length;
+      panel.append(element('p', 'note', dates.size + ' observation days · ' + available +
+        ' available · ' + missing + ' missing · ' + (entries.length - missing - available) + ' pending'));
+      const wrap = element('div', 'matrix', '');
+      wrap.tabIndex = 0;
+      const table = document.createElement('table');
+      table.setAttribute('aria-label', group + ' report availability');
+      const header = table.createTHead().insertRow();
+      for (const title of ['Observation date', ...Object.keys(solutions)]) header.append(element('th', '', title));
+      const body = table.createTBody();
+      for (const [date, cells] of dates) {
+        const row = body.insertRow();
+        row.append(element('td', '', date + ' · ' + Object.values(cells)[0].day));
+        for (const key of Object.keys(solutions)) {
+          const item = cells[key];
+          const cell = element('td', item?.state ?? '', labels[item?.state] ?? '—');
+          if (item) cell.title = 'Scheduled for ' + item.scheduled_for;
+          row.append(cell);
+        }
+      }
+      wrap.append(table);
+      panel.append(wrap);
+    }
+
     function renderQc(group) {
       const solution = qcSelectors.get(group).value;
       gallery(group, solution, plots[group]?.[solution]);
@@ -451,11 +500,15 @@
         renderPlots(data.processing);
         plots = data.plots ?? {};
         gallery('processing', '', plots.processing);
-        for (const group of qcSelectors.keys()) renderQc(group);
+        for (const group of qcSelectors.keys()) {
+          renderCoverage(group, data.qc_coverage);
+          renderQc(group);
+        }
         feed.textContent = data.updated ? 'Updated ' + data.updated : 'Status feed connected';
       } catch (error) {
         if (controller.signal.aborted) return;
         showArchives(null);
+        for (const group of qcSelectors.keys()) renderCoverage(group, null);
         feed.textContent = 'Status feed unavailable';
         summary.textContent = '';
         rows.replaceChildren(element('p', 'empty', 'Could not load the L1/L5 processing status.'));
