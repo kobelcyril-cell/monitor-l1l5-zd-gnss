@@ -72,6 +72,12 @@
       .progress-label { display: none; }
       .row progress { grid-column: 1 / -1; }
     }
+    #archive-history { margin: .75rem 0; border: 1px solid var(--line); padding: .65rem .85rem; font-size: .85rem; }
+    #archive-history summary { cursor: pointer; font-weight: 600; }
+    #archive-history > div { max-height: 18rem; overflow: auto; }
+    .archive-entry { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; justify-content: space-between; border-top: 1px solid var(--line); padding: .5rem 0; }
+    .archive-badge { display: inline-block; grid-column: 1 / -1; justify-self: start; margin-top: .3rem; font-size: .8rem; font-weight: 600; padding: .2rem .5rem; border-radius: .3rem; color: #804209; background: #fff1d6; }
+    .archive-badge.saved { color: #155239; background: #e0f1e8; }
   </style>
 </head>
 <body>
@@ -95,6 +101,7 @@
     <section id="view-status" aria-labelledby="stages">
       <h2 id="stages">Processing stages</h2>
       <p id="summary" class="note" role="status"></p>
+        <details id="archive-history" hidden><summary>BPE failures &amp; interruptions</summary><div></div></details>
       <div class="board">
         <div class="row labels" aria-hidden="true"><span>Stage</span><span>Session</span><span>Status</span><span class="progress-label">Progress</span></div>
         <div id="rows"></div>
@@ -187,7 +194,37 @@
       return node;
     }
 
+    function archiveBadge(state) {
+      const badge = document.createElement('span');
+      badge.className = 'archive-badge ' + (state === 'available' ? 'saved' : '');
+      badge.textContent = state === 'available' ? 'Archived on Sedna'
+        : state === 'missing' ? 'No archive' : 'Archive unconfirmed';
+      return badge;
+    }
+
+    function showArchives(info) {
+      const panel = document.getElementById('archive-history');
+      const entries = info?.history ?? [];
+      panel.hidden = !entries.length && !info?.unavailable;
+      const saved = entries.filter(item => item.archive === 'available').length;
+      panel.querySelector('summary').textContent =
+        'BPE failures & interruptions · ' + saved + ' of ' + entries.length + ' archived'
+        + (info?.unavailable ? ' · Status incomplete' : '');
+      const list = panel.querySelector('div');
+      list.replaceChildren();
+      for (const item of entries) {
+        const line = document.createElement('div');
+        line.className = 'archive-entry';
+        const label = document.createElement('span');
+        label.textContent = [item.started, item.stage, item.session,
+          item.reason === 'failed' ? 'Failed' : 'Interrupted'].join(' · ');
+        line.append(label, archiveBadge(item.archive));
+        list.append(line);
+      }
+    }
+
     function render(data) {
+      showArchives(data.archives);
       rows.replaceChildren();
       let total = 0;
       let running = 0;
@@ -212,6 +249,7 @@
             element('span', 'state ' + (labels.has(session.status) ? session.status : ''), state),
             progress
           );
+          if (session.status === 'error') row.append(archiveBadge(session.archive));
           if (Array.isArray(session.tasks) && session.tasks.length) {
             const details = document.createElement('details');
             const list = document.createElement('ul');
@@ -382,6 +420,7 @@
         feed.textContent = data.updated ? 'Updated ' + data.updated : 'Status feed connected';
       } catch (error) {
         if (controller.signal.aborted) return;
+        showArchives(null);
         feed.textContent = 'Status feed unavailable';
         summary.textContent = '';
         rows.replaceChildren(element('p', 'empty', 'Could not load the L1/L5 processing status.'));
