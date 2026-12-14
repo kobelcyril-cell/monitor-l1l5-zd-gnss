@@ -97,6 +97,10 @@
       <a href="#comparison">Comparison</a>
     </nav>
   </header>
+  <aside id="recovery-review" role="status" hidden style="margin:16px auto;padding:14px 18px;max-width:1120px;border:1px solid #d99831;border-left:6px solid #b45309;border-radius:8px;background:#fff4d6;color:#552d08;line-height:1.55;overflow-wrap:anywhere">
+    <strong>Processing recovery · Review results</strong>
+    <div></div>
+  </aside>
   <main class="wrap">
     <section id="view-status" aria-labelledby="stages">
       <h2 id="stages">Processing stages</h2>
@@ -202,6 +206,30 @@
       return badge;
     }
 
+    function showRecovery(info) {
+      const panel = document.getElementById('recovery-review');
+      const list = panel.querySelector('div');
+      list.replaceChildren();
+      panel.hidden = !info?.unavailable && !info?.items?.length;
+      if (info?.unavailable) list.textContent = 'Recovery history unavailable. Check the worker logs.';
+      const labels = {restart: 'Restart from PCF beginning', catchup: 'Late daily start',
+                      continue: 'Resumed between PCFs', uncertain: 'Unconfirmed interruption'};
+      for (const entry of info?.items || []) {
+        const row = document.createElement('div');
+        const obs = entry.observation ? ' · Observation ' + entry.observation : '';
+        row.textContent = 'Run ' + entry.day + ' · ' + labels[entry.kind] + ' · ' + entry.pcf +
+          obs + ' · ' + entry.status.toUpperCase() + ' · ' + entry.time.replace('T', ' ') + ' Zurich';
+        if (['completed', 'failed', 'unconfirmed'].includes(entry.status) &&
+            /^\d{4}-\d{2}-\d{2}$/.test(entry.day)) {
+          const command = document.createElement('code');
+          command.style.cssText = 'display:block;user-select:all;padding:6px 8px;background:#fffaf0;border-radius:4px;margin:4px 0 10px';
+          command.textContent = '~/bash_scripts/ZDGNSS/run_zdgnss.sh ZDGNSS_L1L5 --recovery --reviewed ' + entry.day;
+          row.append(' · After reviewing the results, run on Sedna:', command);
+        }
+        list.appendChild(row);
+      }
+    }
+
     function showArchives(info) {
       const panel = document.getElementById('archive-history');
       const valid = Array.isArray(info?.history);
@@ -230,6 +258,7 @@
     }
 
     function render(data) {
+      showRecovery(data.recovery);
       showArchives(data.archives);
       rows.replaceChildren();
       let total = 0;
