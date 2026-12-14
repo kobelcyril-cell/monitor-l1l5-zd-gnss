@@ -46,6 +46,10 @@
     .bar-fill.error { background: #b94060; }
     .matrix { overflow-x: auto; }
     .queue { overflow-x: auto; font-size: .82rem; }
+    #logs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 1rem; }
+    #logs article { min-width: 0; }
+    #logs h4 { margin: .6rem 0; color: var(--accent); font-family: monospace; }
+    #logs pre { margin: 0; padding: .8rem; height: 16rem; overflow: auto; background: #f6f3fb; font: .78rem/1.5 monospace; }
     .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
     .gallery figure { margin: 0; padding: .65rem; }
     .gallery img { display: block; width: 100%; height: auto; }
@@ -94,6 +98,10 @@
       <div class="board">
         <div class="row labels" aria-hidden="true"><span>Stage</span><span>Session</span><span>Status</span><span class="progress-label">Progress</span></div>
         <div id="rows"></div>
+      </div>
+      <div class="board plot">
+        <h3>Latest processing logs</h3>
+        <div id="logs">Loading logs…</div>
       </div>
       <div class="board plot">
         <h3>Current queue</h3>
@@ -267,6 +275,27 @@
       if (!selected.length) historyPlot.append(element('p', 'note', 'No runtime history available for this stage.'));
     }
 
+    async function updateLogs(signal) {
+      const panel = document.querySelector('#logs');
+      try {
+        const response = await fetch('latest-logs.json', {cache: 'no-cache', signal});
+        if (!response.ok) throw new Error();
+        const logs = await response.json();
+        const cards = Object.entries(logs).slice(0, 4).map(([name, text]) => {
+          const card = document.createElement('article');
+          const output = element('pre', '', text);
+          output.tabIndex = 0;
+          card.append(element('h4', '', name), output);
+          return card;
+        });
+        if (!cards.length) cards.push(element('p', 'note', 'No processing logs yet.'));
+        if (!cards.every((card, i) => card.isEqualNode(panel.children[i] ?? null)) ||
+            cards.length !== panel.children.length) panel.replaceChildren(...cards);
+      } catch (error) {
+        if (!signal.aborted) panel.textContent = 'Processing logs unavailable.';
+      }
+    }
+
     async function updateQueue() {
       try {
         const response = await fetch('/Monitor-ZeroDifference-Processing/sq_output.txt', {cache: 'no-store'});
@@ -339,6 +368,7 @@
       request?.abort();
       const controller = new AbortController();
       request = controller;
+      updateLogs(controller.signal);
       try {
         const response = await fetch('status-l1l5.json', {cache: 'no-store', signal: controller.signal});
         if (!response.ok) throw new Error('Status feed unavailable');
