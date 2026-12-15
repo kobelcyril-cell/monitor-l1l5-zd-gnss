@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:45:43+01:00",
+  "updated": "2026-12-15T18:46:39+01:00",
   "PREPARATION": [
     {
       "session_id": "263420",
@@ -151,12 +151,12 @@
         {
           "id": "180",
           "name": "ZD_CCRNXC",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "190",
           "name": "ZD_ORBGENF",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "200",
@@ -179,7 +179,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 76
+      "progress": 80
     }
   ],
   "FINISH": [
@@ -210,7 +210,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-15T18:45:44+01:00",
+    "checked_at": "2026-12-15T18:46:39+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
