@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:11:01+01:00",
+  "updated": "2026-12-15T19:12:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263430",
@@ -68,7 +68,7 @@
         {
           "id": "130",
           "name": "ZD_COOVEL",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "131",
@@ -126,7 +126,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 50
+      "progress": 54
     }
   ],
   "PREPROCESSING": [
@@ -205,7 +205,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-15T19:11:01+01:00",
+    "checked_at": "2026-12-15T19:12:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
