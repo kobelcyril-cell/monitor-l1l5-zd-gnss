@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:05:36+01:00",
+  "updated": "2026-12-15T14:06:38+01:00",
   "PREPARATION": [
     {
       "session_id": "263410",
@@ -53,17 +53,17 @@
         {
           "id": "120",
           "name": "ZD_CHECK_OBSENTRIES",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "121",
           "name": "ZD_CHECK_VAPL_ENTRIES",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "122",
           "name": "ZD_NUM_OBSFIL",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "130",
@@ -126,7 +126,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 37
+      "progress": 45
     }
   ],
   "archives": {
@@ -141,7 +141,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-15T14:05:36+01:00",
+    "checked_at": "2026-12-15T14:06:38+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -5946,6 +5946,14 @@
         "date": "2026-12-07",
         "events": [
           [
+            "CHECK_OBSENTRIES",
+            "finished"
+          ],
+          [
+            "CHECK_OBSENTRIES",
+            "started"
+          ],
+          [
             "STATION_SELECTION",
             "finished"
           ],
@@ -5958,7 +5966,24 @@
     ]
   },
   "plots": {
-    "processing": [],
+    "processing": [
+      "amb_stats.png",
+      "amb_total.png",
+      "deleted_files.png",
+      "gpsxtr_fil.png",
+      "gpsxtr_obs.png",
+      "gpsxtr_par.png",
+      "gpsxtr_rms.png",
+      "large_obs_files.png",
+      "num_obs_files.png",
+      "obsxtr_bad.png",
+      "obsxtr_sat.png",
+      "obsxtr_total.png",
+      "obsxtr_usable.png",
+      "satellite_flags_overview.png",
+      "sol_station_status.png",
+      "station_checks.png"
+    ],
     "validation": {
       "R1I": [],
       "R3I": [],
