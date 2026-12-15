@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:31:05+01:00",
+  "updated": "2026-12-15T20:32:05+01:00",
   "PREPARATION": [
     {
       "session_id": "263430",
@@ -67,40 +67,9 @@
   "ARCSPLIT": [
     {
       "session_id": "263430",
-      "status": "running",
-      "tasks": [
-        {
-          "id": "001",
-          "name": "ZD_STATUS",
-          "status": "finished"
-        },
-        {
-          "id": "090",
-          "name": "ZD_ARCSPLIT_CHECK",
-          "status": "running"
-        },
-        {
-          "id": "100",
-          "name": "ZD_ARCSPLIT_ORBGEN",
-          "status": "waiting"
-        },
-        {
-          "id": "110",
-          "name": "ZD_ARCSPLIT_EVAL",
-          "status": "waiting"
-        },
-        {
-          "id": "120",
-          "name": "ZD_ARCSPLIT_SATCRUX",
-          "status": "waiting"
-        },
-        {
-          "id": "999",
-          "name": "ZD_STATUS",
-          "status": "waiting"
-        }
-      ],
-      "progress": 16
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
     }
   ],
   "archives": {
@@ -115,7 +84,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-15T20:31:05+01:00",
+    "checked_at": "2026-12-15T20:32:05+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -5935,6 +5904,12 @@
         "date": "2026-12-09",
         "seconds": 125,
         "errors": 0
+      },
+      {
+        "stage": "ARCSPLIT",
+        "date": "2026-12-09",
+        "seconds": 59,
+        "errors": 0
       }
     ],
     "stages": [
@@ -5994,7 +5969,8 @@
           "FA",
           "AR",
           "IA",
-          "FINISH"
+          "FINISH",
+          "ARCSPLIT"
         ]
       }
     ],
@@ -6111,6 +6087,12 @@
         "stage": "AR",
         "date": "2026-12-09",
         "seconds": 1369,
+        "errors": 0
+      },
+      {
+        "stage": "ARCSPLIT",
+        "date": "2026-12-09",
+        "seconds": 59,
         "errors": 0
       },
       {
