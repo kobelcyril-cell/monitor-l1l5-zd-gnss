@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:13:02+01:00",
+  "updated": "2026-12-15T19:14:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263430",
@@ -78,12 +78,12 @@
         {
           "id": "132",
           "name": "ZD_CHECK_SAT_RMS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "140",
           "name": "ZD_RNXSMTAP",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "141",
@@ -126,7 +126,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 58
+      "progress": 62
     }
   ],
   "PREPROCESSING": [
@@ -205,7 +205,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-15T19:13:02+01:00",
+    "checked_at": "2026-12-15T19:14:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6195,6 +6195,14 @@
       {
         "date": "2026-12-09",
         "events": [
+          [
+            "CHECK_SAT_RMS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "started"
+          ],
           [
             "CHECK_OBSENTRIES",
             "finished"
