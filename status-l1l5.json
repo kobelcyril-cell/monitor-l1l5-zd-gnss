@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:30:04+01:00",
+  "updated": "2026-12-15T20:31:05+01:00",
   "PREPARATION": [
     {
       "session_id": "263430",
@@ -59,6 +59,14 @@
   "FINISH": [
     {
       "session_id": "263430",
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
+    }
+  ],
+  "ARCSPLIT": [
+    {
+      "session_id": "263430",
       "status": "running",
       "tasks": [
         {
@@ -67,73 +75,23 @@
           "status": "finished"
         },
         {
-          "id": "100",
-          "name": "ZD_STDPRE",
-          "status": "finished"
-        },
-        {
-          "id": "105",
-          "name": "ZD_LAPACK",
-          "status": "finished"
-        },
-        {
-          "id": "110",
-          "name": "ZD_STDDIF",
-          "status": "finished"
-        },
-        {
-          "id": "111",
-          "name": "ZD_COMPAR2_ZD",
-          "status": "finished"
-        },
-        {
-          "id": "112",
-          "name": "ZD_CMP_LAPACK",
-          "status": "finished"
-        },
-        {
-          "id": "120",
-          "name": "ZD_ATTXTR",
-          "status": "finished"
-        },
-        {
-          "id": "130",
-          "name": "ZD_OBSXTR",
-          "status": "finished"
-        },
-        {
-          "id": "131",
-          "name": "ZD_OBSXTR_EXTRACT",
-          "status": "finished"
-        },
-        {
-          "id": "132",
-          "name": "ZD_GPSXTR_EXTRACT",
-          "status": "finished"
-        },
-        {
-          "id": "133",
-          "name": "ZD_CHECK_SAT_CLOCKS",
-          "status": "finished"
-        },
-        {
-          "id": "140",
-          "name": "ZD_OBSXTR",
-          "status": "finished"
-        },
-        {
-          "id": "141",
-          "name": "ZD_AMB_EXTRACT",
-          "status": "finished"
-        },
-        {
-          "id": "170",
-          "name": "ZD_SAVE_RES",
+          "id": "090",
+          "name": "ZD_ARCSPLIT_CHECK",
           "status": "running"
         },
         {
-          "id": "171",
-          "name": "ZD_DEL_RES_1D",
+          "id": "100",
+          "name": "ZD_ARCSPLIT_ORBGEN",
+          "status": "waiting"
+        },
+        {
+          "id": "110",
+          "name": "ZD_ARCSPLIT_EVAL",
+          "status": "waiting"
+        },
+        {
+          "id": "120",
+          "name": "ZD_ARCSPLIT_SATCRUX",
           "status": "waiting"
         },
         {
@@ -142,15 +100,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 81
-    }
-  ],
-  "ARCSPLIT": [
-    {
-      "session_id": "263420",
-      "status": "finished",
-      "tasks": [],
-      "progress": 100
+      "progress": 16
     }
   ],
   "archives": {
@@ -165,7 +115,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-15T20:30:05+01:00",
+    "checked_at": "2026-12-15T20:31:05+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -333,9 +283,9 @@
           "date": "2026-12-09",
           "day": "26343",
           "solution": "R1I",
-          "state": "waiting_processing",
+          "state": "missing",
           "scheduled_for": "2026-12-10",
-          "days_overdue": 0
+          "days_overdue": 4
         },
         {
           "date": "2026-12-09",
@@ -3217,7 +3167,7 @@
           "date": "2026-12-09",
           "day": "26343",
           "solution": "R1I",
-          "state": "waiting_processing",
+          "state": "missing",
           "scheduled_for": "2026-12-14",
           "days_overdue": 0
         },
@@ -5981,9 +5931,9 @@
         "errors": 0
       },
       {
-        "stage": "ARCSPLIT",
-        "date": "2026-12-08",
-        "seconds": 227,
+        "stage": "FINISH",
+        "date": "2026-12-09",
+        "seconds": 125,
         "errors": 0
       }
     ],
@@ -6043,7 +5993,8 @@
           "PHASESCREENING",
           "FA",
           "AR",
-          "IA"
+          "IA",
+          "FINISH"
         ]
       }
     ],
@@ -6172,6 +6123,12 @@
         "stage": "FA",
         "date": "2026-12-09",
         "seconds": 733,
+        "errors": 0
+      },
+      {
+        "stage": "FINISH",
+        "date": "2026-12-09",
+        "seconds": 125,
         "errors": 0
       },
       {
