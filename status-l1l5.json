@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:40:13+01:00",
+  "updated": "2026-12-15T14:41:15+01:00",
   "PREPARATION": [
     {
       "session_id": "263410",
@@ -42,22 +42,22 @@
         {
           "id": "101",
           "name": "ZD_CLKEST_CLU",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "102",
           "name": "ZD_MAUPRP_P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "103",
           "name": "ZD_MAUPRP_E",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "104",
           "name": "ZD_MPR_XTR",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "110",
@@ -150,7 +150,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 8
+      "progress": 20
     }
   ],
   "archives": {
@@ -165,7 +165,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-15T14:40:13+01:00",
+    "checked_at": "2026-12-15T14:41:15+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
