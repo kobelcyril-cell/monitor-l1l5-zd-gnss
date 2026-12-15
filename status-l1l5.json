@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:10:08+01:00",
+  "updated": "2026-12-15T18:11:09+01:00",
   "PREPARATION": [
     {
       "session_id": "263420",
@@ -103,17 +103,17 @@
         {
           "id": "133",
           "name": "ZD_PHACOR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "134",
           "name": "ZD_CHECK_AR_SAT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "135",
           "name": "ZD_PHACOR_POST",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "140",
@@ -156,7 +156,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 50
+      "progress": 59
     }
   ],
   "IA": [
@@ -195,7 +195,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-15T18:10:08+01:00",
+    "checked_at": "2026-12-15T18:11:10+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6155,6 +6155,14 @@
         "events": [
           [
             "CHECK_AR_SAT",
+            "finished with WARNING"
+          ],
+          [
+            "CHECK_AR_SAT",
+            "started"
+          ],
+          [
+            "CHECK_AR_SAT",
             "finished"
           ],
           [
@@ -6243,14 +6251,6 @@
           ],
           [
             "CHECK_OBSENTRIES",
-            "finished"
-          ],
-          [
-            "CHECK_OBSENTRIES",
-            "started"
-          ],
-          [
-            "STATION_SELECTION",
             "finished"
           ]
         ]
