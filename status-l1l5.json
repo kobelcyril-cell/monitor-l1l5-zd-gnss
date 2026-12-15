@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T16:10:11+01:00",
+  "updated": "2026-12-15T16:13:13+01:00",
   "PREPARATION": [
     {
       "session_id": "263420",
@@ -18,7 +18,7 @@
         {
           "id": "101",
           "name": "ZD_COPY_REF",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "102",
@@ -38,12 +38,12 @@
         {
           "id": "105",
           "name": "ZD_CHECK_GRD_FILES",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "106",
           "name": "ZD_MOD_FIX",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "110",
@@ -126,7 +126,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 16
+      "progress": 20
     }
   ],
   "PREPROCESSING": [
@@ -205,7 +205,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-15T16:10:11+01:00",
+    "checked_at": "2026-12-15T16:13:13+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
