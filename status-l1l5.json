@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T16:58:02+01:00",
+  "updated": "2026-12-15T17:03:05+01:00",
   "PREPARATION": [
     {
       "session_id": "263420",
@@ -145,17 +145,17 @@
         {
           "id": "200",
           "name": "ZD_SOLTYPE",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "300",
           "name": "ZD_GPSXTR",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "900",
           "name": "ZD_CHKPRC_SOL",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "999",
@@ -163,7 +163,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 84
+      "progress": 88
     }
   ],
   "AR": [
@@ -210,7 +210,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-15T16:58:02+01:00",
+    "checked_at": "2026-12-15T17:03:05+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
