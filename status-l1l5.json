@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:33:06+01:00",
+  "updated": "2026-12-16T16:34:12+01:00",
   "PREPARATION": [
     {
       "session_id": "263470",
@@ -74,10 +74,76 @@
   ],
   "3D": [
     {
-      "session_id": "263460",
-      "status": "finished",
-      "tasks": [],
-      "progress": 100
+      "session_id": "263470",
+      "status": "running",
+      "tasks": [
+        {
+          "id": "001",
+          "name": "ZD_STATUS",
+          "status": "finished"
+        },
+        {
+          "id": "100",
+          "name": "ZD_COPY_FIL_3D",
+          "status": "finished"
+        },
+        {
+          "id": "200",
+          "name": "ZD_COOVEL",
+          "status": "finished"
+        },
+        {
+          "id": "201",
+          "name": "ZD_POLUPD",
+          "status": "finished"
+        },
+        {
+          "id": "300",
+          "name": "ZD_ADDNEQ2_LA_P",
+          "status": "finished"
+        },
+        {
+          "id": "301",
+          "name": "ZD_ADDNEQ2_LA_E",
+          "status": "finished"
+        },
+        {
+          "id": "302",
+          "name": "ZD_GPSXTRP",
+          "status": "running"
+        },
+        {
+          "id": "400",
+          "name": "ZD_ORBGEN",
+          "status": "running"
+        },
+        {
+          "id": "401",
+          "name": "ZD_CCRNXC",
+          "status": "running"
+        },
+        {
+          "id": "500",
+          "name": "ZD_STDPRE",
+          "status": "waiting"
+        },
+        {
+          "id": "600",
+          "name": "ZD_SAVE_RES_3D",
+          "status": "waiting"
+        },
+        {
+          "id": "700",
+          "name": "ZD_DEL_RES_3D",
+          "status": "waiting"
+        },
+        {
+          "id": "999",
+          "name": "ZD_STATUS",
+          "status": "waiting"
+        }
+      ],
+      "progress": 46
     }
   ],
   "CLKDEN": [
@@ -92,7 +158,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T16:33:06+01:00",
+    "checked_at": "2026-12-16T16:34:13+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -5917,12 +5983,6 @@
         "stage": "ARCSPLIT",
         "date": "2026-12-13",
         "seconds": 46,
-        "errors": 0
-      },
-      {
-        "stage": "3D",
-        "date": "2026-12-12",
-        "seconds": 110,
         "errors": 0
       },
       {
