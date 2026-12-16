@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:50:39+01:00",
+  "updated": "2026-12-16T12:51:45+01:00",
   "PREPARATION": [
     {
       "session_id": "263450",
@@ -112,45 +112,45 @@
         {
           "id": "142",
           "name": "ZD_MRKOB__E",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "150",
           "name": "ZD_ITE_PHASE_THR",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "160",
           "name": "ZD_SOS_UPDATE",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "170",
           "name": "ZD_CCRNXC",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "900",
           "name": "ZD_CHKPRC_PS",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "901",
           "name": "ZD_CHECK_MAUPRP_DEL",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "902",
           "name": "ZD_CHECK_MIN_STA",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 66
+      "progress": 95
     }
   ],
   "FA": [
@@ -197,7 +197,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T12:50:39+01:00",
+    "checked_at": "2026-12-16T12:51:45+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6141,6 +6141,22 @@
       {
         "date": "2026-12-11",
         "events": [
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "CHECK_MAUPRP_DEL",
+            "finished"
+          ],
+          [
+            "CHECK_MAUPRP_DEL",
+            "started"
+          ],
           [
             "ZD_CHECK_MIN_STA",
             "finished"
