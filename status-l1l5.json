@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:40:19+01:00",
+  "updated": "2026-12-16T13:41:25+01:00",
   "PREPARATION": [
     {
       "session_id": "263460",
@@ -13,7 +13,7 @@
         {
           "id": "100",
           "name": "ZD_COPY_OBS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "101",
@@ -48,17 +48,17 @@
         {
           "id": "110",
           "name": "ZD_STATION_SELECTION",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "120",
           "name": "ZD_CHECK_OBSENTRIES",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "121",
           "name": "ZD_CHECK_VAPL_ENTRIES",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "122",
@@ -131,7 +131,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 28
+      "progress": 40
     }
   ],
   "PREPROCESSING": [
@@ -202,7 +202,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T13:40:19+01:00",
+    "checked_at": "2026-12-16T13:41:26+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6189,6 +6189,27 @@
   },
   "messages": {
     "reports": [
+      {
+        "date": "2026-12-12",
+        "events": [
+          [
+            "CHECK_OBSENTRIES",
+            "finished"
+          ],
+          [
+            "CHECK_OBSENTRIES",
+            "started"
+          ],
+          [
+            "STATION_SELECTION",
+            "finished"
+          ],
+          [
+            "STATION_SELECTION",
+            "started"
+          ]
+        ]
+      },
       {
         "date": "2026-12-11",
         "events": [
