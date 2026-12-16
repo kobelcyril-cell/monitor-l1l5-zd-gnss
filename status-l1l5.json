@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:13:43+01:00",
+  "updated": "2026-12-16T20:14:49+01:00",
   "PREPARATION": [
     {
       "session_id": "263490",
@@ -42,10 +42,121 @@
   ],
   "AR": [
     {
-      "session_id": "263480",
-      "status": "finished",
-      "tasks": [],
-      "progress": 100
+      "session_id": "263490",
+      "status": "running",
+      "tasks": [
+        {
+          "id": "001",
+          "name": "ZD_STATUS",
+          "status": "finished"
+        },
+        {
+          "id": "050",
+          "name": "ZD_COPY_APR_AR",
+          "status": "finished"
+        },
+        {
+          "id": "100",
+          "name": "ZD_SATMRK",
+          "status": "running"
+        },
+        {
+          "id": "110",
+          "name": "ZD_GPSEST_P",
+          "status": "waiting"
+        },
+        {
+          "id": "111",
+          "name": "ZD_GPSEST_E",
+          "status": "waiting"
+        },
+        {
+          "id": "112",
+          "name": "ZD_PHABIA",
+          "status": "waiting"
+        },
+        {
+          "id": "120",
+          "name": "ZD_GPSEST_P",
+          "status": "waiting"
+        },
+        {
+          "id": "121",
+          "name": "ZD_GPSEST_E",
+          "status": "waiting"
+        },
+        {
+          "id": "130",
+          "name": "ZD_GPSEST_P",
+          "status": "waiting"
+        },
+        {
+          "id": "131",
+          "name": "ZD_GPSEST_E",
+          "status": "waiting"
+        },
+        {
+          "id": "132",
+          "name": "ZD_STDPRE",
+          "status": "waiting"
+        },
+        {
+          "id": "133",
+          "name": "ZD_PHACOR",
+          "status": "waiting"
+        },
+        {
+          "id": "134",
+          "name": "ZD_CHECK_AR_SAT",
+          "status": "waiting"
+        },
+        {
+          "id": "135",
+          "name": "ZD_PHACOR_POST",
+          "status": "waiting"
+        },
+        {
+          "id": "140",
+          "name": "ZD_ORBGEN",
+          "status": "waiting"
+        },
+        {
+          "id": "141",
+          "name": "ZD_PHACMB",
+          "status": "waiting"
+        },
+        {
+          "id": "150",
+          "name": "ZD_GPSEST_P",
+          "status": "waiting"
+        },
+        {
+          "id": "151",
+          "name": "ZD_GPSEST_E",
+          "status": "waiting"
+        },
+        {
+          "id": "161",
+          "name": "ZD_IAR_STA",
+          "status": "waiting"
+        },
+        {
+          "id": "200",
+          "name": "COPY_APR_AR_new",
+          "status": "waiting"
+        },
+        {
+          "id": "900",
+          "name": "ZD_CHKPRC_AR",
+          "status": "waiting"
+        },
+        {
+          "id": "999",
+          "name": "ZD_STATUS",
+          "status": "waiting"
+        }
+      ],
+      "progress": 9
     }
   ],
   "IA": [
@@ -116,7 +227,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T20:13:43+01:00",
+    "checked_at": "2026-12-16T20:14:50+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -5917,12 +6028,6 @@
         "stage": "FA",
         "date": "2026-12-15",
         "seconds": 877,
-        "errors": 0
-      },
-      {
-        "stage": "AR",
-        "date": "2026-12-14",
-        "seconds": 558,
         "errors": 0
       },
       {
