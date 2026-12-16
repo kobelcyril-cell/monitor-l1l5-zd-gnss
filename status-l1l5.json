@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:16:48+01:00",
+  "updated": "2026-12-16T17:17:53+01:00",
   "PREPARATION": [
     {
       "session_id": "263470",
@@ -99,142 +99,16 @@
   "IX": [
     {
       "session_id": "263460",
-      "status": "running",
-      "tasks": [
-        {
-          "id": "001",
-          "name": "ZD_STATUS",
-          "status": "finished"
-        },
-        {
-          "id": "099",
-          "name": "ZD_ORBGEN",
-          "status": "finished"
-        },
-        {
-          "id": "100",
-          "name": "ZD_GEN_NEQ_P",
-          "status": "finished"
-        },
-        {
-          "id": "101",
-          "name": "ZD_GEN_NEQ_E",
-          "status": "finished"
-        },
-        {
-          "id": "105",
-          "name": "ZD_ADD_LEO",
-          "status": "finished"
-        },
-        {
-          "id": "110",
-          "name": "ZD_ADDNEQ2_DELNEQ",
-          "status": "finished"
-        },
-        {
-          "id": "120",
-          "name": "ZD_PRE_ELIM_CLK_P",
-          "status": "finished"
-        },
-        {
-          "id": "121",
-          "name": "ZD_WAIT",
-          "status": "finished"
-        },
-        {
-          "id": "122",
-          "name": "ZD_PRE_ELIM_CLK_E",
-          "status": "finished"
-        },
-        {
-          "id": "123",
-          "name": "ZD_ITE_PRE_CLK",
-          "status": "finished"
-        },
-        {
-          "id": "130",
-          "name": "ZD_PRE_ELIM_CLK",
-          "status": "finished"
-        },
-        {
-          "id": "140",
-          "name": "ZD_ADDNEQ2_DATFIL",
-          "status": "finished"
-        },
-        {
-          "id": "141",
-          "name": "ZD_FIX_CHK",
-          "status": "finished"
-        },
-        {
-          "id": "149",
-          "name": "ZD_LAPACK",
-          "status": "finished"
-        },
-        {
-          "id": "150",
-          "name": "ZD_ADDNEQ2",
-          "status": "finished"
-        },
-        {
-          "id": "151",
-          "name": "ZD_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "155",
-          "name": "ZD_ADDNEQ2",
-          "status": "finished"
-        },
-        {
-          "id": "170",
-          "name": "ZD_ADDNEQ2_CLK_P",
-          "status": "finished"
-        },
-        {
-          "id": "171",
-          "name": "ZD_ADDNEQ2_CLK_E",
-          "status": "finished"
-        },
-        {
-          "id": "180",
-          "name": "ZD_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "190",
-          "name": "ZD_ORBGENF",
-          "status": "running"
-        },
-        {
-          "id": "200",
-          "name": "ZD_SOLTYPE",
-          "status": "waiting"
-        },
-        {
-          "id": "300",
-          "name": "ZD_GPSXTR",
-          "status": "waiting"
-        },
-        {
-          "id": "900",
-          "name": "ZD_CHKPRC_SOL",
-          "status": "waiting"
-        },
-        {
-          "id": "999",
-          "name": "ZD_STATUS",
-          "status": "waiting"
-        }
-      ],
-      "progress": 80
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
     }
   ],
   "archives": {
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T17:16:48+01:00",
+    "checked_at": "2026-12-16T17:17:53+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6078,6 +5952,12 @@
         "date": "2026-12-12",
         "seconds": 725,
         "errors": 0
+      },
+      {
+        "stage": "IX",
+        "date": "2026-12-12",
+        "seconds": 1229,
+        "errors": 0
       }
     ],
     "stages": [
@@ -6141,7 +6021,8 @@
           "ARCSPLIT",
           "3D",
           "CLKDEN",
-          "PPP"
+          "PPP",
+          "IX"
         ]
       },
       {
@@ -6316,6 +6197,12 @@
         "stage": "IA",
         "date": "2026-12-12",
         "seconds": 844,
+        "errors": 0
+      },
+      {
+        "stage": "IX",
+        "date": "2026-12-12",
+        "seconds": 1229,
         "errors": 0
       },
       {
