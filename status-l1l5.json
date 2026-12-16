@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:21:04+01:00",
+  "updated": "2026-12-16T15:22:11+01:00",
   "PREPARATION": [
     {
       "session_id": "263470",
@@ -13,7 +13,7 @@
         {
           "id": "100",
           "name": "ZD_COPY_OBS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "101",
@@ -48,7 +48,7 @@
         {
           "id": "110",
           "name": "ZD_STATION_SELECTION",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "120",
@@ -131,7 +131,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 28
+      "progress": 32
     }
   ],
   "PREPROCESSING": [
@@ -218,7 +218,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T15:21:04+01:00",
+    "checked_at": "2026-12-16T15:22:11+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6299,6 +6299,15 @@
   },
   "messages": {
     "reports": [
+      {
+        "date": "2026-12-13",
+        "events": [
+          [
+            "STATION_SELECTION",
+            "started"
+          ]
+        ]
+      },
       {
         "date": "2026-12-12",
         "events": [
