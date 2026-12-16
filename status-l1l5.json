@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:49:07+01:00",
+  "updated": "2026-12-16T18:50:12+01:00",
   "PREPARATION": [
     {
       "session_id": "263480",
@@ -83,85 +83,9 @@
   "CLKDEN": [
     {
       "session_id": "263480",
-      "status": "running",
-      "tasks": [
-        {
-          "id": "001",
-          "name": "ZD_STATUS",
-          "status": "finished"
-        },
-        {
-          "id": "100",
-          "name": "ZD_COPY_FIL_CLKD",
-          "status": "finished"
-        },
-        {
-          "id": "200",
-          "name": "ZD_GPSEST_P",
-          "status": "finished"
-        },
-        {
-          "id": "201",
-          "name": "ZD_GPSEST_E",
-          "status": "finished"
-        },
-        {
-          "id": "250",
-          "name": "ZD_TRPMERGE",
-          "status": "finished"
-        },
-        {
-          "id": "300",
-          "name": "ZD_PRE_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "301",
-          "name": "ZD_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "302",
-          "name": "ZD_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "303",
-          "name": "ZD_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "400",
-          "name": "ZD_CLKEST",
-          "status": "finished"
-        },
-        {
-          "id": "401",
-          "name": "ZD_CCRNXC",
-          "status": "running"
-        },
-        {
-          "id": "402",
-          "name": "ZD_CCRNXC",
-          "status": "waiting"
-        },
-        {
-          "id": "450",
-          "name": "ZD_SAVE_RES_CLKD",
-          "status": "waiting"
-        },
-        {
-          "id": "500",
-          "name": "ZD_DEL_RES_CLKD",
-          "status": "waiting"
-        },
-        {
-          "id": "999",
-          "name": "ZD_STATUS",
-          "status": "waiting"
-        }
-      ],
-      "progress": 66
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
     }
   ],
   "PPP": [
@@ -192,7 +116,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T18:49:07+01:00",
+    "checked_at": "2026-12-16T18:50:12+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6026,6 +5950,12 @@
         "errors": 0
       },
       {
+        "stage": "CLKDEN",
+        "date": "2026-12-14",
+        "seconds": 422,
+        "errors": 0
+      },
+      {
         "stage": "PPP",
         "date": "2026-12-12",
         "seconds": 725,
@@ -6138,7 +6068,8 @@
           "IA",
           "FINISH",
           "ARCSPLIT",
-          "3D"
+          "3D",
+          "CLKDEN"
         ]
       }
     ],
@@ -6417,6 +6348,12 @@
         "stage": "ARCSPLIT",
         "date": "2026-12-14",
         "seconds": 52,
+        "errors": 0
+      },
+      {
+        "stage": "CLKDEN",
+        "date": "2026-12-14",
+        "seconds": 422,
         "errors": 0
       },
       {
