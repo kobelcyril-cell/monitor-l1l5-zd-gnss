@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:54:42+01:00",
+  "updated": "2026-12-16T16:55:50+01:00",
   "PREPARATION": [
     {
       "session_id": "263470",
@@ -256,42 +256,42 @@
         {
           "id": "331",
           "name": "ZD_CRDMERGE",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "601",
           "name": "ZD_DEL_RXO",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "901",
           "name": "ZD_PPP_SUM",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "902",
           "name": "ZD_CHECK_PPP_RMS",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "903",
           "name": "ZD_CHECK_PPP_COVERAGE",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "904",
           "name": "ZD_CHECK_PPP_COORD",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "905",
           "name": "ZD_MERGECRDP",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "906",
           "name": "ZD_DEL_RES_PPP",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "999",
@@ -299,14 +299,14 @@
           "status": "waiting"
         }
       ],
-      "progress": 78
+      "progress": 95
     }
   ],
   "archives": {
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T16:54:42+01:00",
+    "checked_at": "2026-12-16T16:55:50+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6576,6 +6576,18 @@
         "date": "2026-12-12",
         "events": [
           [
+            "ZD_CHECK_PPP_COORD",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_PPP_COVERAGE",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_PPP_RMS",
+            "finished"
+          ],
+          [
             "CHECK_AR_SAT",
             "finished"
           ],
@@ -6661,14 +6673,6 @@
           ],
           [
             "CHECK_OBSENTRIES",
-            "started"
-          ],
-          [
-            "STATION_SELECTION",
-            "finished"
-          ],
-          [
-            "STATION_SELECTION",
             "started"
           ]
         ]
