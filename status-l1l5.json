@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:53:55+01:00",
+  "updated": "2026-12-16T12:56:21+01:00",
   "PREPARATION": [
     {
       "session_id": "263450",
@@ -55,17 +55,17 @@
         {
           "id": "101",
           "name": "ZD_GEN_NEQ_E",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "105",
           "name": "ZD_ADD_LEO",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "110",
           "name": "ZD_ADDNEQ2_DELNEQ",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "120",
@@ -163,7 +163,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 12
+      "progress": 20
     }
   ],
   "AR": [
@@ -202,7 +202,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T12:53:55+01:00",
+    "checked_at": "2026-12-16T12:56:21+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
