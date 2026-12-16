@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:19:00+01:00",
+  "updated": "2026-12-16T12:20:06+01:00",
   "PREPARATION": [
     {
       "session_id": "263440",
@@ -64,11 +64,19 @@
       "progress": 100
     }
   ],
+  "ARCSPLIT": [
+    {
+      "session_id": "263440",
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
+    }
+  ],
   "archives": {
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T12:19:00+01:00",
+    "checked_at": "2026-12-16T12:20:06+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -5888,6 +5896,12 @@
         "date": "2026-12-10",
         "seconds": 129,
         "errors": 0
+      },
+      {
+        "stage": "ARCSPLIT",
+        "date": "2026-12-10",
+        "seconds": 25,
+        "errors": 0
       }
     ],
     "stages": [
@@ -5919,7 +5933,8 @@
           "FA",
           "AR",
           "IA",
-          "FINISH"
+          "FINISH",
+          "ARCSPLIT"
         ]
       }
     ],
@@ -5928,6 +5943,12 @@
         "stage": "AR",
         "date": "2026-12-10",
         "seconds": 586,
+        "errors": 0
+      },
+      {
+        "stage": "ARCSPLIT",
+        "date": "2026-12-10",
+        "seconds": 25,
         "errors": 0
       },
       {
