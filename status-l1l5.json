@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:04:03+01:00",
+  "updated": "2026-12-16T11:05:08+01:00",
   "PREPARATION": [
     {
       "session_id": "263440",
@@ -88,22 +88,22 @@
         {
           "id": "141",
           "name": "ZD_RNXSMT_P",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "142",
           "name": "ZD_RXOBV3GP",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "150",
           "name": "ZD_CHECK_SAT_GAPS",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "143",
           "name": "ZD_RXOBV3_P",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "151",
@@ -126,14 +126,14 @@
           "status": "waiting"
         }
       ],
-      "progress": 66
+      "progress": 79
     }
   ],
   "archives": {
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T11:04:03+01:00",
+    "checked_at": "2026-12-16T11:05:09+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -5937,6 +5937,14 @@
       {
         "date": "2026-12-10",
         "events": [
+          [
+            "CHECK_SAT_GAPS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_GAPS",
+            "started"
+          ],
           [
             "CHECK_SAT_RMS",
             "finished"
