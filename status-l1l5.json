@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:41:19+01:00",
+  "updated": "2026-12-16T18:42:27+01:00",
   "PREPARATION": [
     {
       "session_id": "263480",
@@ -75,75 +75,9 @@
   "3D": [
     {
       "session_id": "263480",
-      "status": "running",
-      "tasks": [
-        {
-          "id": "001",
-          "name": "ZD_STATUS",
-          "status": "finished"
-        },
-        {
-          "id": "100",
-          "name": "ZD_COPY_FIL_3D",
-          "status": "finished"
-        },
-        {
-          "id": "200",
-          "name": "ZD_COOVEL",
-          "status": "finished"
-        },
-        {
-          "id": "201",
-          "name": "ZD_POLUPD",
-          "status": "finished"
-        },
-        {
-          "id": "300",
-          "name": "ZD_ADDNEQ2_LA_P",
-          "status": "finished"
-        },
-        {
-          "id": "301",
-          "name": "ZD_ADDNEQ2_LA_E",
-          "status": "finished"
-        },
-        {
-          "id": "302",
-          "name": "ZD_GPSXTRP",
-          "status": "finished"
-        },
-        {
-          "id": "400",
-          "name": "ZD_ORBGEN",
-          "status": "finished"
-        },
-        {
-          "id": "401",
-          "name": "ZD_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "500",
-          "name": "ZD_STDPRE",
-          "status": "finished"
-        },
-        {
-          "id": "600",
-          "name": "ZD_SAVE_RES_3D",
-          "status": "finished"
-        },
-        {
-          "id": "700",
-          "name": "ZD_DEL_RES_3D",
-          "status": "running"
-        },
-        {
-          "id": "999",
-          "name": "ZD_STATUS",
-          "status": "waiting"
-        }
-      ],
-      "progress": 84
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
     }
   ],
   "CLKDEN": [
@@ -182,7 +116,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T18:41:19+01:00",
+    "checked_at": "2026-12-16T18:42:27+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -238,7 +172,7 @@
           "date": "2026-12-14",
           "day": "26348",
           "solution": "R3I",
-          "state": "waiting_processing",
+          "state": "missing",
           "scheduled_for": "2026-12-15",
           "days_overdue": 0
         },
@@ -6010,6 +5944,12 @@
         "errors": 0
       },
       {
+        "stage": "3D",
+        "date": "2026-12-14",
+        "seconds": 131,
+        "errors": 0
+      },
+      {
         "stage": "CLKDEN",
         "date": "2026-12-13",
         "seconds": 463,
@@ -6127,7 +6067,8 @@
           "AR",
           "IA",
           "FINISH",
-          "ARCSPLIT"
+          "ARCSPLIT",
+          "3D"
         ]
       }
     ],
@@ -6388,6 +6329,12 @@
         "stage": "PREPROCESSING",
         "date": "2026-12-13",
         "seconds": 180,
+        "errors": 0
+      },
+      {
+        "stage": "3D",
+        "date": "2026-12-14",
+        "seconds": 131,
         "errors": 0
       },
       {
