@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:41:25+01:00",
+  "updated": "2026-12-16T13:42:31+01:00",
   "PREPARATION": [
     {
       "session_id": "263460",
@@ -58,37 +58,37 @@
         {
           "id": "121",
           "name": "ZD_CHECK_VAPL_ENTRIES",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "122",
           "name": "ZD_NUM_OBSFIL",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "130",
           "name": "ZD_COOVEL",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "131",
           "name": "ZD_ORBGEN_APR",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "132",
           "name": "ZD_CHECK_SAT_RMS",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "140",
           "name": "ZD_RNXSMTAP",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "141",
           "name": "ZD_RNXSMT_P",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "142",
@@ -131,7 +131,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 40
+      "progress": 64
     }
   ],
   "PREPROCESSING": [
@@ -202,7 +202,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T13:41:26+01:00",
+    "checked_at": "2026-12-16T13:42:31+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6192,6 +6192,14 @@
       {
         "date": "2026-12-12",
         "events": [
+          [
+            "CHECK_SAT_RMS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_RMS",
+            "started"
+          ],
           [
             "CHECK_OBSENTRIES",
             "finished"
