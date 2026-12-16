@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:32:05+01:00",
+  "updated": "2026-12-16T11:33:12+01:00",
   "PREPARATION": [
     {
       "session_id": "263440",
@@ -102,12 +102,12 @@
         {
           "id": "140",
           "name": "ZD_RESRMS_MAX",
-          "status": "finished"
+          "status": "running"
         },
         {
           "id": "141",
           "name": "ZD_MRKOB__P",
-          "status": "running"
+          "status": "waiting"
         },
         {
           "id": "142",
@@ -150,14 +150,14 @@
           "status": "waiting"
         }
       ],
-      "progress": 62
+      "progress": 58
     }
   ],
   "archives": {
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T11:32:05+01:00",
+    "checked_at": "2026-12-16T11:33:12+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
