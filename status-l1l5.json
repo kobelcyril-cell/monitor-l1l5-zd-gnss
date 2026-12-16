@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:44:27+01:00",
+  "updated": "2026-12-16T16:45:33+01:00",
   "PREPARATION": [
     {
       "session_id": "263470",
@@ -131,7 +131,7 @@
         {
           "id": "201",
           "name": "ZD_RNXGRA",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "221",
@@ -299,14 +299,14 @@
           "status": "waiting"
         }
       ],
-      "progress": 12
+      "progress": 14
     }
   ],
   "archives": {
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T16:44:27+01:00",
+    "checked_at": "2026-12-16T16:45:33+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
