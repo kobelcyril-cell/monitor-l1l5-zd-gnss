@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:04:57+01:00",
+  "updated": "2026-12-16T21:06:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263490",
@@ -91,215 +91,9 @@
   "PPP": [
     {
       "session_id": "263480",
-      "status": "running",
-      "tasks": [
-        {
-          "id": "001",
-          "name": "ZD_STATUS",
-          "status": "finished"
-        },
-        {
-          "id": "002",
-          "name": "ZD_COPY_PPP",
-          "status": "finished"
-        },
-        {
-          "id": "003",
-          "name": "ZD_COPY_OBS",
-          "status": "finished"
-        },
-        {
-          "id": "004",
-          "name": "ZD_INIT_HOI",
-          "status": "finished"
-        },
-        {
-          "id": "100",
-          "name": "ZD_DEL_RXO",
-          "status": "finished"
-        },
-        {
-          "id": "121",
-          "name": "ZD_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "122",
-          "name": "ZD_RNXCLK",
-          "status": "finished"
-        },
-        {
-          "id": "201",
-          "name": "ZD_RNXGRA",
-          "status": "finished"
-        },
-        {
-          "id": "221",
-          "name": "ZD_RNXSMTAP",
-          "status": "finished"
-        },
-        {
-          "id": "222",
-          "name": "ZD_RNXSMT_P",
-          "status": "finished"
-        },
-        {
-          "id": "231",
-          "name": "ZD_RXOBV3AP_PPP",
-          "status": "finished"
-        },
-        {
-          "id": "232",
-          "name": "ZD_RXOBV3_P_PPP",
-          "status": "finished"
-        },
-        {
-          "id": "233",
-          "name": "ZD_CRDMRDAT",
-          "status": "finished"
-        },
-        {
-          "id": "241",
-          "name": "ZD_CODSPP_P",
-          "status": "finished"
-        },
-        {
-          "id": "242",
-          "name": "ZD_CODSPP_E",
-          "status": "finished"
-        },
-        {
-          "id": "243",
-          "name": "ZD_CODXTRP",
-          "status": "finished"
-        },
-        {
-          "id": "244",
-          "name": "ZD_CRDMERGE",
-          "status": "finished"
-        },
-        {
-          "id": "281",
-          "name": "ZD_MAUPRPAP",
-          "status": "finished"
-        },
-        {
-          "id": "282",
-          "name": "ZD_MAUPRP_P_PPP",
-          "status": "finished"
-        },
-        {
-          "id": "283",
-          "name": "ZD_MPRXTR",
-          "status": "finished"
-        },
-        {
-          "id": "301",
-          "name": "ZD_PPPEDTAP",
-          "status": "finished"
-        },
-        {
-          "id": "302",
-          "name": "ZD_PPPEDT_P",
-          "status": "finished"
-        },
-        {
-          "id": "303",
-          "name": "ZD_GPSXTRP",
-          "status": "finished"
-        },
-        {
-          "id": "304",
-          "name": "ZD_PPP_RES_SUM",
-          "status": "finished"
-        },
-        {
-          "id": "311",
-          "name": "ZD_PPP_IAR",
-          "status": "finished"
-        },
-        {
-          "id": "312",
-          "name": "ZD_PPPIARAP",
-          "status": "finished"
-        },
-        {
-          "id": "313",
-          "name": "ZD_PPPIAR_P",
-          "status": "finished"
-        },
-        {
-          "id": "314",
-          "name": "ZD_IARXTR",
-          "status": "finished"
-        },
-        {
-          "id": "321",
-          "name": "ZD_TIMESTAP",
-          "status": "finished"
-        },
-        {
-          "id": "322",
-          "name": "ZD_TIMEST_P",
-          "status": "finished"
-        },
-        {
-          "id": "323",
-          "name": "ZD_GPSXTRP",
-          "status": "finished"
-        },
-        {
-          "id": "324",
-          "name": "ZD_RESRMS",
-          "status": "finished"
-        },
-        {
-          "id": "331",
-          "name": "ZD_CRDMERGE",
-          "status": "finished"
-        },
-        {
-          "id": "601",
-          "name": "ZD_DEL_RXO",
-          "status": "finished"
-        },
-        {
-          "id": "901",
-          "name": "ZD_PPP_SUM",
-          "status": "finished"
-        },
-        {
-          "id": "902",
-          "name": "ZD_CHECK_PPP_RMS",
-          "status": "finished"
-        },
-        {
-          "id": "903",
-          "name": "ZD_CHECK_PPP_COVERAGE",
-          "status": "running"
-        },
-        {
-          "id": "904",
-          "name": "ZD_CHECK_PPP_COORD",
-          "status": "waiting"
-        },
-        {
-          "id": "905",
-          "name": "ZD_MERGECRDP",
-          "status": "waiting"
-        },
-        {
-          "id": "906",
-          "name": "ZD_DEL_RES_PPP",
-          "status": "waiting"
-        },
-        {
-          "id": "999",
-          "name": "ZD_STATUS",
-          "status": "waiting"
-        }
-      ],
-      "progress": 87
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
     }
   ],
   "IX": [
@@ -322,7 +116,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T21:04:57+01:00",
+    "checked_at": "2026-12-16T21:06:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6162,6 +5956,12 @@
         "errors": 0
       },
       {
+        "stage": "PPP",
+        "date": "2026-12-14",
+        "seconds": 666,
+        "errors": 0
+      },
+      {
         "stage": "IX",
         "date": "2026-12-13",
         "seconds": 1005,
@@ -6272,7 +6072,8 @@
           "FINISH",
           "ARCSPLIT",
           "3D",
-          "CLKDEN"
+          "CLKDEN",
+          "PPP"
         ]
       },
       {
@@ -6624,6 +6425,12 @@
         "errors": 0
       },
       {
+        "stage": "PPP",
+        "date": "2026-12-14",
+        "seconds": 666,
+        "errors": 0
+      },
+      {
         "stage": "PREPARATION",
         "date": "2026-12-14",
         "seconds": 620,
@@ -6810,6 +6617,14 @@
         "date": "2026-12-14",
         "events": [
           [
+            "ZD_CHECK_PPP_COORD",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_PPP_COVERAGE",
+            "finished"
+          ],
+          [
             "ZD_CHECK_PPP_RMS",
             "finished"
           ],
@@ -6899,14 +6714,6 @@
           ],
           [
             "CHECK_OBSENTRIES",
-            "started"
-          ],
-          [
-            "STATION_SELECTION",
-            "finished"
-          ],
-          [
-            "STATION_SELECTION",
             "started"
           ]
         ]
