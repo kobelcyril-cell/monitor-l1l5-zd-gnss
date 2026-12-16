@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:28:42+01:00",
+  "updated": "2026-12-16T21:29:48+01:00",
   "PREPARATION": [
     {
       "session_id": "263490",
@@ -120,11 +120,95 @@
       "progress": 100
     }
   ],
+  "CLKDENF": [
+    {
+      "session_id": "263470",
+      "status": "running",
+      "tasks": [
+        {
+          "id": "001",
+          "name": "ZD_STATUS",
+          "status": "finished"
+        },
+        {
+          "id": "100",
+          "name": "ZD_COPY_FIL_CLKD",
+          "status": "finished"
+        },
+        {
+          "id": "200",
+          "name": "ZD_GPSEST_P",
+          "status": "finished"
+        },
+        {
+          "id": "201",
+          "name": "ZD_GPSEST_E",
+          "status": "running"
+        },
+        {
+          "id": "250",
+          "name": "ZD_TRPMERGE",
+          "status": "waiting"
+        },
+        {
+          "id": "300",
+          "name": "ZD_PRE_CCRNXC",
+          "status": "waiting"
+        },
+        {
+          "id": "301",
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
+        },
+        {
+          "id": "302",
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
+        },
+        {
+          "id": "303",
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
+        },
+        {
+          "id": "400",
+          "name": "ZD_CLKEST",
+          "status": "waiting"
+        },
+        {
+          "id": "401",
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
+        },
+        {
+          "id": "402",
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
+        },
+        {
+          "id": "450",
+          "name": "ZD_SAVE_RES_CLKD",
+          "status": "waiting"
+        },
+        {
+          "id": "500",
+          "name": "ZD_DEL_RES_CLKD",
+          "status": "waiting"
+        },
+        {
+          "id": "999",
+          "name": "ZD_STATUS",
+          "status": "waiting"
+        }
+      ],
+      "progress": 20
+    }
+  ],
   "archives": {
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T21:28:42+01:00",
+    "checked_at": "2026-12-16T21:29:48+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
