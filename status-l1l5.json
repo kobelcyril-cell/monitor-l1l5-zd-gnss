@@ -1,21 +1,5 @@
 {
-  "updated": "2026-12-16T10:23:23+01:00",
-  "PREPARATION": [
-    {
-      "session_id": "263440",
-      "status": "finished",
-      "tasks": [],
-      "progress": 100
-    }
-  ],
-  "PREPROCESSING": [
-    {
-      "session_id": "263440",
-      "status": "error",
-      "tasks": [],
-      "archive": "available"
-    }
-  ],
+  "updated": "2026-12-16T10:49:20+01:00",
   "archives": {
     "history": [
       {
@@ -28,7 +12,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T10:23:23+01:00",
+    "checked_at": "2026-12-16T10:49:20+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -5800,20 +5784,7 @@
     }
   },
   "processing": {
-    "runtimes": [
-      {
-        "stage": "PREPARATION",
-        "date": "2026-12-10",
-        "seconds": 786,
-        "errors": 0
-      },
-      {
-        "stage": "PREPROCESSING",
-        "date": "2026-12-10",
-        "seconds": 260,
-        "errors": 1
-      }
-    ],
+    "runtimes": [],
     "stages": [
       "PREPARATION",
       "PREPROCESSING",
@@ -5832,14 +5803,7 @@
       "3DF",
       "CLKDENF"
     ],
-    "completion": [
-      {
-        "date": "2026-12-10",
-        "stages": [
-          "PREPARATION"
-        ]
-      }
-    ],
+    "completion": [],
     "history": [
       {
         "stage": "PREPARATION",
@@ -5856,53 +5820,7 @@
     ]
   },
   "messages": {
-    "reports": [
-      {
-        "date": "2026-12-10",
-        "events": [
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "CHECK_SAT_GAPS",
-            "finished"
-          ],
-          [
-            "CHECK_SAT_GAPS",
-            "started"
-          ],
-          [
-            "CHECK_SAT_RMS",
-            "finished"
-          ],
-          [
-            "CHECK_SAT_RMS",
-            "started"
-          ],
-          [
-            "CHECK_OBSENTRIES",
-            "finished"
-          ],
-          [
-            "CHECK_OBSENTRIES",
-            "started"
-          ],
-          [
-            "STATION_SELECTION",
-            "finished"
-          ],
-          [
-            "STATION_SELECTION",
-            "started"
-          ]
-        ]
-      }
-    ]
+    "reports": []
   },
   "plots": {
     "processing": [],
