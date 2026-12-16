@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:44:21+01:00",
+  "updated": "2026-12-16T19:45:33+01:00",
   "PREPARATION": [
     {
       "session_id": "263490",
@@ -114,40 +114,40 @@
         {
           "id": "124",
           "name": "ZD_ADDNEQ2_E",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "125",
           "name": "ZD_OSBMERGE",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "130",
           "name": "ZD_GPSEST_DELOLD_P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "131",
           "name": "ZD_GPSESTC_E",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "132",
           "name": "ZD_CCRNXC",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "200",
           "name": "ZD_CHECK_MIN_STA",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 72
+      "progress": 96
     }
   ],
   "PHASESCREENING": [
@@ -242,7 +242,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T19:44:21+01:00",
+    "checked_at": "2026-12-16T19:45:33+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6028,6 +6028,12 @@
         "errors": 0
       },
       {
+        "stage": "CODESCREENING",
+        "date": "2026-12-15",
+        "seconds": 387,
+        "errors": 0
+      },
+      {
         "stage": "PHASESCREENING",
         "date": "2026-12-14",
         "seconds": 667,
@@ -6199,7 +6205,8 @@
         "date": "2026-12-15",
         "stages": [
           "PREPARATION",
-          "PREPROCESSING"
+          "PREPROCESSING",
+          "CODESCREENING"
         ]
       }
     ],
@@ -6547,6 +6554,12 @@
         "errors": 0
       },
       {
+        "stage": "CODESCREENING",
+        "date": "2026-12-15",
+        "seconds": 387,
+        "errors": 0
+      },
+      {
         "stage": "PREPARATION",
         "date": "2026-12-15",
         "seconds": 508,
@@ -6565,6 +6578,14 @@
       {
         "date": "2026-12-15",
         "events": [
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
           [
             "FIND_OUTLIER_STA",
             "finished"
