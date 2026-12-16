@@ -1,1 +1,1 @@
-{"PROCESSING_26344": "V_STALIST = /storage/homefs/ck18y530/monitor_l1l5_zd_gnss/L1L5.LST\n\n=== STATION_SELECTION started ===\nV_NSTA = 120\n"}
+{"PROCESSING_26344": "V_STALIST = /storage/homefs/ck18y530/monitor_l1l5_zd_gnss/L1L5.LST\n\n=== STATION_SELECTION started ===\nV_NSTA = 120\nDeleted observation files from 62 stations\n=== STATION_SELECTION finished ===\n\n=== CHECK_OBSENTRIES started ===\nFound 1836 station entries in IGC20.CRD\nFound 120 observation files in RAW\nDeleted 0 files without matching entries\n=== CHECK_OBSENTRIES finished ===\n"}
