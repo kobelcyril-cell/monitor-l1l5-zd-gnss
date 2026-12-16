@@ -1,139 +1,107 @@
 {
-  "updated": "2026-12-16T11:06:14+01:00",
+  "updated": "2026-12-16T11:07:19+01:00",
   "PREPARATION": [
+    {
+      "session_id": "263440",
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
+    }
+  ],
+  "PREPROCESSING": [
     {
       "session_id": "263440",
       "status": "running",
       "tasks": [
         {
           "id": "001",
-          "name": "ZD_CHECK_CAMP",
+          "name": "ZD_STATUS",
           "status": "finished"
         },
         {
           "id": "100",
-          "name": "ZD_COPY_OBS",
-          "status": "finished"
+          "name": "ZD_CODSPP_P",
+          "status": "running"
         },
         {
           "id": "101",
-          "name": "ZD_COPY_REF",
-          "status": "finished"
+          "name": "ZD_CODSPP_E",
+          "status": "waiting"
         },
         {
           "id": "102",
-          "name": "ZD_INIT_BRD",
-          "status": "finished"
+          "name": "ZD_CODXTR",
+          "status": "waiting"
         },
         {
           "id": "103",
-          "name": "ZD_INIT_HOI",
-          "status": "finished"
+          "name": "ZD_DEL_CDXT_OBS",
+          "status": "waiting"
         },
         {
           "id": "104",
-          "name": "ZD_INIT_VMF",
-          "status": "finished"
-        },
-        {
-          "id": "105",
-          "name": "ZD_CHECK_GRD_FILES",
-          "status": "finished"
-        },
-        {
-          "id": "106",
-          "name": "ZD_MOD_FIX",
-          "status": "finished"
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
         },
         {
           "id": "110",
-          "name": "ZD_STATION_SELECTION",
-          "status": "finished"
+          "name": "ZD_GPSEST_DELOLD_P",
+          "status": "waiting"
+        },
+        {
+          "id": "111",
+          "name": "ZD_GPSESTW_E",
+          "status": "waiting"
+        },
+        {
+          "id": "112",
+          "name": "ZD_RES_CHK",
+          "status": "waiting"
+        },
+        {
+          "id": "113",
+          "name": "ZD_CHECK_CODE_STA",
+          "status": "waiting"
         },
         {
           "id": "120",
-          "name": "ZD_CHECK_OBSENTRIES",
-          "status": "finished"
+          "name": "ZD_GPSEST_P",
+          "status": "waiting"
         },
         {
           "id": "121",
-          "name": "ZD_CHECK_VAPL_ENTRIES",
-          "status": "finished"
+          "name": "ZD_GPSEST_E",
+          "status": "waiting"
         },
         {
           "id": "122",
-          "name": "ZD_NUM_OBSFIL",
-          "status": "finished"
+          "name": "ZD_SATMONAP",
+          "status": "waiting"
         },
         {
-          "id": "130",
-          "name": "ZD_COOVEL",
-          "status": "finished"
-        },
-        {
-          "id": "131",
-          "name": "ZD_ORBGEN_APR",
-          "status": "finished"
-        },
-        {
-          "id": "132",
-          "name": "ZD_CHECK_SAT_RMS",
-          "status": "finished"
-        },
-        {
-          "id": "140",
-          "name": "ZD_RNXSMTAP",
-          "status": "finished"
-        },
-        {
-          "id": "141",
-          "name": "ZD_RNXSMT_P",
-          "status": "finished"
-        },
-        {
-          "id": "142",
-          "name": "ZD_RXOBV3GP",
-          "status": "finished"
-        },
-        {
-          "id": "150",
-          "name": "ZD_CHECK_SAT_GAPS",
-          "status": "finished"
-        },
-        {
-          "id": "143",
-          "name": "ZD_RXOBV3_P",
-          "status": "finished"
-        },
-        {
-          "id": "151",
-          "name": "ZD_MANMRK",
-          "status": "finished"
-        },
-        {
-          "id": "160",
-          "name": "ZD_MKCLUS",
-          "status": "finished"
+          "id": "123",
+          "name": "ZD_SATMON_P",
+          "status": "waiting"
         },
         {
           "id": "200",
           "name": "ZD_CHECK_MIN_STA",
-          "status": "finished"
+          "status": "waiting"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
-          "status": "running"
+          "status": "waiting"
         }
       ],
-      "progress": 95
+      "progress": 6
     }
   ],
   "archives": {
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T11:06:14+01:00",
+    "checked_at": "2026-12-16T11:07:19+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -5905,7 +5873,14 @@
     }
   },
   "processing": {
-    "runtimes": [],
+    "runtimes": [
+      {
+        "stage": "PREPARATION",
+        "date": "2026-12-10",
+        "seconds": 510,
+        "errors": 0
+      }
+    ],
     "stages": [
       "PREPARATION",
       "PREPROCESSING",
@@ -5927,10 +5902,19 @@
     "completion": [
       {
         "date": "2026-12-10",
-        "stages": []
+        "stages": [
+          "PREPARATION"
+        ]
       }
     ],
-    "history": []
+    "history": [
+      {
+        "stage": "PREPARATION",
+        "date": "2026-12-10",
+        "seconds": 510,
+        "errors": 0
+      }
+    ]
   },
   "messages": {
     "reports": [
