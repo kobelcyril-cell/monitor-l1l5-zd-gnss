@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:11:13+01:00",
+  "updated": "2026-12-16T18:12:34+01:00",
   "PREPARATION": [
     {
       "session_id": "263480",
@@ -63,17 +63,17 @@
         {
           "id": "110",
           "name": "ZD_GPSEST_P",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "111",
           "name": "ZD_GPSEST_E",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "112",
           "name": "ZD_PHABIA",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "120",
@@ -156,7 +156,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 13
+      "progress": 22
     }
   ],
   "IA": [
@@ -227,7 +227,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-16T18:11:13+01:00",
+    "checked_at": "2026-12-16T18:12:34+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
