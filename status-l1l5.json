@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:00:01+01:00",
+  "updated": "2026-12-17T22:56:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263500",
@@ -255,7 +255,15 @@
     }
   ],
   "archives": {
-    "history": []
+    "history": [
+      {
+        "started": "2026-12-17 10:00:35",
+        "stage": "CODESCREENING",
+        "session": "263500",
+        "reason": "interrupted",
+        "archive": "available"
+      }
+    ]
   },
   "recovery": {
     "items": [
@@ -270,7 +278,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-17T16:00:01+01:00",
+    "checked_at": "2026-12-17T22:56:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
