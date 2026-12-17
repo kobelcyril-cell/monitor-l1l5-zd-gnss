@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:49:36+01:00",
+  "updated": "2026-12-17T08:51:06+01:00",
   "PREPARATION": [
     {
       "session_id": "263490",
@@ -132,7 +132,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-17T08:49:38+01:00",
+    "checked_at": "2026-12-17T08:51:07+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6934,7 +6934,11 @@
         "Ambiguity_resolution_Final_station_network_1day.png",
         "Helmert_parameters_Final_station_network_1day.png",
         "Helmert_residuals_map_Final_station_network_1day.png",
-        "Satnum_Final_station_network_1day.png"
+        "Satnum_Final_station_network_1day.png",
+        "compar2_Final_station_network_1day.png",
+        "plotGPSXTR_OBS_Final_station_network_1day.png",
+        "plotGPSXTR_PAR_Final_station_network_1day.png",
+        "plotGPSXTR_RMS_Final_station_network_1day.png"
       ],
       "F3I": []
     },
@@ -6948,8 +6952,24 @@
         "stddif_galileo.png",
         "stddif_gps.png"
       ],
-      "R3I": [],
-      "F1X": [],
+      "R3I": [
+        "clk_comparison.png",
+        "crd_comparison.png",
+        "erp_comparison.png",
+        "helmert_R3I_RQ.png",
+        "std_comparison.png",
+        "stddif_galileo.png",
+        "stddif_gps.png"
+      ],
+      "F1X": [
+        "clk_comparison.png",
+        "crd_comparison.png",
+        "erp_comparison.png",
+        "helmert_F1X_RQ.png",
+        "std_comparison.png",
+        "stddif_galileo.png",
+        "stddif_gps.png"
+      ],
       "F3I": []
     }
   }
