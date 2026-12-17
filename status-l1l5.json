@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:43:35+01:00",
+  "updated": "2026-12-17T08:45:03+01:00",
   "PREPARATION": [
     {
       "session_id": "263490",
@@ -132,7 +132,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-17T08:43:37+01:00",
+    "checked_at": "2026-12-17T08:45:04+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -3152,7 +3152,7 @@
           "date": "2026-12-12",
           "day": "26346",
           "solution": "R1I",
-          "state": "not_due",
+          "state": "available",
           "scheduled_for": "2026-12-17",
           "days_overdue": 0
         },
@@ -3184,7 +3184,7 @@
           "date": "2026-12-11",
           "day": "26345",
           "solution": "R1I",
-          "state": "missing",
+          "state": "available",
           "scheduled_for": "2026-12-16",
           "days_overdue": 0
         },
@@ -6939,7 +6939,15 @@
       "F3I": []
     },
     "comparison": {
-      "R1I": [],
+      "R1I": [
+        "clk_comparison.png",
+        "crd_comparison.png",
+        "erp_comparison.png",
+        "helmert_R1I_RQ.png",
+        "std_comparison.png",
+        "stddif_galileo.png",
+        "stddif_gps.png"
+      ],
       "R3I": [],
       "F1X": [],
       "F3I": []
