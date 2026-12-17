@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:42:08+01:00",
+  "updated": "2026-12-17T23:44:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263500",
@@ -71,12 +71,12 @@
         {
           "id": "101",
           "name": "ZD_GEN_NEQ_E",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "105",
           "name": "ZD_ADD_LEO",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "110",
@@ -179,7 +179,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 12
+      "progress": 16
     }
   ],
   "FINISH": [
@@ -278,7 +278,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-17T23:42:08+01:00",
+    "checked_at": "2026-12-17T23:44:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
