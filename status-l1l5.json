@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:32:01+01:00",
+  "updated": "2026-12-17T10:33:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263500",
@@ -257,8 +257,20 @@
   "archives": {
     "history": []
   },
+  "recovery": {
+    "items": [
+      {
+        "kind": "uncertain",
+        "pcf": "ZDGNSS_CODESCREENING.PCF",
+        "time": "2026-12-17T10:32",
+        "status": "unconfirmed",
+        "day": "2026-12-17",
+        "observation": "2026-12-16"
+      }
+    ]
+  },
   "qc_coverage": {
-    "checked_at": "2026-12-17T10:32:02+01:00",
+    "checked_at": "2026-12-17T10:33:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
