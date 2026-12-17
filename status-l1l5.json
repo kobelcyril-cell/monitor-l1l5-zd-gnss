@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:10:02+01:00",
+  "updated": "2026-12-17T08:15:47+01:00",
   "PREPARATION": [
     {
       "session_id": "263490",
@@ -132,7 +132,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-17T08:10:03+01:00",
+    "checked_at": "2026-12-17T08:15:49+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6904,8 +6904,16 @@
     "validation": {
       "R1I": [
         "Ambiguity_resolution_Reduced_station_network_1day.png",
+        "Helmert_parameters_Reduced_station_network_1day.png",
+        "Helmert_residuals_map_Reduced_station_network_1day.png",
         "Satnum_Reduced_station_network_1day.png",
-        "plotGPSXTR_OBS_Reduced_station_network_1day.png"
+        "Stanum_Reduced_station_network_1day.png",
+        "compar2_Reduced_station_network_1day.png",
+        "orb_ver_Reduced_station_network_1day.png",
+        "plotGPSXTR_OBS_Reduced_station_network_1day.png",
+        "plotGPSXTR_PAR_Reduced_station_network_1day.png",
+        "plotGPSXTR_RMS_Reduced_station_network_1day.png",
+        "plotSTDELE_Reduced_station_network_1day.png"
       ],
       "R3I": [],
       "F1X": [],
