@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:56:02+01:00",
+  "updated": "2026-12-18T00:57:16+01:00",
   "PREPARATION": [
     {
       "session_id": "263500",
@@ -152,7 +152,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-18T00:56:02+01:00",
+    "checked_at": "2026-12-18T00:57:16+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -208,7 +208,7 @@
           "date": "2026-12-16",
           "day": "26350",
           "solution": "R3I",
-          "state": "missing",
+          "state": "available",
           "scheduled_for": "2026-12-17",
           "days_overdue": 0
         },
@@ -232,7 +232,7 @@
           "date": "2026-12-15",
           "day": "26349",
           "solution": "F1X",
-          "state": "missing",
+          "state": "available",
           "scheduled_for": "2026-12-17",
           "days_overdue": 0
         },
@@ -7075,11 +7075,15 @@
         "Ambiguity_resolution_Final_station_network_1day.png",
         "Helmert_parameters_Final_station_network_1day.png",
         "Helmert_residuals_map_Final_station_network_1day.png",
+        "Linfit_clocks_Final_station_network_1day.png",
         "Satnum_Final_station_network_1day.png",
+        "Stanum_Final_station_network_1day.png",
         "compar2_Final_station_network_1day.png",
+        "orb_ver_Final_station_network_1day.png",
         "plotGPSXTR_OBS_Final_station_network_1day.png",
         "plotGPSXTR_PAR_Final_station_network_1day.png",
-        "plotGPSXTR_RMS_Final_station_network_1day.png"
+        "plotGPSXTR_RMS_Final_station_network_1day.png",
+        "plotSTDELE_Final_station_network_1day.png"
       ],
       "F3I": []
     },
