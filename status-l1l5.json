@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:28:01+01:00",
+  "updated": "2026-12-17T10:29:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263500",
@@ -64,12 +64,12 @@
         {
           "id": "111",
           "name": "ZD_GP_AD_GP_E",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "112",
           "name": "ZD_GPSXTR",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "113",
@@ -147,7 +147,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 32
+      "progress": 36
     }
   ],
   "PHASESCREENING": [
@@ -258,7 +258,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-17T10:28:02+01:00",
+    "checked_at": "2026-12-17T10:29:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
