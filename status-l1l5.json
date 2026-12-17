@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:56:01+01:00",
+  "updated": "2026-12-17T22:57:04+01:00",
   "PREPARATION": [
     {
       "session_id": "263500",
@@ -39,62 +39,62 @@
         {
           "id": "101",
           "name": "ZD_GPSEST_ADDNEQ2_E",
-          "status": "finished"
+          "status": "running"
         },
         {
           "id": "102",
           "name": "ZD_ADDNEQ2",
-          "status": "finished"
+          "status": "waiting"
         },
         {
           "id": "103",
           "name": "ZD_ORBGENA",
-          "status": "finished"
+          "status": "waiting"
         },
         {
           "id": "104",
           "name": "ZD_FIND_OUTLIER_STA",
-          "status": "finished"
+          "status": "waiting"
         },
         {
           "id": "110",
           "name": "ZD_GPSEST_DELOLD_P",
-          "status": "finished"
+          "status": "waiting"
         },
         {
           "id": "111",
           "name": "ZD_GP_AD_GP_E",
-          "status": "finished"
+          "status": "waiting"
         },
         {
           "id": "112",
           "name": "ZD_GPSXTR",
-          "status": "finished"
+          "status": "waiting"
         },
         {
           "id": "113",
           "name": "ZD_RES_CHK",
-          "status": "finished"
+          "status": "waiting"
         },
         {
           "id": "114",
           "name": "ZD_RESRMS",
-          "status": "finished"
+          "status": "waiting"
         },
         {
           "id": "115",
           "name": "ZD_MRKOB__P",
-          "status": "finished"
+          "status": "waiting"
         },
         {
           "id": "116",
           "name": "ZD_MRKOB__E",
-          "status": "finished"
+          "status": "waiting"
         },
         {
           "id": "120",
           "name": "ZD_GPSEST_DELOLD_P",
-          "status": "running"
+          "status": "waiting"
         },
         {
           "id": "121",
@@ -147,7 +147,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 56
+      "progress": 12
     }
   ],
   "PHASESCREENING": [
@@ -278,7 +278,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-17T22:56:01+01:00",
+    "checked_at": "2026-12-17T22:57:04+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
