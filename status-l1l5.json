@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:57:01+01:00",
+  "updated": "2026-12-17T23:58:13+01:00",
   "PREPARATION": [
     {
       "session_id": "263500",
@@ -104,7 +104,7 @@
         {
           "id": "131",
           "name": "ZD_OBSXTR_EXTRACT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "132",
@@ -124,7 +124,7 @@
         {
           "id": "141",
           "name": "ZD_AMB_EXTRACT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "170",
@@ -142,7 +142,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 62
+      "progress": 75
     }
   ],
   "ARCSPLIT": [
@@ -233,7 +233,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-17T23:57:01+01:00",
+    "checked_at": "2026-12-17T23:58:13+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
