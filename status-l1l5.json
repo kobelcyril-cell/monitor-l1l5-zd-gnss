@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:28:43+01:00",
+  "updated": "2026-12-17T08:33:28+01:00",
   "PREPARATION": [
     {
       "session_id": "263490",
@@ -132,7 +132,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-17T08:28:43+01:00",
+    "checked_at": "2026-12-17T08:33:29+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6920,13 +6920,22 @@
         "Ambiguity_resolution_Reduced_station_network_3day.png",
         "Helmert_parameters_Reduced_station_network_3day.png",
         "Helmert_residuals_map_Reduced_station_network_3day.png",
+        "Linfit_clocks_Reduced_station_network_3day.png",
         "Satnum_Reduced_station_network_3day.png",
+        "Stanum_Reduced_station_network_3day.png",
         "compar2_Reduced_station_network_3day.png",
+        "orb_ver_Reduced_station_network_3day.png",
         "plotGPSXTR_OBS_Reduced_station_network_3day.png",
         "plotGPSXTR_PAR_Reduced_station_network_3day.png",
-        "plotGPSXTR_RMS_Reduced_station_network_3day.png"
+        "plotGPSXTR_RMS_Reduced_station_network_3day.png",
+        "plotSTDELE_Reduced_station_network_3day.png"
       ],
-      "F1X": [],
+      "F1X": [
+        "Ambiguity_resolution_Final_station_network_1day.png",
+        "Helmert_parameters_Final_station_network_1day.png",
+        "Helmert_residuals_map_Final_station_network_1day.png",
+        "Satnum_Final_station_network_1day.png"
+      ],
       "F3I": []
     },
     "comparison": {
