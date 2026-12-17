@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:30:00+01:00",
+  "updated": "2026-12-17T08:10:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263490",
@@ -132,7 +132,7 @@
     "history": []
   },
   "qc_coverage": {
-    "checked_at": "2026-12-17T00:30:00+01:00",
+    "checked_at": "2026-12-17T08:10:03+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -268,9 +268,9 @@
           "date": "2026-12-12",
           "day": "26346",
           "solution": "R1I",
-          "state": "missing",
+          "state": "available",
           "scheduled_for": "2026-12-13",
-          "days_overdue": 3
+          "days_overdue": 0
         },
         {
           "date": "2026-12-12",
@@ -6902,7 +6902,11 @@
       "station_checks.png"
     ],
     "validation": {
-      "R1I": [],
+      "R1I": [
+        "Ambiguity_resolution_Reduced_station_network_1day.png",
+        "Satnum_Reduced_station_network_1day.png",
+        "plotGPSXTR_OBS_Reduced_station_network_1day.png"
+      ],
       "R3I": [],
       "F1X": [],
       "F3I": []
