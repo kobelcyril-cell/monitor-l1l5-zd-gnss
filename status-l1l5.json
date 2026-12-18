@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:07:11+01:00",
+  "updated": "2026-12-18T12:11:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263510",
@@ -140,7 +140,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-18T12:07:11+01:00",
+    "checked_at": "2026-12-18T12:11:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -7225,7 +7225,15 @@
         "stddif_galileo.png",
         "stddif_gps.png"
       ],
-      "F3I": []
+      "F3I": [
+        "clk_comparison.png",
+        "crd_comparison.png",
+        "erp_comparison.png",
+        "helmert_F3I_RQ.png",
+        "std_comparison.png",
+        "stddif_galileo.png",
+        "stddif_gps.png"
+      ]
     }
   }
 }
