@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:05:01+01:00",
+  "updated": "2026-12-18T12:07:11+01:00",
   "PREPARATION": [
     {
       "session_id": "263510",
@@ -140,7 +140,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-18T12:05:01+01:00",
+    "checked_at": "2026-12-18T12:07:11+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -3216,7 +3216,7 @@
           "date": "2026-12-12",
           "day": "26346",
           "solution": "F3I",
-          "state": "waiting_processing",
+          "state": "available",
           "scheduled_for": "2026-12-17",
           "days_overdue": 0
         },
@@ -7186,7 +7186,16 @@
         "plotGPSXTR_RMS_Final_station_network_1day.png",
         "plotSTDELE_Final_station_network_1day.png"
       ],
-      "F3I": []
+      "F3I": [
+        "Ambiguity_resolution_Final_station_network_3day.png",
+        "Helmert_parameters_Final_station_network_3day.png",
+        "Helmert_residuals_map_Final_station_network_3day.png",
+        "Satnum_Final_station_network_3day.png",
+        "compar2_Final_station_network_3day.png",
+        "plotGPSXTR_OBS_Final_station_network_3day.png",
+        "plotGPSXTR_PAR_Final_station_network_3day.png",
+        "plotGPSXTR_RMS_Final_station_network_3day.png"
+      ]
     },
     "comparison": {
       "R1I": [
