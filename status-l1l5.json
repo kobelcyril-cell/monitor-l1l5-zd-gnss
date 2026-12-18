@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:10:02+01:00",
+  "updated": "2026-12-18T10:11:17+01:00",
   "PREPARATION": [
     {
       "session_id": "263510",
@@ -16,32 +16,32 @@
         {
           "id": "001",
           "name": "ZD_STATUS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "100",
           "name": "ZD_CODSPP_P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "101",
           "name": "ZD_CODSPP_E",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "102",
           "name": "ZD_CODXTR",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "103",
           "name": "ZD_DEL_CDXT_OBS",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "104",
           "name": "ZD_CCRNXC",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "110",
@@ -94,7 +94,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 0
+      "progress": 31
     }
   ],
   "CODESCREENING": [
@@ -221,7 +221,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-18T10:10:02+01:00",
+    "checked_at": "2026-12-18T10:11:18+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
