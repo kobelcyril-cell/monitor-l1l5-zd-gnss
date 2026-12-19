@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:40:02+01:00",
+  "updated": "2026-12-19T11:44:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263520",
@@ -129,12 +129,12 @@
         {
           "id": "110",
           "name": "ZD_ADDNEQ2_DELNEQ",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "120",
           "name": "ZD_PRE_ELIM_CLK_P",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "121",
@@ -227,7 +227,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 20
+      "progress": 24
     }
   ],
   "FINISHF": [
@@ -266,7 +266,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-19T11:40:02+01:00",
+    "checked_at": "2026-12-19T11:44:04+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
