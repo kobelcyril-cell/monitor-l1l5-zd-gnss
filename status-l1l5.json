@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:04:01+01:00",
+  "updated": "2026-12-19T10:05:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263520",
@@ -13,7 +13,7 @@
         {
           "id": "100",
           "name": "ZD_COPY_OBS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "101",
@@ -38,7 +38,7 @@
         {
           "id": "105",
           "name": "ZD_CHECK_GRD_FILES",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "106",
@@ -48,7 +48,7 @@
         {
           "id": "110",
           "name": "ZD_STATION_SELECTION",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "120",
@@ -131,7 +131,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 24
+      "progress": 32
     }
   ],
   "PREPROCESSING": [
@@ -266,7 +266,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-19T10:04:02+01:00",
+    "checked_at": "2026-12-19T10:05:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6934,6 +6934,15 @@
   },
   "messages": {
     "reports": [
+      {
+        "date": "2026-12-18",
+        "events": [
+          [
+            "STATION_SELECTION",
+            "started"
+          ]
+        ]
+      },
       {
         "date": "2026-12-17",
         "events": [
