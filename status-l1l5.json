@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:01:01+01:00",
+  "updated": "2026-12-20T10:04:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263530",
@@ -18,7 +18,7 @@
         {
           "id": "101",
           "name": "ZD_COPY_REF",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "102",
@@ -38,12 +38,12 @@
         {
           "id": "105",
           "name": "ZD_CHECK_GRD_FILES",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "106",
           "name": "ZD_MOD_FIX",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "110",
@@ -131,7 +131,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 16
+      "progress": 28
     }
   ],
   "PREPROCESSING": [
@@ -266,7 +266,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-20T10:01:01+01:00",
+    "checked_at": "2026-12-20T10:04:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -7253,111 +7253,6 @@
           ],
           [
             "CHECK_OBSENTRIES",
-            "started"
-          ]
-        ]
-      },
-      {
-        "date": "2026-12-16",
-        "events": [
-          [
-            "ZD_CHECK_PPP_COORD",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_PPP_COVERAGE",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_PPP_RMS",
-            "finished"
-          ],
-          [
-            "CHECK_AR_SAT",
-            "finished"
-          ],
-          [
-            "CHECK_AR_SAT",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "CHECK_MAUPRP_DEL",
-            "finished"
-          ],
-          [
-            "CHECK_MAUPRP_DEL",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "FIND_OUTLIER_STA",
-            "finished"
-          ],
-          [
-            "FIND_OUTLIER_STA",
-            "started"
-          ],
-          [
-            "FIND_OUTLIER_STA",
-            "finished"
-          ],
-          [
-            "FIND_OUTLIER_STA",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "finished"
-          ],
-          [
-            "ZD_CHECK_MIN_STA",
-            "started"
-          ],
-          [
-            "CHECK_IMPORTED_STA",
-            "finished"
-          ],
-          [
-            "CHECK_IMPORTED_STA",
-            "started"
-          ],
-          [
-            "CHECK_SAT_GAPS",
-            "finished"
-          ],
-          [
-            "CHECK_SAT_GAPS",
-            "started"
-          ],
-          [
-            "CHECK_SAT_RMS",
-            "finished"
-          ],
-          [
-            "CHECK_SAT_RMS",
             "started"
           ]
         ]
