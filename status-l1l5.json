@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:54:01+01:00",
+  "updated": "2026-12-20T11:57:08+01:00",
   "PREPARATION": [
     {
       "session_id": "263530",
@@ -173,35 +173,35 @@
         {
           "id": "400",
           "name": "ZD_CLKEST",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "401",
           "name": "ZD_CCRNXC",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "402",
           "name": "ZD_CCRNXC",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "450",
           "name": "ZD_SAVE_RES_CLKD",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "500",
           "name": "ZD_DEL_RES_CLKD",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 60
+      "progress": 93
     }
   ],
   "archives": {
@@ -216,7 +216,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-20T11:54:01+01:00",
+    "checked_at": "2026-12-20T11:57:08+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6078,6 +6078,12 @@
         "date": "2026-12-17",
         "seconds": 102,
         "errors": 0
+      },
+      {
+        "stage": "CLKDENF",
+        "date": "2026-12-17",
+        "seconds": 653,
+        "errors": 0
       }
     ],
     "stages": [
@@ -6247,7 +6253,8 @@
           "PPP",
           "IX",
           "FINISHF",
-          "3DF"
+          "3DF",
+          "CLKDENF"
         ]
       },
       {
@@ -6891,6 +6898,12 @@
         "stage": "CLKDEN",
         "date": "2026-12-17",
         "seconds": 406,
+        "errors": 0
+      },
+      {
+        "stage": "CLKDENF",
+        "date": "2026-12-17",
+        "seconds": 653,
         "errors": 0
       },
       {
