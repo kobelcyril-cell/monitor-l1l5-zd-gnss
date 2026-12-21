@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T10:16:18+01:00",
+  "updated": "2026-12-21T10:17:07+01:00",
   "PREPARATION": [
     {
       "session_id": "263540",
@@ -59,12 +59,12 @@
         {
           "id": "110",
           "name": "ZD_GPSEST_DELOLD_P",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "111",
           "name": "ZD_GP_AD_GP_E",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "112",
@@ -147,7 +147,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 28
+      "progress": 32
     }
   ],
   "PHASESCREENING": [
@@ -266,7 +266,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-21T10:16:18+01:00",
+    "checked_at": "2026-12-21T10:17:08+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
