@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:17:02+01:00",
+  "updated": "2026-12-21T12:32:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263540",
@@ -158,14 +158,15 @@
       {
         "kind": "restart",
         "pcf": "ZDGNSS_PPP.PCF",
-        "time": "2026-12-21T11:47",
-        "status": "waiting",
-        "day": "2026-12-21"
+        "time": "2026-12-21T12:31",
+        "status": "ready",
+        "day": "2026-12-21",
+        "observation": "2026-12-19"
       }
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-21T12:17:02+01:00",
+    "checked_at": "2026-12-21T12:32:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
