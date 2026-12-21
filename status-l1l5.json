@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:52:02+01:00",
+  "updated": "2026-12-22T00:00:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263540",
@@ -173,10 +173,42 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-21T23:52:02+01:00",
+    "checked_at": "2026-12-22T00:00:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
+        {
+          "date": "2026-12-21",
+          "day": "26355",
+          "solution": "R1I",
+          "state": "not_due",
+          "scheduled_for": "2026-12-22",
+          "days_overdue": 0
+        },
+        {
+          "date": "2026-12-21",
+          "day": "26355",
+          "solution": "F1X",
+          "state": "scheduled",
+          "scheduled_for": "2026-12-23",
+          "days_overdue": 0
+        },
+        {
+          "date": "2026-12-21",
+          "day": "26355",
+          "solution": "R3I",
+          "state": "not_due",
+          "scheduled_for": "2026-12-22",
+          "days_overdue": 0
+        },
+        {
+          "date": "2026-12-21",
+          "day": "26355",
+          "solution": "F3I",
+          "state": "scheduled",
+          "scheduled_for": "2026-12-24",
+          "days_overdue": 0
+        },
         {
           "date": "2026-12-20",
           "day": "26354",
@@ -189,7 +221,7 @@
           "date": "2026-12-20",
           "day": "26354",
           "solution": "F1X",
-          "state": "scheduled",
+          "state": "not_due",
           "scheduled_for": "2026-12-22",
           "days_overdue": 0
         },
@@ -237,7 +269,7 @@
           "date": "2026-12-19",
           "day": "26353",
           "solution": "F3I",
-          "state": "scheduled",
+          "state": "not_due",
           "scheduled_for": "2026-12-22",
           "days_overdue": 0
         },
@@ -3024,44 +3056,44 @@
           "state": "waiting_processing",
           "scheduled_for": "2026-09-26",
           "days_overdue": 0
-        },
-        {
-          "date": "2026-09-22",
-          "day": "26265",
-          "solution": "R1I",
-          "state": "waiting_processing",
-          "scheduled_for": "2026-09-23",
-          "days_overdue": 0
-        },
-        {
-          "date": "2026-09-22",
-          "day": "26265",
-          "solution": "F1X",
-          "state": "waiting_processing",
-          "scheduled_for": "2026-09-24",
-          "days_overdue": 0
-        },
-        {
-          "date": "2026-09-22",
-          "day": "26265",
-          "solution": "R3I",
-          "state": "waiting_processing",
-          "scheduled_for": "2026-09-23",
-          "days_overdue": 0
-        },
-        {
-          "date": "2026-09-22",
-          "day": "26265",
-          "solution": "F3I",
-          "state": "waiting_processing",
-          "scheduled_for": "2026-09-25",
-          "days_overdue": 0
         }
       ]
     },
     "comparison": {
       "rows": [
         {
+          "date": "2026-12-21",
+          "day": "26355",
+          "solution": "R1I",
+          "state": "scheduled",
+          "scheduled_for": "2026-12-26",
+          "days_overdue": 0
+        },
+        {
+          "date": "2026-12-21",
+          "day": "26355",
+          "solution": "F1X",
+          "state": "scheduled",
+          "scheduled_for": "2026-12-26",
+          "days_overdue": 0
+        },
+        {
+          "date": "2026-12-21",
+          "day": "26355",
+          "solution": "R3I",
+          "state": "scheduled",
+          "scheduled_for": "2026-12-26",
+          "days_overdue": 0
+        },
+        {
+          "date": "2026-12-21",
+          "day": "26355",
+          "solution": "F3I",
+          "state": "scheduled",
+          "scheduled_for": "2026-12-26",
+          "days_overdue": 0
+        },
+        {
           "date": "2026-12-20",
           "day": "26354",
           "solution": "R1I",
@@ -3161,7 +3193,7 @@
           "date": "2026-12-17",
           "day": "26351",
           "solution": "R1I",
-          "state": "scheduled",
+          "state": "not_due",
           "scheduled_for": "2026-12-22",
           "days_overdue": 0
         },
@@ -3169,7 +3201,7 @@
           "date": "2026-12-17",
           "day": "26351",
           "solution": "F1X",
-          "state": "scheduled",
+          "state": "not_due",
           "scheduled_for": "2026-12-22",
           "days_overdue": 0
         },
@@ -3177,7 +3209,7 @@
           "date": "2026-12-17",
           "day": "26351",
           "solution": "R3I",
-          "state": "scheduled",
+          "state": "not_due",
           "scheduled_for": "2026-12-22",
           "days_overdue": 0
         },
@@ -3185,7 +3217,7 @@
           "date": "2026-12-17",
           "day": "26351",
           "solution": "F3I",
-          "state": "scheduled",
+          "state": "not_due",
           "scheduled_for": "2026-12-22",
           "days_overdue": 0
         },
@@ -5907,38 +5939,6 @@
           "solution": "F3I",
           "state": "waiting_processing",
           "scheduled_for": "2026-09-28",
-          "days_overdue": 0
-        },
-        {
-          "date": "2026-09-22",
-          "day": "26265",
-          "solution": "R1I",
-          "state": "waiting_processing",
-          "scheduled_for": "2026-09-27",
-          "days_overdue": 0
-        },
-        {
-          "date": "2026-09-22",
-          "day": "26265",
-          "solution": "F1X",
-          "state": "waiting_processing",
-          "scheduled_for": "2026-09-27",
-          "days_overdue": 0
-        },
-        {
-          "date": "2026-09-22",
-          "day": "26265",
-          "solution": "R3I",
-          "state": "waiting_processing",
-          "scheduled_for": "2026-09-27",
-          "days_overdue": 0
-        },
-        {
-          "date": "2026-09-22",
-          "day": "26265",
-          "solution": "F3I",
-          "state": "waiting_processing",
-          "scheduled_for": "2026-09-27",
           "days_overdue": 0
         }
       ]
