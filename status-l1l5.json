@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:37:01+01:00",
+  "updated": "2026-12-21T11:38:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263540",
@@ -93,7 +93,7 @@
       "session_id": "263530",
       "status": "error",
       "tasks": [],
-      "archive": "unknown"
+      "archive": "available"
     }
   ],
   "IX": [
@@ -131,6 +131,13 @@
   "archives": {
     "history": [
       {
+        "started": "2026-12-21 10:00:36",
+        "stage": "PPP",
+        "session": "263530",
+        "reason": "failed",
+        "archive": "available"
+      },
+      {
         "started": "2026-12-17 10:00:35",
         "stage": "CODESCREENING",
         "session": "263500",
@@ -139,8 +146,19 @@
       }
     ]
   },
+  "recovery": {
+    "items": [
+      {
+        "kind": "restart",
+        "pcf": "ZDGNSS_PPP.PCF",
+        "time": "2026-12-21T10:00",
+        "status": "waiting",
+        "day": "2026-12-21"
+      }
+    ]
+  },
   "qc_coverage": {
-    "checked_at": "2026-12-21T11:37:01+01:00",
+    "checked_at": "2026-12-21T11:38:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
