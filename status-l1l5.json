@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:21:06+01:00",
+  "updated": "2026-12-23T19:22:10+01:00",
   "PREPARATION": [
     {
       "session_id": "263560",
@@ -98,7 +98,7 @@
         {
           "id": "150",
           "name": "ZD_CHECK_SAT_GAPS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "143",
@@ -131,7 +131,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 72
+      "progress": 76
     }
   ],
   "PREPROCESSING": [
@@ -329,7 +329,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-23T19:21:07+01:00",
+    "checked_at": "2026-12-23T19:22:11+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -7468,6 +7468,14 @@
       {
         "date": "2026-12-22",
         "events": [
+          [
+            "CHECK_SAT_GAPS",
+            "finished"
+          ],
+          [
+            "CHECK_SAT_GAPS",
+            "started"
+          ],
           [
             "CHECK_SAT_RMS",
             "finished"
