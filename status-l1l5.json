@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:22:07+01:00",
+  "updated": "2026-12-24T00:23:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263560",
@@ -129,12 +129,12 @@
         {
           "id": "170",
           "name": "ZD_SAVE_RES",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "171",
           "name": "ZD_DEL_RES_1D",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "999",
@@ -142,7 +142,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 81
+      "progress": 87
     }
   ],
   "ARCSPLIT": [
@@ -284,7 +284,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T00:22:08+01:00",
+    "checked_at": "2026-12-24T00:23:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
