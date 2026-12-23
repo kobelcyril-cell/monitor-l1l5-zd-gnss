@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:14:02+01:00",
+  "updated": "2026-12-23T17:15:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263550",
@@ -115,83 +115,88 @@
   "3DF": [
     {
       "session_id": "263520",
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
+    }
+  ],
+  "CLKDENF": [
+    {
+      "session_id": "263520",
       "status": "running",
       "tasks": [
         {
           "id": "001",
           "name": "ZD_STATUS",
-          "status": "finished"
-        },
-        {
-          "id": "100",
-          "name": "ZD_COPY_FIL_3D",
-          "status": "finished"
+          "status": "running"
         },
         {
           "id": "200",
-          "name": "ZD_COOVEL",
-          "status": "finished"
+          "name": "ZD_GPSEST_P",
+          "status": "waiting"
         },
         {
           "id": "201",
-          "name": "ZD_POLUPD",
-          "status": "finished"
+          "name": "ZD_GPSEST_E",
+          "status": "waiting"
+        },
+        {
+          "id": "250",
+          "name": "ZD_TRPMERGE",
+          "status": "waiting"
         },
         {
           "id": "300",
-          "name": "ZD_ADDNEQ2_LA_P",
-          "status": "finished"
+          "name": "ZD_PRE_CCRNXC",
+          "status": "waiting"
         },
         {
           "id": "301",
-          "name": "ZD_ADDNEQ2_LA_E",
-          "status": "finished"
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
         },
         {
           "id": "302",
-          "name": "ZD_GPSXTRP",
-          "status": "finished"
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
+        },
+        {
+          "id": "303",
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
         },
         {
           "id": "400",
-          "name": "ZD_ORBGEN",
-          "status": "finished"
+          "name": "ZD_CLKEST",
+          "status": "waiting"
         },
         {
           "id": "401",
           "name": "ZD_CCRNXC",
-          "status": "finished"
+          "status": "waiting"
+        },
+        {
+          "id": "402",
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
+        },
+        {
+          "id": "450",
+          "name": "ZD_SAVE_RES_CLKD",
+          "status": "waiting"
         },
         {
           "id": "500",
-          "name": "ZD_STDPRE",
-          "status": "finished"
-        },
-        {
-          "id": "600",
-          "name": "ZD_SAVE_RES_3D",
-          "status": "finished"
-        },
-        {
-          "id": "700",
-          "name": "ZD_DEL_RES_3D",
-          "status": "finished"
+          "name": "ZD_DEL_RES_CLKD",
+          "status": "waiting"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
-          "status": "running"
+          "status": "waiting"
         }
       ],
-      "progress": 92
-    }
-  ],
-  "CLKDENF": [
-    {
-      "session_id": "263510",
-      "status": "finished",
-      "tasks": [],
-      "progress": 100
+      "progress": 0
     }
   ],
   "archives": {
@@ -261,7 +266,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-23T17:14:02+01:00",
+    "checked_at": "2026-12-23T17:15:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -421,9 +426,9 @@
           "date": "2026-12-18",
           "day": "26352",
           "solution": "F3I",
-          "state": "waiting_processing",
+          "state": "missing",
           "scheduled_for": "2026-12-21",
-          "days_overdue": 0
+          "days_overdue": 2
         },
         {
           "date": "2026-12-17",
@@ -3305,7 +3310,7 @@
           "date": "2026-12-18",
           "day": "26352",
           "solution": "F3I",
-          "state": "waiting_processing",
+          "state": "missing",
           "scheduled_for": "2026-12-23",
           "days_overdue": 0
         },
@@ -6119,9 +6124,9 @@
         "errors": 0
       },
       {
-        "stage": "CLKDENF",
-        "date": "2026-12-17",
-        "seconds": 653,
+        "stage": "3DF",
+        "date": "2026-12-18",
+        "seconds": 1445,
         "errors": 0
       }
     ],
@@ -6312,7 +6317,8 @@
           "CLKDEN",
           "PPP",
           "IX",
-          "FINISHF"
+          "FINISHF",
+          "3DF"
         ]
       },
       {
@@ -7047,6 +7053,12 @@
         "stage": "3D",
         "date": "2026-12-18",
         "seconds": 100,
+        "errors": 0
+      },
+      {
+        "stage": "3DF",
+        "date": "2026-12-18",
+        "seconds": 1445,
         "errors": 0
       },
       {
