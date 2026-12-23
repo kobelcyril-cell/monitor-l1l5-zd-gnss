@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:04:01+01:00",
+  "updated": "2026-12-23T18:07:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263550",
@@ -114,10 +114,71 @@
   ],
   "3DF": [
     {
-      "session_id": "263520",
-      "status": "finished",
-      "tasks": [],
-      "progress": 100
+      "session_id": "263530",
+      "status": "running",
+      "tasks": [
+        {
+          "id": "001",
+          "name": "ZD_STATUS",
+          "status": "running"
+        },
+        {
+          "id": "200",
+          "name": "ZD_COOVEL",
+          "status": "waiting"
+        },
+        {
+          "id": "201",
+          "name": "ZD_POLUPD",
+          "status": "waiting"
+        },
+        {
+          "id": "300",
+          "name": "ZD_ADDNEQ2_LA_P",
+          "status": "waiting"
+        },
+        {
+          "id": "301",
+          "name": "ZD_ADDNEQ2_LA_E",
+          "status": "waiting"
+        },
+        {
+          "id": "302",
+          "name": "ZD_GPSXTRP",
+          "status": "waiting"
+        },
+        {
+          "id": "400",
+          "name": "ZD_ORBGEN",
+          "status": "waiting"
+        },
+        {
+          "id": "401",
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
+        },
+        {
+          "id": "500",
+          "name": "ZD_STDPRE",
+          "status": "waiting"
+        },
+        {
+          "id": "600",
+          "name": "ZD_SAVE_RES_3D",
+          "status": "waiting"
+        },
+        {
+          "id": "700",
+          "name": "ZD_DEL_RES_3D",
+          "status": "waiting"
+        },
+        {
+          "id": "999",
+          "name": "ZD_STATUS",
+          "status": "waiting"
+        }
+      ],
+      "progress": 0
     }
   ],
   "CLKDENF": [
@@ -180,7 +241,7 @@
         "kind": "restart",
         "pcf": "ZDGNSS_3D_FINAL.PCF",
         "time": "2026-12-23T10:57",
-        "status": "retrying",
+        "status": "running",
         "day": "2026-12-22",
         "observation": "2026-12-19"
       },
@@ -195,7 +256,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-23T18:04:01+01:00",
+    "checked_at": "2026-12-23T18:07:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6050,12 +6111,6 @@
         "stage": "FINISHF",
         "date": "2026-12-19",
         "seconds": 533,
-        "errors": 0
-      },
-      {
-        "stage": "3DF",
-        "date": "2026-12-18",
-        "seconds": 1445,
         "errors": 0
       },
       {
