@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:47:01+01:00",
+  "updated": "2026-12-23T10:58:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263550",
@@ -115,12 +115,12 @@
   "3DF": [
     {
       "session_id": "263530",
-      "status": "error",
+      "status": "running",
       "tasks": [
         {
           "id": "001",
           "name": "ZD_STATUS",
-          "status": "error"
+          "status": "running"
         },
         {
           "id": "200",
@@ -178,9 +178,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 0,
-      "interrupted": true,
-      "archive": "unknown"
+      "progress": 0
     }
   ],
   "CLKDENF": [
@@ -193,6 +191,13 @@
   ],
   "archives": {
     "history": [
+      {
+        "started": "2026-12-22 10:00:23",
+        "stage": "3DF",
+        "session": "263530",
+        "reason": "interrupted",
+        "archive": "available"
+      },
       {
         "started": "2026-12-21 12:32:02",
         "stage": "PPP",
@@ -228,9 +233,10 @@
       {
         "kind": "restart",
         "pcf": "ZDGNSS_3D_FINAL.PCF",
-        "time": "2026-12-23T10:46",
-        "status": "waiting",
-        "day": "2026-12-22"
+        "time": "2026-12-23T10:57",
+        "status": "running",
+        "day": "2026-12-22",
+        "observation": "2026-12-19"
       },
       {
         "kind": "restart",
@@ -243,7 +249,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-23T10:47:02+01:00",
+    "checked_at": "2026-12-23T10:58:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
