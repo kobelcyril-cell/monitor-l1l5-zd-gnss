@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:08:02+01:00",
+  "updated": "2026-12-23T19:09:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263560",
@@ -58,12 +58,12 @@
         {
           "id": "121",
           "name": "ZD_CHECK_VAPL_ENTRIES",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "122",
           "name": "ZD_NUM_OBSFIL",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "130",
@@ -131,7 +131,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 40
+      "progress": 44
     }
   ],
   "PREPROCESSING": [
@@ -329,7 +329,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-23T19:08:02+01:00",
+    "checked_at": "2026-12-23T19:09:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
