@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:44:03+01:00",
+  "updated": "2026-12-23T14:45:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263550",
@@ -116,7 +116,7 @@
         {
           "id": "100",
           "name": "ZD_DEL_RXO",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "121",
@@ -136,7 +136,7 @@
         {
           "id": "221",
           "name": "ZD_RNXSMTAP",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "222",
@@ -299,7 +299,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 17
+      "progress": 19
     }
   ],
   "IX": [
@@ -464,7 +464,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-23T14:44:04+01:00",
+    "checked_at": "2026-12-23T14:45:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
