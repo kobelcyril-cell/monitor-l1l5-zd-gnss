@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:47:06+01:00",
+  "updated": "2026-12-23T16:48:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263550",
@@ -142,7 +142,7 @@
         {
           "id": "120",
           "name": "ZD_ATTXTR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "130",
@@ -177,7 +177,7 @@
         {
           "id": "170",
           "name": "ZD_SAVE_RES",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "171",
@@ -190,7 +190,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 75
+      "progress": 81
     }
   ],
   "3DF": [
@@ -339,7 +339,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-23T16:47:07+01:00",
+    "checked_at": "2026-12-23T16:48:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
