@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:19:01+01:00",
+  "updated": "2026-12-23T20:20:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263560",
@@ -129,12 +129,12 @@
         {
           "id": "131",
           "name": "ZD_GPSESTC_E",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "132",
           "name": "ZD_CCRNXC",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "200",
@@ -147,7 +147,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 84
+      "progress": 88
     }
   ],
   "PHASESCREENING": [
@@ -329,7 +329,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-23T20:19:02+01:00",
+    "checked_at": "2026-12-23T20:20:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
