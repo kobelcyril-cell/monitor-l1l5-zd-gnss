@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:32:11+01:00",
+  "updated": "2026-12-24T10:34:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263570",
@@ -76,17 +76,17 @@
         {
           "id": "122",
           "name": "ZD_SATMONAP",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "123",
           "name": "ZD_SATMON_P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "200",
           "name": "ZD_CHECK_MIN_STA",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "999",
@@ -94,7 +94,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 75
+      "progress": 87
     }
   ],
   "CODESCREENING": [
@@ -284,7 +284,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T10:32:12+01:00",
+    "checked_at": "2026-12-24T10:34:03+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
