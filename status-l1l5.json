@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:21:01+01:00",
+  "updated": "2026-12-24T16:22:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263570",
@@ -128,12 +128,17 @@
         {
           "id": "001",
           "name": "ZD_STATUS",
-          "status": "running"
+          "status": "finished"
+        },
+        {
+          "id": "100",
+          "name": "ZD_COPY_FIL_CLKD",
+          "status": "finished"
         },
         {
           "id": "200",
           "name": "ZD_GPSEST_P",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "201",
@@ -196,7 +201,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 0
+      "progress": 13
     }
   ],
   "archives": {
@@ -274,7 +279,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T16:21:01+01:00",
+    "checked_at": "2026-12-24T16:22:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
