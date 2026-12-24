@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:32:02+01:00",
+  "updated": "2026-12-24T01:34:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263560",
@@ -276,12 +276,12 @@
         {
           "id": "903",
           "name": "ZD_CHECK_PPP_COVERAGE",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "904",
           "name": "ZD_CHECK_PPP_COORD",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "905",
@@ -299,7 +299,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 87
+      "progress": 90
     }
   ],
   "IX": [
@@ -409,7 +409,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T01:32:02+01:00",
+    "checked_at": "2026-12-24T01:34:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -7728,6 +7728,10 @@
         "date": "2026-12-21",
         "events": [
           [
+            "ZD_CHECK_PPP_COVERAGE",
+            "finished"
+          ],
+          [
             "ZD_CHECK_PPP_RMS",
             "finished"
           ],
@@ -7822,10 +7826,6 @@
           [
             "CHECK_OBSENTRIES",
             "started"
-          ],
-          [
-            "STATION_SELECTION",
-            "finished"
           ]
         ]
       },
