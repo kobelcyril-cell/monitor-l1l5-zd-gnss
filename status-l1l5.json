@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:42:13+01:00",
+  "updated": "2026-12-24T10:44:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263570",
@@ -49,12 +49,12 @@
         {
           "id": "103",
           "name": "ZD_ORBGENA",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "104",
           "name": "ZD_FIND_OUTLIER_STA",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "110",
@@ -147,7 +147,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 20
+      "progress": 24
     }
   ],
   "PHASESCREENING": [
@@ -329,7 +329,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T10:42:13+01:00",
+    "checked_at": "2026-12-24T10:44:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -7600,6 +7600,14 @@
       {
         "date": "2026-12-23",
         "events": [
+          [
+            "FIND_OUTLIER_STA",
+            "finished"
+          ],
+          [
+            "FIND_OUTLIER_STA",
+            "started"
+          ],
           [
             "ZD_CHECK_MIN_STA",
             "finished"
