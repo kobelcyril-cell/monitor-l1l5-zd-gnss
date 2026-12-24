@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:36:02+01:00",
+  "updated": "2026-12-24T01:38:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263560",
@@ -291,15 +291,15 @@
         {
           "id": "906",
           "name": "ZD_DEL_RES_PPP",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 95
+      "progress": 97
     }
   ],
   "IX": [
@@ -409,7 +409,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T01:36:02+01:00",
+    "checked_at": "2026-12-24T01:38:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
