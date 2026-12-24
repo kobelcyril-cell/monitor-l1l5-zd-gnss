@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:06:18+01:00",
+  "updated": "2026-12-24T10:07:08+01:00",
   "PREPARATION": [
     {
       "session_id": "263570",
@@ -329,7 +329,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T10:06:18+01:00",
+    "checked_at": "2026-12-24T10:07:08+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -7582,6 +7582,15 @@
   },
   "messages": {
     "reports": [
+      {
+        "date": "2026-12-23",
+        "events": [
+          [
+            "STATION_SELECTION",
+            "started"
+          ]
+        ]
+      },
       {
         "date": "2026-12-22",
         "events": [
