@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:12:01+01:00",
+  "updated": "2026-12-24T15:13:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263570",
@@ -261,12 +261,12 @@
         {
           "id": "601",
           "name": "ZD_DEL_RXO",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "901",
           "name": "ZD_PPP_SUM",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "902",
@@ -299,7 +299,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 80
+      "progress": 82
     }
   ],
   "IX": [
@@ -409,7 +409,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T15:12:01+01:00",
+    "checked_at": "2026-12-24T15:13:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
