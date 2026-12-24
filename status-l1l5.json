@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:57:08+01:00",
+  "updated": "2026-12-24T14:58:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263570",
@@ -176,12 +176,12 @@
         {
           "id": "244",
           "name": "ZD_CRDMERGE",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "281",
           "name": "ZD_MAUPRPAP",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "282",
@@ -299,7 +299,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 39
+      "progress": 41
     }
   ],
   "IX": [
@@ -409,7 +409,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T14:57:09+01:00",
+    "checked_at": "2026-12-24T14:58:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
