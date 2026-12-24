@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:30:02+01:00",
+  "updated": "2026-12-24T01:31:03+01:00",
   "PREPARATION": [
     {
       "session_id": "263560",
@@ -266,12 +266,12 @@
         {
           "id": "901",
           "name": "ZD_PPP_SUM",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "902",
           "name": "ZD_CHECK_PPP_RMS",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "903",
@@ -299,7 +299,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 82
+      "progress": 85
     }
   ],
   "IX": [
@@ -409,7 +409,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-24T01:30:02+01:00",
+    "checked_at": "2026-12-24T01:31:03+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
