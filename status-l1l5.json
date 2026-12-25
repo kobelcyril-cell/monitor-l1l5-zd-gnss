@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:53:01+01:00",
+  "updated": "2026-12-25T11:54:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263580",
@@ -138,25 +138,25 @@
         {
           "id": "161",
           "name": "ZD_IAR_STA",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "200",
           "name": "COPY_APR_AR_new",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "900",
           "name": "ZD_CHKPRC_AR",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 81
+      "progress": 95
     }
   ],
   "IA": [
@@ -314,7 +314,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-25T11:53:01+01:00",
+    "checked_at": "2026-12-25T11:54:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
