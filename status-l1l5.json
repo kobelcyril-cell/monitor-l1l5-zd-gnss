@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:47:08+01:00",
+  "updated": "2026-12-25T13:48:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263580",
@@ -130,17 +130,17 @@
         {
           "id": "200",
           "name": "ZD_COOVEL",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "201",
           "name": "ZD_POLUPD",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "300",
           "name": "ZD_ADDNEQ2_LA_P",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "301",
@@ -183,7 +183,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 15
+      "progress": 30
     }
   ],
   "CLKDENF": [
@@ -269,7 +269,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-25T13:47:08+01:00",
+    "checked_at": "2026-12-25T13:48:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
