@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:19:01+01:00",
+  "updated": "2026-12-25T12:20:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263580",
@@ -69,27 +69,27 @@
         {
           "id": "100",
           "name": "ZD_STDPRE",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "105",
           "name": "ZD_LAPACK",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "110",
           "name": "ZD_STDDIF",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "111",
           "name": "ZD_COMPAR2_ZD",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "112",
           "name": "ZD_CMP_LAPACK",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "120",
@@ -99,32 +99,32 @@
         {
           "id": "130",
           "name": "ZD_OBSXTR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "131",
           "name": "ZD_OBSXTR_EXTRACT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "132",
           "name": "ZD_GPSXTR_EXTRACT",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "133",
           "name": "ZD_CHECK_SAT_CLOCKS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "140",
           "name": "ZD_OBSXTR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "141",
           "name": "ZD_AMB_EXTRACT",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "170",
@@ -142,7 +142,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 6
+      "progress": 75
     }
   ],
   "ARCSPLIT": [
@@ -284,7 +284,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-25T12:19:01+01:00",
+    "checked_at": "2026-12-25T12:20:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
