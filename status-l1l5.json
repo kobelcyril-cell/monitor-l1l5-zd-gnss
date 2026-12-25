@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:49:01+01:00",
+  "updated": "2026-12-25T11:50:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263580",
@@ -118,12 +118,12 @@
         {
           "id": "140",
           "name": "ZD_ORBGEN",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "141",
           "name": "ZD_PHACMB",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "150",
@@ -156,7 +156,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 63
+      "progress": 68
     }
   ],
   "IA": [
@@ -314,7 +314,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-25T11:49:01+01:00",
+    "checked_at": "2026-12-25T11:50:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
