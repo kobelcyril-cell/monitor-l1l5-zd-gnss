@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:17:02+01:00",
+  "updated": "2026-12-25T10:18:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263580",
@@ -36,17 +36,17 @@
         {
           "id": "103",
           "name": "ZD_DEL_CDXT_OBS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "104",
           "name": "ZD_CCRNXC",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "110",
           "name": "ZD_GPSEST_DELOLD_P",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "111",
@@ -94,7 +94,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 25
+      "progress": 37
     }
   ],
   "CODESCREENING": [
@@ -284,7 +284,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-25T10:17:02+01:00",
+    "checked_at": "2026-12-25T10:18:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
