@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:07:01+01:00",
+  "updated": "2026-12-25T11:08:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263580",
@@ -137,12 +137,12 @@
         {
           "id": "901",
           "name": "ZD_CHECK_MAUPRP_DEL",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "902",
           "name": "ZD_CHECK_MIN_STA",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "999",
@@ -150,7 +150,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 87
+      "progress": 91
     }
   ],
   "FA": [
@@ -324,7 +324,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-25T11:07:02+01:00",
+    "checked_at": "2026-12-25T11:08:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -7705,6 +7705,14 @@
       {
         "date": "2026-12-24",
         "events": [
+          [
+            "CHECK_MAUPRP_DEL",
+            "finished"
+          ],
+          [
+            "CHECK_MAUPRP_DEL",
+            "started"
+          ],
           [
             "ZD_CHECK_MIN_STA",
             "finished"
