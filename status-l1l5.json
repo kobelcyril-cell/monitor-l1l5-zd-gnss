@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:27:03+01:00",
+  "updated": "2026-12-26T12:28:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263590",
@@ -75,83 +75,88 @@
   "3D": [
     {
       "session_id": "263590",
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
+    }
+  ],
+  "CLKDEN": [
+    {
+      "session_id": "263590",
       "status": "running",
       "tasks": [
         {
           "id": "001",
           "name": "ZD_STATUS",
-          "status": "finished"
-        },
-        {
-          "id": "100",
-          "name": "ZD_COPY_FIL_3D",
-          "status": "finished"
+          "status": "running"
         },
         {
           "id": "200",
-          "name": "ZD_COOVEL",
-          "status": "finished"
+          "name": "ZD_GPSEST_P",
+          "status": "waiting"
         },
         {
           "id": "201",
-          "name": "ZD_POLUPD",
-          "status": "finished"
+          "name": "ZD_GPSEST_E",
+          "status": "waiting"
+        },
+        {
+          "id": "250",
+          "name": "ZD_TRPMERGE",
+          "status": "waiting"
         },
         {
           "id": "300",
-          "name": "ZD_ADDNEQ2_LA_P",
-          "status": "finished"
+          "name": "ZD_PRE_CCRNXC",
+          "status": "waiting"
         },
         {
           "id": "301",
-          "name": "ZD_ADDNEQ2_LA_E",
-          "status": "finished"
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
         },
         {
           "id": "302",
-          "name": "ZD_GPSXTRP",
-          "status": "finished"
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
+        },
+        {
+          "id": "303",
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
         },
         {
           "id": "400",
-          "name": "ZD_ORBGEN",
-          "status": "finished"
+          "name": "ZD_CLKEST",
+          "status": "waiting"
         },
         {
           "id": "401",
           "name": "ZD_CCRNXC",
-          "status": "finished"
+          "status": "waiting"
+        },
+        {
+          "id": "402",
+          "name": "ZD_CCRNXC",
+          "status": "waiting"
+        },
+        {
+          "id": "450",
+          "name": "ZD_SAVE_RES_CLKD",
+          "status": "waiting"
         },
         {
           "id": "500",
-          "name": "ZD_STDPRE",
-          "status": "finished"
-        },
-        {
-          "id": "600",
-          "name": "ZD_SAVE_RES_3D",
-          "status": "finished"
-        },
-        {
-          "id": "700",
-          "name": "ZD_DEL_RES_3D",
-          "status": "finished"
+          "name": "ZD_DEL_RES_CLKD",
+          "status": "waiting"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
-          "status": "running"
+          "status": "waiting"
         }
       ],
-      "progress": 92
-    }
-  ],
-  "CLKDEN": [
-    {
-      "session_id": "263580",
-      "status": "finished",
-      "tasks": [],
-      "progress": 100
+      "progress": 0
     }
   ],
   "PPP": [
@@ -269,7 +274,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-26T12:27:03+01:00",
+    "checked_at": "2026-12-26T12:28:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6097,9 +6102,9 @@
         "errors": 0
       },
       {
-        "stage": "CLKDEN",
-        "date": "2026-12-24",
-        "seconds": 909,
+        "stage": "3D",
+        "date": "2026-12-25",
+        "seconds": 351,
         "errors": 0
       },
       {
@@ -6427,7 +6432,8 @@
           "AR",
           "IA",
           "FINISH",
-          "ARCSPLIT"
+          "ARCSPLIT",
+          "3D"
         ]
       }
     ],
@@ -7732,6 +7738,12 @@
         "stage": "PREPROCESSING",
         "date": "2026-12-24",
         "seconds": 553,
+        "errors": 0
+      },
+      {
+        "stage": "3D",
+        "date": "2026-12-25",
+        "seconds": 351,
         "errors": 0
       },
       {
