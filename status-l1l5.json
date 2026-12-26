@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:05:01+01:00",
+  "updated": "2026-12-26T13:06:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263590",
@@ -281,12 +281,12 @@
         {
           "id": "904",
           "name": "ZD_CHECK_PPP_COORD",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "905",
           "name": "ZD_MERGECRDP",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "906",
@@ -299,7 +299,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 90
+      "progress": 92
     }
   ],
   "IX": [
@@ -409,7 +409,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-26T13:05:01+01:00",
+    "checked_at": "2026-12-26T13:06:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -8051,6 +8051,10 @@
         "date": "2026-12-24",
         "events": [
           [
+            "ZD_CHECK_PPP_COORD",
+            "finished"
+          ],
+          [
             "ZD_CHECK_PPP_COVERAGE",
             "finished"
           ],
@@ -8145,10 +8149,6 @@
           [
             "CHECK_OBSENTRIES",
             "started"
-          ],
-          [
-            "STATION_SELECTION",
-            "finished"
           ]
         ]
       },
