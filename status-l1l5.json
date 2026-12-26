@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:21:01+01:00",
+  "updated": "2026-12-26T10:22:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263590",
@@ -61,17 +61,17 @@
         {
           "id": "113",
           "name": "ZD_CHECK_CODE_STA",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "120",
           "name": "ZD_GPSEST_P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "121",
           "name": "ZD_GPSEST_E",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "122",
@@ -94,7 +94,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 56
+      "progress": 68
     }
   ],
   "CODESCREENING": [
@@ -284,7 +284,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-26T10:21:02+01:00",
+    "checked_at": "2026-12-26T10:22:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
