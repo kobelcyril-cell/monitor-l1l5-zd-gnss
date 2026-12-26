@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:47:04+01:00",
+  "updated": "2026-12-26T11:48:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263590",
@@ -148,15 +148,15 @@
         {
           "id": "900",
           "name": "ZD_CHKPRC_AR",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 90
+      "progress": 95
     }
   ],
   "IA": [
@@ -314,7 +314,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-26T11:47:04+01:00",
+    "checked_at": "2026-12-26T11:48:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
