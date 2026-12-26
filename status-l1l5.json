@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:06:01+01:00",
+  "updated": "2026-12-26T13:07:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263590",
@@ -286,20 +286,20 @@
         {
           "id": "905",
           "name": "ZD_MERGECRDP",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "906",
           "name": "ZD_DEL_RES_PPP",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 92
+      "progress": 97
     }
   ],
   "IX": [
@@ -409,7 +409,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-26T13:06:01+01:00",
+    "checked_at": "2026-12-26T13:07:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
