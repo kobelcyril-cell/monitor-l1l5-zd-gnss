@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:25:01+01:00",
+  "updated": "2026-12-27T11:26:05+01:00",
   "PREPARATION": [
     {
       "session_id": "263600",
@@ -246,42 +246,42 @@
         {
           "id": "323",
           "name": "ZD_GPSXTRP",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "324",
           "name": "ZD_RESRMS",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "331",
           "name": "ZD_CRDMERGE",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "601",
           "name": "ZD_DEL_RXO",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "901",
           "name": "ZD_PPP_SUM",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "902",
           "name": "ZD_CHECK_PPP_RMS",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "903",
           "name": "ZD_CHECK_PPP_COVERAGE",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "904",
           "name": "ZD_CHECK_PPP_COORD",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "905",
@@ -299,7 +299,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 73
+      "progress": 90
     }
   ],
   "IX": [
@@ -409,7 +409,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-27T11:25:01+01:00",
+    "checked_at": "2026-12-27T11:26:05+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -8149,6 +8149,14 @@
         "date": "2026-12-25",
         "events": [
           [
+            "ZD_CHECK_PPP_COVERAGE",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_PPP_RMS",
+            "finished"
+          ],
+          [
             "CHECK_AR_SAT",
             "finished"
           ],
@@ -8239,10 +8247,6 @@
           [
             "STATION_SELECTION",
             "finished"
-          ],
-          [
-            "STATION_SELECTION",
-            "started"
           ]
         ]
       },
