@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T15:59:01+01:00",
+  "updated": "2026-12-27T16:00:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263600",
@@ -203,7 +203,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-27T15:59:01+01:00",
+    "checked_at": "2026-12-27T16:00:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -605,7 +605,7 @@
           "solution": "F1X",
           "state": "missing",
           "scheduled_for": "2026-12-16",
-          "days_overdue": 10
+          "days_overdue": 11
         },
         {
           "date": "2026-12-14",
@@ -613,7 +613,7 @@
           "solution": "R3I",
           "state": "missing",
           "scheduled_for": "2026-12-15",
-          "days_overdue": 11
+          "days_overdue": 12
         },
         {
           "date": "2026-12-14",
@@ -637,7 +637,7 @@
           "solution": "F1X",
           "state": "missing",
           "scheduled_for": "2026-12-15",
-          "days_overdue": 11
+          "days_overdue": 12
         },
         {
           "date": "2026-12-13",
@@ -645,7 +645,7 @@
           "solution": "R3I",
           "state": "missing",
           "scheduled_for": "2026-12-14",
-          "days_overdue": 12
+          "days_overdue": 13
         },
         {
           "date": "2026-12-13",
@@ -653,7 +653,7 @@
           "solution": "F3I",
           "state": "missing",
           "scheduled_for": "2026-12-16",
-          "days_overdue": 10
+          "days_overdue": 11
         },
         {
           "date": "2026-12-12",
@@ -669,7 +669,7 @@
           "solution": "F1X",
           "state": "missing",
           "scheduled_for": "2026-12-14",
-          "days_overdue": 12
+          "days_overdue": 13
         },
         {
           "date": "2026-12-12",
@@ -677,7 +677,7 @@
           "solution": "R3I",
           "state": "missing",
           "scheduled_for": "2026-12-13",
-          "days_overdue": 13
+          "days_overdue": 14
         },
         {
           "date": "2026-12-12",
@@ -693,7 +693,7 @@
           "solution": "R1I",
           "state": "missing",
           "scheduled_for": "2026-12-12",
-          "days_overdue": 14
+          "days_overdue": 15
         },
         {
           "date": "2026-12-11",
@@ -725,7 +725,7 @@
           "solution": "R1I",
           "state": "missing",
           "scheduled_for": "2026-12-11",
-          "days_overdue": 15
+          "days_overdue": 16
         },
         {
           "date": "2026-12-10",
