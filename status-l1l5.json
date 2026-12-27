@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:46:01+01:00",
+  "updated": "2026-12-27T11:47:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263600",
@@ -120,42 +120,47 @@
         {
           "id": "001",
           "name": "ZD_STATUS",
-          "status": "running"
+          "status": "finished"
+        },
+        {
+          "id": "100",
+          "name": "ZD_COPY_FIL_3D",
+          "status": "finished"
         },
         {
           "id": "200",
           "name": "ZD_COOVEL",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "201",
           "name": "ZD_POLUPD",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "300",
           "name": "ZD_ADDNEQ2_LA_P",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "301",
           "name": "ZD_ADDNEQ2_LA_E",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "302",
           "name": "ZD_GPSXTRP",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "400",
           "name": "ZD_ORBGEN",
-          "status": "waiting"
+          "status": "running"
         },
         {
           "id": "401",
           "name": "ZD_CCRNXC",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "500",
@@ -178,7 +183,7 @@
           "status": "waiting"
         }
       ],
-      "progress": 0
+      "progress": 61
     }
   ],
   "CLKDENF": [
@@ -264,7 +269,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-27T11:46:01+01:00",
+    "checked_at": "2026-12-27T11:47:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
