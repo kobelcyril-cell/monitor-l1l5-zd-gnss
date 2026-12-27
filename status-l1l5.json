@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:08:19+01:00",
+  "updated": "2026-12-27T11:09:02+01:00",
   "PREPARATION": [
     {
       "session_id": "263600",
@@ -75,75 +75,9 @@
   "3D": [
     {
       "session_id": "263600",
-      "status": "running",
-      "tasks": [
-        {
-          "id": "001",
-          "name": "ZD_STATUS",
-          "status": "finished"
-        },
-        {
-          "id": "100",
-          "name": "ZD_COPY_FIL_3D",
-          "status": "finished"
-        },
-        {
-          "id": "200",
-          "name": "ZD_COOVEL",
-          "status": "finished"
-        },
-        {
-          "id": "201",
-          "name": "ZD_POLUPD",
-          "status": "finished"
-        },
-        {
-          "id": "300",
-          "name": "ZD_ADDNEQ2_LA_P",
-          "status": "finished"
-        },
-        {
-          "id": "301",
-          "name": "ZD_ADDNEQ2_LA_E",
-          "status": "finished"
-        },
-        {
-          "id": "302",
-          "name": "ZD_GPSXTRP",
-          "status": "finished"
-        },
-        {
-          "id": "400",
-          "name": "ZD_ORBGEN",
-          "status": "finished"
-        },
-        {
-          "id": "401",
-          "name": "ZD_CCRNXC",
-          "status": "finished"
-        },
-        {
-          "id": "500",
-          "name": "ZD_STDPRE",
-          "status": "running"
-        },
-        {
-          "id": "600",
-          "name": "ZD_SAVE_RES_3D",
-          "status": "waiting"
-        },
-        {
-          "id": "700",
-          "name": "ZD_DEL_RES_3D",
-          "status": "waiting"
-        },
-        {
-          "id": "999",
-          "name": "ZD_STATUS",
-          "status": "waiting"
-        }
-      ],
-      "progress": 69
+      "status": "finished",
+      "tasks": [],
+      "progress": 100
     }
   ],
   "CLKDEN": [
@@ -269,7 +203,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-27T11:08:19+01:00",
+    "checked_at": "2026-12-27T11:09:03+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -6097,6 +6031,12 @@
         "errors": 0
       },
       {
+        "stage": "3D",
+        "date": "2026-12-26",
+        "seconds": 108,
+        "errors": 0
+      },
+      {
         "stage": "CLKDEN",
         "date": "2026-12-25",
         "seconds": 844,
@@ -6429,7 +6369,8 @@
           "AR",
           "IA",
           "FINISH",
-          "ARCSPLIT"
+          "ARCSPLIT",
+          "3D"
         ]
       }
     ],
@@ -7830,6 +7771,12 @@
         "stage": "PREPROCESSING",
         "date": "2026-12-25",
         "seconds": 478,
+        "errors": 0
+      },
+      {
+        "stage": "3D",
+        "date": "2026-12-26",
+        "seconds": 108,
         "errors": 0
       },
       {
