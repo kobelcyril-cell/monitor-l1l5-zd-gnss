@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:23:01+01:00",
+  "updated": "2026-12-28T11:24:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263610",
@@ -261,45 +261,45 @@
         {
           "id": "601",
           "name": "ZD_DEL_RXO",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "901",
           "name": "ZD_PPP_SUM",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "902",
           "name": "ZD_CHECK_PPP_RMS",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "903",
           "name": "ZD_CHECK_PPP_COVERAGE",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "904",
           "name": "ZD_CHECK_PPP_COORD",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "905",
           "name": "ZD_MERGECRDP",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "906",
           "name": "ZD_DEL_RES_PPP",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 80
+      "progress": 97
     }
   ],
   "IX": [
@@ -409,7 +409,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-28T11:23:01+01:00",
+    "checked_at": "2026-12-28T11:24:01+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -8245,6 +8245,18 @@
         "date": "2026-12-26",
         "events": [
           [
+            "ZD_CHECK_PPP_COORD",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_PPP_COVERAGE",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_PPP_RMS",
+            "finished"
+          ],
+          [
             "CHECK_AR_SAT",
             "finished"
           ],
@@ -8330,14 +8342,6 @@
           ],
           [
             "CHECK_OBSENTRIES",
-            "started"
-          ],
-          [
-            "STATION_SELECTION",
-            "finished"
-          ],
-          [
-            "STATION_SELECTION",
             "started"
           ]
         ]
