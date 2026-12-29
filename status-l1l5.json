@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:15:01+01:00",
+  "updated": "2026-12-29T10:16:01+01:00",
   "PREPARATION": [
     {
       "session_id": "263620",
@@ -103,35 +103,35 @@
         {
           "id": "143",
           "name": "ZD_RXOBV3_P",
-          "status": "running"
+          "status": "finished"
         },
         {
           "id": "151",
           "name": "ZD_MANMRK",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "160",
           "name": "ZD_MKCLUS",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "190",
           "name": "ZD_CHECK_IMPORTED_STA",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "200",
           "name": "ZD_CHECK_MIN_STA",
-          "status": "waiting"
+          "status": "finished"
         },
         {
           "id": "999",
           "name": "ZD_STATUS",
-          "status": "waiting"
+          "status": "running"
         }
       ],
-      "progress": 76
+      "progress": 96
     }
   ],
   "PREPROCESSING": [
@@ -329,7 +329,7 @@
     ]
   },
   "qc_coverage": {
-    "checked_at": "2026-12-29T10:15:01+01:00",
+    "checked_at": "2026-12-29T10:16:02+01:00",
     "window_days": 90,
     "validation": {
       "rows": [
@@ -8081,6 +8081,22 @@
       {
         "date": "2026-12-28",
         "events": [
+          [
+            "ZD_CHECK_MIN_STA",
+            "finished"
+          ],
+          [
+            "ZD_CHECK_MIN_STA",
+            "started"
+          ],
+          [
+            "CHECK_IMPORTED_STA",
+            "finished"
+          ],
+          [
+            "CHECK_IMPORTED_STA",
+            "started"
+          ],
           [
             "CHECK_SAT_GAPS",
             "finished"
